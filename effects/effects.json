@@ -1,0 +1,1366 @@
+{
+ "materials": [
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/skinviewer_backdrop.mat",
+   "shader": "Custom/Skin Viewer Backdrop",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MainTex": "skinviewer_bg_blurred"
+   }
+  },
+  {
+   "path": "assets/content/ui/gameui/attackheli/hires/ah_crt_hdr.mat",
+   "shader": "UI/AdditiveNoZTest",
+   "numbers": {
+    "AllowSoftParticles": 1.0,
+    "AllowVertexDisplacement": 1.0,
+    "CameraInvFade": 1.0,
+    "ColorMultiplier": 0.31,
+    "DisplacementAmount": 0.0,
+    "FadeToCamera": 0.0,
+    "FrameBlendingMode": 0.0,
+    "InvFade": 1.0,
+    "MotionDistortionStrength": 5.0,
+    "RevFresnelOpacity": 0.0,
+    "RevFresnelOpacityDoubleSided": 0.0,
+    "RevFresnelOpacityPower": 4.0
+   },
+   "colors": {
+    "Color": {
+     "hdr": [
+      5.992,
+      5.992,
+      5.992
+     ],
+     "alpha": 1.0
+    },
+    "DisplacementOffsetScroll": {
+     "hex": "000000",
+     "alpha": 0.0
+    },
+    "EmisColor": {
+     "hex": "FF0000",
+     "alpha": 1.0
+    },
+    "FrameSheetTiles": {
+     "hdr": [
+      8.0,
+      8.0,
+      0.0
+     ],
+     "alpha": 0.0
+    },
+    "TintColor": {
+     "hex": "FF0000",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/gameui/manpad/manpad_crt_hdr.mat",
+   "shader": "UI/AdditiveNoZTest",
+   "numbers": {
+    "AllowSoftParticles": 1.0,
+    "AllowVertexDisplacement": 1.0,
+    "CameraInvFade": 1.0,
+    "ColorMultiplier": 0.31,
+    "DisplacementAmount": 0.0,
+    "FadeToCamera": 0.0,
+    "FrameBlendingMode": 0.0,
+    "InvFade": 1.0,
+    "MotionDistortionStrength": 5.0,
+    "RevFresnelOpacity": 0.0,
+    "RevFresnelOpacityDoubleSided": 0.0,
+    "RevFresnelOpacityPower": 4.0
+   },
+   "colors": {
+    "Color": {
+     "hdr": [
+      2.996,
+      2.996,
+      2.996
+     ],
+     "alpha": 1.0
+    },
+    "DisplacementOffsetScroll": {
+     "hex": "000000",
+     "alpha": 0.0
+    },
+    "EmisColor": {
+     "hex": "FF0000",
+     "alpha": 1.0
+    },
+    "FrameSheetTiles": {
+     "hdr": [
+      8.0,
+      8.0,
+      0.0
+     ],
+     "alpha": 0.0
+    },
+    "TintColor": {
+     "hex": "FF0000",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/ui.alphaclear.mat",
+   "shader": "UI/AlphaClear",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/ui.alphaclearnoztest.mat",
+   "shader": "UI/AlphaClearNoZTest",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_pages/home/social/_assets/ui.friendavatarmask.mat",
+   "shader": "UI/AlphaMask",
+   "numbers": {
+    "Softness": 0.01,
+    "Threshold": 0.01
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MaskTex": "UI.FriendAvatarGradient"
+   }
+  },
+  {
+   "path": "assets/content/ui/nms_overlay.mat",
+   "shader": "UI/AlphaMask",
+   "numbers": {
+    "ColorMultiplier": 1.0,
+    "Softness": 0.01,
+    "Strength": 0.2,
+    "Threshold": 0.5
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "TintColor": {
+     "hex": "FF0000",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/ui.circlemask.mat",
+   "shader": "UI/AlphaMask",
+   "numbers": {
+    "Softness": 0.01,
+    "Threshold": 0.01
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MaskTex": "UI.CircleGradient"
+   }
+  },
+  {
+   "path": "assets/content/ui/gameui/gameui.blur.modal.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 0.971,
+    "Size": 2.58
+   },
+   "colors": {
+    "Color": {
+     "hex": "2B2924",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-connectmodal.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 0.95,
+    "Size": 5.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "111111",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-devtools old.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 1.9,
+    "Spread": 4.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-genericpopup.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 1.6
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-ingamemenu.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 3.99
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-mainmenu.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 0.805,
+    "Size": 0.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-menuchat.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 10.2
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-notice.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 0.0,
+    "ColorAmount": 0.307,
+    "Size": 1.52
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-otherpages.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 8.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "1D1D1D",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-rustplus.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 0.92,
+    "Size": 1.79
+   },
+   "colors": {
+    "Color": {
+     "hex": "35312B",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 11.78
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur_default.mat",
+   "shader": "UI/Background Blur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 4.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-cart.mat",
+   "shader": "UI/Background Blur Spread",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 2.82,
+    "Spread": 2.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-devtools.mat",
+   "shader": "UI/Background Blur Spread",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 1.9,
+    "Spread": 2.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-newdialog.mat",
+   "shader": "UI/Background Blur Spread",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 1.9,
+    "Spread": 2.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-skinviewer.mat",
+   "shader": "UI/Background Blur Spread",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 2.42,
+    "Spread": 2.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-storeoverlaypage.mat",
+   "shader": "UI/Background Blur Spread",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 1.27,
+    "Spread": 1.98
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_skinviewerbgblur.mat",
+   "shader": "UI/BlurredSprite",
+   "numbers": {
+    "AlphaBlur": 0.0,
+    "BlurPixels": 9.0,
+    "Saturation": 1.0,
+    "Spread": 1.0,
+    "SpriteAlpha": 0.0
+   },
+   "colors": {
+    "Tint": {
+     "hex": "000000",
+     "alpha": 0.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_storebgblur.mat",
+   "shader": "UI/BlurredSprite",
+   "numbers": {
+    "AlphaBlur": 0.0,
+    "BlurPixels": 5.2,
+    "Saturation": 1.0,
+    "Spread": 2.81,
+    "SpriteAlpha": 0.0
+   },
+   "colors": {
+    "Tint": {
+     "hex": "000000",
+     "alpha": 0.063
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/icons/iconmaterial.mat",
+   "shader": "UI/Colourize",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/gameui/attackheli/hires/compassstripattackheli.mat",
+   "shader": "UI/CompassStrip",
+   "numbers": {
+    "CompassScroll": 0.5
+   },
+   "colors": {
+    "Color": {
+     "hdr": [
+      1.875,
+      0.821,
+      2.119
+     ],
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MaskTex": "alpha_mask"
+   }
+  },
+  {
+   "path": "assets/content/ui/gameui/compass/compassstrip.mat",
+   "shader": "UI/CompassStrip",
+   "numbers": {
+    "CompassScroll": 0.3365
+   },
+   "colors": {
+    "Color": {
+     "hex": "BCBCBC",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MaskTex": "alpha_mask"
+   }
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_particles/hearts.mat",
+   "shader": "UI/Default",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "BF5353",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/nms_font_black.mat",
+   "shader": "UI/Default Font",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "000000",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_packs/glowing wallpaper/_assets/ui_flashlightreveal.mat",
+   "shader": "UI/Flashlight Reveal",
+   "numbers": {
+    "Aspect": 1.0,
+    "Intensity": 1.0,
+    "Radius": 0.24,
+    "Softness": 0.102
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "MousePos": {
+     "hex": "808000",
+     "alpha": 0.0
+    },
+    "RectBounds": {
+     "hex": "0000FF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/icons/fogofwar.mat",
+   "shader": "UI/Fog Of War",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "2B2924",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_shaders/premiumicon.mat",
+   "shader": "UI/FoilShader",
+   "numbers": {
+    "Frequency": 2.0,
+    "Strength": 6.0
+   },
+   "colors": {
+    "Centre": {
+     "hex": "808000",
+     "alpha": 0.0
+    },
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "Rotation": {
+     "hex": "000000",
+     "alpha": 0.0
+    }
+   },
+   "textures": {
+    "Texture0": "premium_facepunch_icon"
+   }
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_shaders/premiumtext.mat",
+   "shader": "UI/FoilShader",
+   "numbers": {
+    "Frequency": 1.5,
+    "Strength": 2.3
+   },
+   "colors": {
+    "Centre": {
+     "hex": "808000",
+     "alpha": 0.0
+    },
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "Rotation": {
+     "hex": "000000",
+     "alpha": 0.0
+    }
+   },
+   "textures": {
+    "Texture0": "premium_background"
+   }
+  },
+  {
+   "path": "assets/content/ui/gameui/retrocomputer/screen_additive_green.mat",
+   "shader": "UI/HDR Font",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hdr": [
+      0.217,
+      2.388,
+      0.228
+     ],
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/namefontmaterial.mat",
+   "shader": "UI/HDR Font",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hdr": [
+      1.037,
+      1.037,
+      1.037
+     ],
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/nms_font_red.mat",
+   "shader": "UI/HDR Font",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hdr": [
+      2.996,
+      0.0,
+      0.0
+     ],
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/ui.maskclear.mat",
+   "shader": "UI/MaskClear",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/ui.noztest.mat",
+   "shader": "UI/NoZTest",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/optimisedblur/blur_menu.mat",
+   "shader": "UI/OptimisedBlur",
+   "numbers": {
+    "Alpha": 1.0,
+    "AlphaBlur": 0.574,
+    "ColorAmount": 0.9,
+    "Downsample": 1.0,
+    "Size": 2.45
+   },
+   "colors": {
+    "Color": {
+     "hex": "6A6969",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/optimisedblur/blur_menu_modal.mat",
+   "shader": "UI/OptimisedBlur",
+   "numbers": {
+    "Alpha": 1.0,
+    "AlphaBlur": 0.574,
+    "ColorAmount": 1.0,
+    "Downsample": 1.0,
+    "Size": 2.4
+   },
+   "colors": {
+    "Color": {
+     "hex": "4D4A4A",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/optimisedblur/blur_menu_modal_backing.mat",
+   "shader": "UI/OptimisedBlur",
+   "numbers": {
+    "Alpha": 1.0,
+    "AlphaBlur": 0.574,
+    "ColorAmount": 1.0,
+    "Downsample": 1.0,
+    "Size": 3.84
+   },
+   "colors": {
+    "Color": {
+     "hex": "111111",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/uibackgroundblur-optimised.mat",
+   "shader": "UI/OptimisedBlur",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Size": 7.4
+   },
+   "colors": {
+    "Color": {
+     "hex": "434343",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/playerpreviewremovesegments.mat",
+   "shader": "UI/PlayerPreviewRemoveSegments",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MainTex": "UI.Icon.Rust"
+   }
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_limitedskinglow_featured.mat",
+   "shader": "UI/SkinViewer/GlowBackground",
+   "numbers": {
+    "PulseAmount": 0.307,
+    "PulseSpeed": 0.63,
+    "Radius": 0.436,
+    "Saturation": 1.366,
+    "ShimmerSpeed": 0.02,
+    "ShimmerStrength": 1.0,
+    "Smoothness": 0.529
+   },
+   "colors": {
+    "ShimmerDirection": {
+     "hex": "-FF0000",
+     "alpha": 0.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_skinviewerbackground.mat",
+   "shader": "UI/SkinViewer/GlowBackground",
+   "numbers": {
+    "PulseAmount": 0.2,
+    "PulseSpeed": 1.0,
+    "Radius": 0.392,
+    "Saturation": 1.0,
+    "ShimmerSpeed": 0.03,
+    "ShimmerStrength": 0.35,
+    "Smoothness": 0.444
+   },
+   "colors": {
+    "ShimmerDirection": {
+     "hex": "FF0000",
+     "alpha": 0.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_limitedskinglow.mat",
+   "shader": "UI/SkinViewer/VerticalGradientGlow",
+   "numbers": {
+    "PulseAmount": 0.0,
+    "PulseSpeed": 0.0,
+    "Radius": 0.476,
+    "Saturation": 1.12,
+    "ShimmerSpeed": 0.01,
+    "ShimmerStrength": 0.0,
+    "Smoothness": 1.09
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "GradientDir": {
+     "hex": "-FF0000",
+     "alpha": 0.0
+    },
+    "ShimmerDirection": {
+     "hex": "FF0000",
+     "alpha": 0.0
+    },
+    "Vector": {
+     "hex": "FFFF00",
+     "alpha": 0.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/gameui/map/maplayers.mat",
+   "shader": "UI/Threshold Color",
+   "numbers": {
+    "DebugThreshold": 3.0,
+    "Gamma": 1.75,
+    "Sharpness": 1.0,
+    "Smoothness": 0.25,
+    "Threshold": 0.5
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "Color0": {
+     "hex": "000000",
+     "alpha": 0.0
+    },
+    "Color1": {
+     "hex": "CCCCCC",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/binocular_overlay.mat",
+   "shader": "UI/Unlit/Transparent",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MainTex": "overlay_binocular"
+   }
+  },
+  {
+   "path": "assets/content/ui/gameui/crosshairs/markermaterial.mat",
+   "shader": "UI/Unlit/Transparent",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/helmet_slit_overlay.mat",
+   "shader": "UI/Unlit/Transparent",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MainTex": "overlay_helmet_slit"
+   }
+  },
+  {
+   "path": "assets/content/ui/nvg_overlay.mat",
+   "shader": "UI/Unlit/Transparent",
+   "numbers": {},
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MainTex": "overlay_nvg"
+   }
+  },
+  {
+   "path": "assets/content/ui/overlay_obscurevision.mat",
+   "shader": "UI/Unlit/Transparent",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Focus": -100.0,
+    "Shininess": 0.653,
+    "Size": 1.0,
+    "Strength": 0.2
+   },
+   "colors": {
+    "Color": {
+     "hex": "575757",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MainTex": "overlay_obscurevision"
+   }
+  },
+  {
+   "path": "assets/content/ui/overlay_prisonerhood.mat",
+   "shader": "UI/Unlit/Transparent",
+   "numbers": {
+    "AlphaBlur": 1.0,
+    "ColorAmount": 1.0,
+    "Focus": -100.0,
+    "Shininess": 0.653,
+    "Size": 1.0,
+    "Strength": 0.2
+   },
+   "colors": {
+    "Color": {
+     "hex": "575757",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MainTex": "overlay_PrisonerHood"
+   }
+  },
+  {
+   "path": "assets/icons/greyout.mat",
+   "shader": "UI/Unlit/Transparent",
+   "numbers": {
+    "Strength": 0.2
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    }
+   },
+   "textures": {
+    "MainTex": "greyout"
+   }
+  },
+  {
+   "path": "assets/content/ui/goggle_overlay.mat",
+   "shader": "UI/Unlit/Transparent-TimeScaled",
+   "numbers": {
+    "UseUnderwaterCLip": 1.0,
+    "UseUnderwaterClip": 1.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "TilingOffset": {
+     "hex": "FFFF00",
+     "alpha": 0.0
+    }
+   },
+   "textures": {
+    "MainTex": "overlay_scuba_dirt"
+   }
+  },
+  {
+   "path": "assets/content/ui/scope_1.mat",
+   "shader": "UI/Unlit/Transparent-TimeScaled",
+   "numbers": {
+    "UseUnderwaterClip": 0.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "TilingOffset": {
+     "hex": "FFFF00",
+     "alpha": 0.0
+    }
+   },
+   "textures": {
+    "MainTex": "overlay_scope_1_dirty"
+   }
+  },
+  {
+   "path": "assets/content/ui/scope_2.mat",
+   "shader": "UI/Unlit/Transparent-TimeScaled",
+   "numbers": {
+    "UseUnderwaterClip": 0.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "TilingOffset": {
+     "hex": "FFFF00",
+     "alpha": 0.0
+    }
+   },
+   "textures": {
+    "MainTex": "overlay_scope_2_dirty"
+   }
+  },
+  {
+   "path": "assets/bundled/prefabs/ui/apartmentterminal/_assets/ui_vignette.mat",
+   "shader": "UI/Vignette",
+   "numbers": {
+    "VignetteFadeAlpha": 0.0,
+    "VignetteInner": 1.391,
+    "VignetteIntensity": 0.01,
+    "VignetteOuter": 0.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FFFFFF",
+     "alpha": 1.0
+    },
+    "VignetteColor": {
+     "hex": "4D5B5B",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/gameui/retrocomputer/screen_fill.mat",
+   "shader": "Unlit/screenImageShader",
+   "numbers": {
+    "ColorMultiplier": 1.5
+   },
+   "colors": {
+    "Color": {
+     "hex": "FF0000",
+     "alpha": 1.0
+    },
+    "TintColor": {
+     "hex": "6FFF56",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  },
+  {
+   "path": "assets/content/ui/nms_wipe_red.mat",
+   "shader": "Unlit/screenImageShader",
+   "numbers": {
+    "ColorMultiplier": 1.0
+   },
+   "colors": {
+    "Color": {
+     "hex": "FF0000",
+     "alpha": 1.0
+    },
+    "TintColor": {
+     "hex": "FF0000",
+     "alpha": 1.0
+    }
+   },
+   "textures": {}
+  }
+ ],
+ "textures": [
+  {
+   "name": "UI.FriendAvatarGradient",
+   "type": "Texture2D",
+   "size": [
+    128,
+    128
+   ],
+   "mean": [
+    0.0111,
+    0.0111,
+    0.0111,
+    0.2394
+   ],
+   "lum_std": 0.055,
+   "alpha_min": 0.0,
+   "alpha_max": 0.9882
+  },
+  {
+   "name": "premium_background",
+   "type": "Texture2D",
+   "size": [
+    256,
+    64
+   ],
+   "mean": [
+    0.7157,
+    0.6889,
+    0.7817,
+    0.9987
+   ],
+   "lum_std": 0.0906,
+   "alpha_min": 0.9961,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "Background",
+   "type": "Sprite",
+   "rect": [
+    0.0,
+    0.0,
+    32.0,
+    32.0
+   ],
+   "border": [
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "mean": [
+    0.592,
+    0.592,
+    0.592,
+    0.71
+   ],
+   "lum_std": 0.3114,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "devpanelbg",
+   "type": "Texture2D",
+   "size": [
+    32,
+    32
+   ],
+   "mean": [
+    0.1804,
+    0.1804,
+    0.1804,
+    1.0
+   ],
+   "lum_std": 0.0,
+   "alpha_min": 1.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "fulltransparent",
+   "type": "Texture2D",
+   "size": [
+    32,
+    32
+   ],
+   "mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0039
+   ],
+   "lum_std": 0.0,
+   "alpha_min": 0.0039,
+   "alpha_max": 0.0039
+  },
+  {
+   "name": "UI.Icon.Rust",
+   "type": "Texture2D",
+   "size": [
+    256,
+    256
+   ],
+   "mean": [
+    0.7147,
+    0.234,
+    0.1594,
+    1.0
+   ],
+   "lum_std": 0.099,
+   "alpha_min": 1.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "UI.White",
+   "type": "Texture2D",
+   "size": [
+    64,
+    64
+   ],
+   "mean": [
+    1.0,
+    1.0,
+    1.0,
+    0.9385
+   ],
+   "lum_std": 0.0,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "Background",
+   "type": "Texture2D",
+   "size": [
+    32,
+    32
+   ],
+   "mean": [
+    0.5923,
+    0.5923,
+    0.5923,
+    0.71
+   ],
+   "lum_std": 0.3108,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "circle_gradient",
+   "type": "Texture2D",
+   "size": [
+    256,
+    256
+   ],
+   "mean": [
+    0.2138,
+    0.2138,
+    0.2138,
+    0.1906
+   ],
+   "lum_std": 0.406,
+   "alpha_min": 0.0,
+   "alpha_max": 0.9961
+  },
+  {
+   "name": "UI.CircleGradient",
+   "type": "Texture2D",
+   "size": [
+    256,
+    256
+   ],
+   "mean": [
+    0.015,
+    0.015,
+    0.015,
+    0.2509
+   ],
+   "lum_std": 0.1086,
+   "alpha_min": 0.0,
+   "alpha_max": 0.9961
+  },
+  {
+   "name": "square_gradient",
+   "type": "Texture2D",
+   "size": [
+    256,
+    256
+   ],
+   "mean": [
+    0.0131,
+    0.0131,
+    0.0131,
+    0.6508
+   ],
+   "lum_std": 0.1093,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "skinviewer_bg_blurred",
+   "type": "Texture2D",
+   "size": [
+    512,
+    288
+   ],
+   "mean": [
+    0.1202,
+    0.0917,
+    0.077,
+    1.0
+   ],
+   "lum_std": 0.062,
+   "alpha_min": 1.0,
+   "alpha_max": 1.0
+  }
+ ]
+}

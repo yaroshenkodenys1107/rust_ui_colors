@@ -1,0 +1,178 @@
+[
+ {
+  "token": "text",
+  "hex": "E4DAD1",
+  "alpha": 1,
+  "css": "#E4DAD1",
+  "cui": "0.894 0.855 0.82 1",
+  "use": "Normal text (almost every style)"
+ },
+ {
+  "token": "text-bright",
+  "hex": "ECE3DB",
+  "alpha": 1,
+  "css": "#ECE3DB",
+  "cui": "0.925 0.89 0.859 1",
+  "use": "Bright text, hover (vending, settings tabs)"
+ },
+ {
+  "token": "text-dim",
+  "hex": "BAB1A8",
+  "alpha": 1,
+  "css": "#BAB1A8",
+  "cui": "0.729 0.694 0.659 1",
+  "use": "Dim text (tabs, clan buttons)"
+ },
+ {
+  "token": "text-placeholder",
+  "hex": "8A837D",
+  "alpha": 1,
+  "css": "#8A837D",
+  "cui": "0.541 0.514 0.49 1",
+  "use": "Placeholder and idle input text (chat, search)"
+ },
+ {
+  "token": "green",
+  "hex": "5D7239",
+  "alpha": 1,
+  "css": "#5D7239",
+  "cui": "0.365 0.447 0.224 1",
+  "use": "Green button (store, vending buy, active tab)"
+ },
+ {
+  "token": "green-hover",
+  "hex": "67823A",
+  "alpha": 1,
+  "css": "#67823A",
+  "cui": "0.404 0.51 0.227 1",
+  "use": "Green button hover"
+ },
+ {
+  "token": "green-hover-2",
+  "hex": "718C44",
+  "alpha": 1,
+  "css": "#718C44",
+  "cui": "0.443 0.549 0.267 1",
+  "use": "Green button hover, second variant"
+ },
+ {
+  "token": "green-text",
+  "hex": "9DBF5F",
+  "alpha": 1,
+  "css": "#9DBF5F",
+  "cui": "0.616 0.749 0.373 1",
+  "use": "Green text (vending buy, sell order)"
+ },
+ {
+  "token": "red",
+  "hex": "AA4734",
+  "alpha": 1,
+  "css": "#AA4734",
+  "cui": "0.667 0.278 0.204 1",
+  "use": "Red button (often at 20 to 80% opacity)"
+ },
+ {
+  "token": "red-text",
+  "hex": "C55A46",
+  "alpha": 1,
+  "css": "#C55A46",
+  "cui": "0.773 0.353 0.275 1",
+  "use": "Red text (vending remove)"
+ },
+ {
+  "token": "red-text-2",
+  "hex": "B44A36",
+  "alpha": 1,
+  "css": "#B44A36",
+  "cui": "0.706 0.29 0.212 1",
+  "use": "Red text, second variant"
+ },
+ {
+  "token": "input",
+  "hex": "222222",
+  "alpha": 1,
+  "css": "#222222",
+  "cui": "0.133 0.133 0.133 1",
+  "use": "Input box (console, store and server search)"
+ },
+ {
+  "token": "input-hover",
+  "hex": "2B2B2B",
+  "alpha": 1,
+  "css": "#2B2B2B",
+  "cui": "0.169 0.169 0.169 1",
+  "use": "Input box hover"
+ },
+ {
+  "token": "input-hover-2",
+  "hex": "333333",
+  "alpha": 1,
+  "css": "#333333",
+  "cui": "0.2 0.2 0.2 1",
+  "use": "Input box hover, second variant"
+ },
+ {
+  "token": "button-dark",
+  "hex": "2B2B2B",
+  "alpha": 1,
+  "css": "#2B2B2B",
+  "cui": "0.169 0.169 0.169 1",
+  "use": "Dark grey button (store popup)"
+ },
+ {
+  "token": "button-dark-hover",
+  "hex": "363636",
+  "alpha": 1,
+  "css": "#363636",
+  "cui": "0.212 0.212 0.212 1",
+  "use": "Dark grey button hover"
+ },
+ {
+  "token": "button-grey",
+  "hex": "444444",
+  "alpha": 1,
+  "css": "#444444",
+  "cui": "0.267 0.267 0.267 1",
+  "use": "Grey button"
+ },
+ {
+  "token": "button-grey-hover",
+  "hex": "5E5E5E",
+  "alpha": 1,
+  "css": "#5E5E5E",
+  "cui": "0.369 0.369 0.369 1",
+  "use": "Grey button hover"
+ },
+ {
+  "token": "checkbox-off",
+  "hex": "504D48",
+  "alpha": 0.5,
+  "css": "#504D487F",
+  "cui": "0.314 0.302 0.282 0.5",
+  "use": "Checkbox off"
+ },
+ {
+  "token": "clan-button",
+  "hex": "000000",
+  "alpha": 0.25,
+  "css": "#00000040",
+  "cui": "0.0 0.0 0.0 0.25",
+  "use": "Clan button"
+ },
+ {
+  "token": "clan-button-hover",
+  "hex": "000000",
+  "alpha": 0.5,
+  "css": "#0000007F",
+  "cui": "0.0 0.0 0.0 0.5",
+  "use": "Clan button hover"
+ },
+ {
+  "token": "modal-blur-tint",
+  "hex": "2B2924",
+  "alpha": 1,
+  "css": "#2B2924",
+  "cui": "0.169 0.161 0.141 1",
+  "use": "Tint of the game's modal blur (gameui.blur.modal.mat, fogofwar.mat)"
+ }
+]

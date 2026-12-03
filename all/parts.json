@@ -1,0 +1,933 @@
+[
+ [
+  "RustIcon",
+  "Icon",
+  {
+   "m_fontColor": "B5DD6F/35"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (3)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "RawImage",
+  "ImageSmall",
+  {
+   "m_Color": "FFFFFF"
+  }
+ ],
+ [
+  "Image",
+  "RustButton.Normal",
+  {
+   "m_Color": "414B31"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (1)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "RawImage",
+  "RawImage",
+  {
+   "m_Color": "6E0000/84"
+  }
+ ],
+ [
+  "RustText",
+  "Text",
+  {
+   "m_fontColor": "F7EBE1/58"
+  }
+ ],
+ [
+  "RustButton",
+  "RustButton.Normal",
+  {
+   "Normal.Bg": "000000",
+   "Hovered.Bg": "000000",
+   "Pressed.Bg": "000000",
+   "Disabled.Bg": "000000"
+  }
+ ],
+ [
+  "RustText",
+  "Text",
+  {
+   "m_fontColor": "B5DD6F"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (10)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "TextMeshPro",
+  "room number label",
+  {
+   "m_fontColor": "8E7C5E/85"
+  }
+ ],
+ [
+  "RustText",
+  "Text",
+  {
+   "m_fontColor": "F7EBE1/71"
+  }
+ ],
+ [
+  "Text",
+  "Center Text",
+  {
+   "m_Color": "86FF7C"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (10)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "RustText",
+  "Extra",
+  {
+   "m_fontColor": "F7EBE1/18"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (2)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (6)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (2)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "Text",
+  "HackingText",
+  {
+   "m_Color": "59FF4C/70"
+  }
+ ],
+ [
+  "Outline",
+  "HackingText",
+  {
+   "m_EffectColor": "000000"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (8)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (9)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "Button",
+  "DialogBackground",
+  {
+   "m_Colors.m_HighlightedColor": "F5F5F5",
+   "m_Colors.m_PressedColor": "C8C8C8",
+   "m_Colors.m_SelectedColor": "F5F5F5",
+   "m_Colors.m_DisabledColor": "C8C8C8/50"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (4)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (6)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "Button",
+  "Cancel",
+  {
+   "m_Colors.m_HighlightedColor": "F5F5F5",
+   "m_Colors.m_PressedColor": "C8C8C8",
+   "m_Colors.m_SelectedColor": "F5F5F5",
+   "m_Colors.m_DisabledColor": "C8C8C8/50"
+  }
+ ],
+ [
+  "Image",
+  "Friends",
+  {
+   "m_Color": "FFFFFF/39"
+  }
+ ],
+ [
+  "RustText",
+  "AssignToAFriendText",
+  {
+   "m_fontColor": "F7EBE1/57"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "Image",
+  "Panel",
+  {
+   "m_Color": "FFFFFF/39"
+  }
+ ],
+ [
+  "Text",
+  "TimerText",
+  {
+   "m_Color": "59FF4C/70"
+  }
+ ],
+ [
+  "Outline",
+  "Lower Text",
+  {
+   "m_EffectColor": "000000"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (4)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "Image",
+  "Panel",
+  {
+   "m_Color": "2B2924/85"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (1)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (7)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (5)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "RawImage",
+  "BlueprintIcon",
+  {
+   "m_Color": "FFFFFF/18"
+  }
+ ],
+ [
+  "RawImage",
+  "ImageLarge",
+  {
+   "m_Color": "FFFFFF"
+  }
+ ],
+ [
+  "Image",
+  "Cancel",
+  {
+   "m_Color": "E97563/47"
+  }
+ ],
+ [
+  "Outline",
+  "Center Text",
+  {
+   "m_EffectColor": "000000"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "TextMeshPro",
+  "room number label",
+  {
+   "m_fontColor": "0E0E0E/95"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (9)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "RawImage",
+  "Interference",
+  {
+   "m_Color": "FFFFFF"
+  }
+ ],
+ [
+  "Image",
+  "Grey",
+  {
+   "m_Color": "838383/25"
+  }
+ ],
+ [
+  "TextMeshPro",
+  "room number label",
+  {
+   "m_fontColor": "370000"
+  }
+ ],
+ [
+  "Image",
+  "FriendsList",
+  {
+   "m_Color": "2B2924/13"
+  }
+ ],
+ [
+  "RustText",
+  "Text",
+  {
+   "m_fontColor": "F7EBE1"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (7)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "Outline",
+  "MainText",
+  {
+   "m_EffectColor": "000000"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (9)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "NonDrawingGraphic",
+  "DialogBackground",
+  {
+   "m_Color": "FFFFFF"
+  }
+ ],
+ [
+  "RustText",
+  "Placeholder",
+  {
+   "m_fontColor": "F7EBE1"
+  }
+ ],
+ [
+  "Text",
+  "Lower Text",
+  {
+   "m_Color": "86FF7C"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (1)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (8)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "Image",
+  "UI.Dialog.AuthorizeFriend",
+  {
+   "m_Color": "000000/15"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (7)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (3)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (2)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "Image",
+  "Image",
+  {
+   "m_Color": "1D201F/17"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (5)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (5)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (11)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (11)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "Button",
+  "SteamUserButton (6)",
+  {
+   "m_Colors.m_NormalColor": "FFFFFF/0",
+   "m_Colors.m_HighlightedColor": "FFFFFF/24",
+   "m_Colors.m_PressedColor": "FFFFFF/16",
+   "m_Colors.m_SelectedColor": "FFFFFF/24",
+   "m_Colors.m_DisabledColor": "5E5E5E/16"
+  }
+ ],
+ [
+  "RawImage",
+  "BlueprintIcon",
+  {
+   "m_Color": "FFFFFF/4"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (8)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "Image",
+  "SteamUserButton (3)",
+  {
+   "m_Color": "F7EBE1"
+  }
+ ],
+ [
+  "Outline",
+  "TimerText",
+  {
+   "m_EffectColor": "000000"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "Image",
+  "Panel",
+  {
+   "m_Color": "1D201F/59"
+  }
+ ],
+ [
+  "Image",
+  "RustInput.InputField",
+  {
+   "m_Color": "F7EBE1/30"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (4)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (11)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "RTLTMP_InputField",
+  "RustInput.InputField",
+  {
+   "m_Colors.m_HighlightedColor": "F5F5F5",
+   "m_Colors.m_PressedColor": "C8C8C8",
+   "m_Colors.m_SelectedColor": "F5F5F5",
+   "m_Colors.m_DisabledColor": "C8C8C8/50",
+   "m_CaretColor": "323232",
+   "m_SelectionColor": "A8CEFF/75"
+  }
+ ],
+ [
+  "SteamUserButton",
+  "SteamUserButton (10)",
+  {
+   "colorTeamOnline": "A2DB40",
+   "colorTeamOffline": "9CC852/54",
+   "colorFriendOnline": "52CFFD",
+   "colorFriendOffline": "418EAB",
+   "colorOnline": "F7EBE1/90",
+   "colorOffline": "737373/44"
+  }
+ ],
+ [
+  "RustInput",
+  "RustInput.InputField",
+  {
+   "Normal.Bg": "000000",
+   "Hovered.Bg": "000000",
+   "Pressed.Bg": "000000",
+   "Disabled.Bg": "000000"
+  }
+ ],
+ [
+  "Text",
+  "MainText",
+  {
+   "m_Color": "86FF7C"
+  }
+ ],
+ [
+  "RustText",
+  "Placeholder",
+  {
+   "m_fontColor": "2B2924/44"
+  }
+ ],
+ [
+  "Text",
+  "Placeholder",
+  {
+   "m_Color": "2B2924/65"
+  }
+ ],
+ [
+  "Image",
+  "CassettePanel",
+  {
+   "m_Color": "FFFFFF/39"
+  }
+ ],
+ [
+  "Image",
+  "RustInput",
+  {
+   "m_Color": "F7EBE1/0"
+  }
+ ],
+ [
+  "RustInput",
+  "RustInput",
+  {
+   "Normal.Bg": "000000",
+   "Hovered.Bg": "000000",
+   "Pressed.Bg": "000000",
+   "Disabled.Bg": "000000"
+  }
+ ],
+ [
+  "RustText",
+  "Title",
+  {
+   "m_fontColor": "F7EBE1/86"
+  }
+ ],
+ [
+  "RawImage",
+  "Image",
+  {
+   "m_Color": "1D0E04"
+  }
+ ],
+ [
+  "Image",
+  "RustInput",
+  {
+   "m_Color": "C8BFB7"
+  }
+ ],
+ [
+  "Image",
+  "CassetteImage",
+  {
+   "m_Color": "FFFFFF"
+  }
+ ],
+ [
+  "RawImage",
+  "Image",
+  {
+   "m_Color": "FFFFFF"
+  }
+ ],
+ [
+  "RustText",
+  "DisabledMessages",
+  {
+   "m_fontColor": "F7EBE1"
+  }
+ ],
+ [
+  "RustText",
+  "Text",
+  {
+   "m_fontColor": "2B2924/99"
+  }
+ ],
+ [
+  "RTLTMP_InputField",
+  "RustInput",
+  {
+   "m_Colors.m_HighlightedColor": "F5F5F5",
+   "m_Colors.m_PressedColor": "C8C8C8",
+   "m_Colors.m_SelectedColor": "F5F5F5",
+   "m_Colors.m_DisabledColor": "C8C8C8/50",
+   "m_CaretColor": "323232",
+   "m_SelectionColor": "738D45"
+  }
+ ],
+ [
+  "Image",
+  "ImageContainer",
+  {
+   "m_Color": "F7EBE1/4"
+  }
+ ],
+ [
+  "Image",
+  "Loot.Header",
+  {
+   "m_Color": "F7EBE1/4"
+  }
+ ],
+ [
+  "Text",
+  "Text",
+  {
+   "m_Color": "2B2924/99"
+  }
+ ],
+ [
+  "RustText",
+  "Text",
+  {
+   "m_fontColor": "2B2924"
+  }
+ ],
+ [
+  "Image",
+  "Panel",
+  {
+   "m_Color": "FFFFE6"
+  }
+ ],
+ [
+  "Image",
+  "CancelButton",
+  {
+   "m_Color": "E97563/47"
+  }
+ ],
+ [
+  "Image",
+  "Buttons",
+  {
+   "m_Color": "FFFFFF/39"
+  }
+ ],
+ [
+  "Button",
+  "CancelButton",
+  {
+   "m_Colors.m_HighlightedColor": "F5F5F5",
+   "m_Colors.m_PressedColor": "C8C8C8",
+   "m_Colors.m_SelectedColor": "F5F5F5",
+   "m_Colors.m_DisabledColor": "C8C8C8/50"
+  }
+ ],
+ [
+  "Image",
+  "UI.Dialog.AssignToFriend",
+  {
+   "m_Color": "000000/15"
+  }
+ ],
+ [
+  "TextMeshPro",
+  "PlayerNameText",
+  {
+   "m_fontColor": "000000/95"
+  }
+ ],
+ [
+  "RustInput",
+  "InputField",
+  {
+   "Normal.Bg": "000000",
+   "Hovered.Bg": "000000",
+   "Pressed.Bg": "000000",
+   "Disabled.Bg": "000000"
+  }
+ ],
+ [
+  "Image",
+  "Panel",
+  {
+   "m_Color": "1D201F/93"
+  }
+ ],
+ [
+  "Image",
+  "SetButton",
+  {
+   "m_Color": "92A76C"
+  }
+ ],
+ [
+  "Image",
+  "InputField",
+  {
+   "m_Color": "F7EBE1/30"
+  }
+ ],
+ [
+  "RTLTMP_InputField",
+  "InputField",
+  {
+   "m_Colors.m_HighlightedColor": "F5F5F5",
+   "m_Colors.m_PressedColor": "C8C8C8",
+   "m_Colors.m_SelectedColor": "F5F5F5",
+   "m_Colors.m_DisabledColor": "C8C8C8/50",
+   "m_CaretColor": "323232",
+   "m_SelectionColor": "A8CEFF/75"
+  }
+ ],
+ [
+  "RustText",
+  "TitleText",
+  {
+   "m_fontColor": "F7EBE1/57"
+  }
+ ],
+ [
+  "Button",
+  "SetButton",
+  {
+   "m_Colors.m_HighlightedColor": "F5F5F5",
+   "m_Colors.m_PressedColor": "C8C8C8",
+   "m_Colors.m_SelectedColor": "F5F5F5",
+   "m_Colors.m_DisabledColor": "C8C8C8/50"
+  }
+ ],
+ [
+  "Image",
+  "UI.Dialog.SleepingBag.Rename",
+  {
+   "m_Color": "000000/15"
+  }
+ ],
+ [
+  "RustText",
+  "Label.Normal",
+  {
+   "m_fontColor": "242424"
+  }
+ ]
+]

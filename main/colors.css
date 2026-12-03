@@ -1,0 +1,24 @@
+:root {
+  --rust-text: #E4DAD1; /* Normal text (almost every style) */
+  --rust-text-bright: #ECE3DB; /* Bright text, hover (vending, settings tabs) */
+  --rust-text-dim: #BAB1A8; /* Dim text (tabs, clan buttons) */
+  --rust-text-placeholder: #8A837D; /* Placeholder and idle input text (chat, search) */
+  --rust-green: #5D7239; /* Green button (store, vending buy, active tab) */
+  --rust-green-hover: #67823A; /* Green button hover */
+  --rust-green-hover-2: #718C44; /* Green button hover, second variant */
+  --rust-green-text: #9DBF5F; /* Green text (vending buy, sell order) */
+  --rust-red: #AA4734; /* Red button (often at 20 to 80% opacity) */
+  --rust-red-text: #C55A46; /* Red text (vending remove) */
+  --rust-red-text-2: #B44A36; /* Red text, second variant */
+  --rust-input: #222222; /* Input box (console, store and server search) */
+  --rust-input-hover: #2B2B2B; /* Input box hover */
+  --rust-input-hover-2: #333333; /* Input box hover, second variant */
+  --rust-button-dark: #2B2B2B; /* Dark grey button (store popup) */
+  --rust-button-dark-hover: #363636; /* Dark grey button hover */
+  --rust-button-grey: #444444; /* Grey button */
+  --rust-button-grey-hover: #5E5E5E; /* Grey button hover */
+  --rust-checkbox-off: #504D487F; /* Checkbox off */
+  --rust-clan-button: #00000040; /* Clan button */
+  --rust-clan-button-hover: #0000007F; /* Clan button hover */
+  --rust-modal-blur-tint: #2B2924; /* Tint of the game's modal blur (gameui.blur.modal.mat, fogofwar.mat) */
+}
