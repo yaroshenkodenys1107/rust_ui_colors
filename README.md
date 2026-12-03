@@ -5,12 +5,15 @@
 Every colour and effect Rust's own menus use, read straight from the game files (Rust build of 2026-11-25).
 For plugin makers (Carbon, Oxide) and anyone who wants a UI that looks like the game.
 
+**AI agents:** read `AGENTS.md` first. It describes every colour by its role, the effects and the rules.
+
 Open `index.html` in a browser to see every colour as a swatch. A click copies the value for a plugin's `Color` field.
 
 ## Folders
 
 | Folder | What is inside |
 |---|---|
+| `AGENTS.md` | A guide for AI agents: every colour by role (surfaces, text, buttons, tabs, inputs, status), the effects and how to use them in CUI. |
 | `main/` | The 22 colours the menus use most: text, green and red buttons, inputs, checkboxes. As a table (`README.md`), data (`colors.json`) and CSS variables (`colors.css`). |
 | `all/` | Everything: 195 button styles in 4 states (`styles.json`), 112 UI parts (`parts.json`), 16 colour-blind palettes (`palettes.json`) and all 544 distinct colours, most used first (`colors.json`). `README.md` has it all as tables. |
 | `effects/` | What goes on top of the colours: 23 blur materials with their strength and tint, masks, glow, foil and screen overlays, and the numbers of the UI textures. |
