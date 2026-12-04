@@ -53,8 +53,8 @@ python3 tools/analyze_tree.py ui_tree.jsonl names.json summary.json
 
 ## Not done yet
 
-The exact letter metrics of the fonts (line height, ascent) live in the client's texture bundle, which was only read
-for pictures. The pictures, icons and fonts themselves are kept privately and are not part of this repository.
+The font metrics (line height, ascent, descent) and the default text effects of the 30 game fonts are read but not
+yet published here. The pictures, icons and fonts themselves are kept privately and are not part of this repository.
 
 ## Legal
 
