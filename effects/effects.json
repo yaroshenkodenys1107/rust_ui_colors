@@ -1068,5 +1068,2272 @@
    "color": "000000",
    "alpha": 0.6314
   }
+ ],
+ "grain_uses": [
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45",
+   "image_type": "filled",
+   "used": 1061,
+   "examples": [
+    "Item.Icon_Furnace/occupiedContents/condition/Condition",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.recordshot.prefab/RecordingInProgress/CountdownTimer/CountdownSlider/Slider",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rockpaperscissors.prefab/RPSPanel/RustSlider.Normal/Slider"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/0",
+   "image_type": "tiled",
+   "used": 1018,
+   "examples": [
+    "Item.Icon_Furnace/highlightImage",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/Currency/highlightImage",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/Merchandise/highlightImage"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/12.55",
+   "image_type": "simple",
+   "used": 1018,
+   "examples": [
+    "Item.Icon_Furnace/occupiedContents/condition",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/Currency/occupiedContents/condition",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/Merchandise/occupiedContents/condition"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "9D583C/90.9",
+   "image_type": "filled",
+   "used": 1018,
+   "examples": [
+    "Item.Icon_Furnace/occupiedContents/condition/MaxCondition",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/Currency/occupiedContents/condition/MaxCondition",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/Merchandise/occupiedContents/condition/MaxCondition"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/3.53",
+   "image_type": "tiled",
+   "used": 971,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/Currency/backgroundImage",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/Merchandise/backgroundImage",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/components/adminsellorderholder.prefab/SellOrder/ItemHolder/ItemFIlled/UI.VirtualItemIcon/backgroundImage"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FFFFFF/1.57",
+   "image_type": "tiled",
+   "used": 533,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_loadoutbutton.prefab/Body/Grid/EngineUI2_Loadouts_LoadoutButton_Item/Background",
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_loadoutbutton.prefab/Body/Grid/EngineUI2_Loadouts_LoadoutButton_Item (5)/Background",
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_loadoutbutton.prefab/Body/Grid/EngineUI2_Loadouts_LoadoutButton_Item (7)/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45",
+   "image_type": "simple",
+   "used": 214,
+   "examples": [
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LeaderInterestPoints/UI.Map.TeamInterestPoint/EditPopup/BottomLayout/ButtonRow/RustButton.Success (1)",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LeaderInterestPoints/UI.Map.TeamInterestPoint/EditPopup/BottomLayout/ButtonRow/RustButton.Success (1)",
+    "assets/bundled/prefabs/ui/sorting/sortroot.prefab/SortingSettings"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/3.92",
+   "image_type": "tiled",
+   "used": 213,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder",
+    "assets/prefabs/misc/summer_dlc/photo/signpanel.prefab/Loot.Header/ImageContainer",
+    "assets/prefabs/misc/summer_dlc/photo/signpanel.prefab/Loot.Header"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924",
+   "image_type": "simple",
+   "used": 209,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/ugc/engineui2_serveradmin_ugc_pattern.prefab/MultiRoot/Button_IncrementForward",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (2)/DeleteRoot/RustButton.Normal",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ButtonRoot/ModifyRoot/Cancel"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "414B31",
+   "image_type": "simple",
+   "used": 187,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (1)/RenameRoot/RustInput.Normal",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/ShotEntry/RenameRoot/RustInput.Normal",
+    "assets/bundled/prefabs/ui/lootpanels/livestockanimal.status.prefab/Header/NameInput"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "B23925",
+   "image_type": "simple",
+   "used": 155,
+   "examples": [
+    "assets/prefabs/voiceaudio/telephone/ui/voicemaildialog.prefab/BrowsingRoot/VoicemailScroller/VoicemailContainer/VoicemailEntry (1)/Remove",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/SleepingBags/UI.Map.SleepingBag (4)/ConfirmDelete/RustButton.Danger",
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/SleepingBags/UI.Map.SleepingBag (4)/ConfirmDelete/RustButton.Danger"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1",
+   "image_type": "simple",
+   "used": 151,
+   "examples": [
+    "SteamUserButton",
+    "UI.Dialog.AssignToFriend/Panel/Panel/FriendsList/Friends/SteamUserButton (9)",
+    "UI.Dialog.AssignToFriend/Panel/Panel/FriendsList/Friends/SteamUserButton (5)"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/0",
+   "image_type": "simple",
+   "used": 140,
+   "examples": [
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LocalPings/UI.Map.TeamInterestPoint/EditPopup/Header/DeleteButton",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LocalPings/UI.Map.TeamInterestPoint/EditPopup/Header/DeleteButton",
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LeaderInterestPoints/UI.Map.TeamInterestPoint/EditPopup/Header/DeleteButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/0",
+   "image_type": "tiled",
+   "used": 126,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.Seed/inner/Panel (1)/TemperatureResilience/Slider/Background",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/Left/UI.InfoPanel.FlameThrowerWeapon (1)/inner/Panel (1)/Damage - ItemModifiableStatValueSlider/Slider/Handle Slide Area/Handle/NegativeModificationSlider/Background",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/Left/UI.InfoPanel.FlameThrowerWeapon (1)/inner/Panel (1)/Recoil - ItemModifiableStatValueSlider/Slider/Handle Slide Area/Handle/PositiveModificationSlider/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "414B31",
+   "image_type": "tiled",
+   "used": 120,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.stats.prefab/StatsUI/TimescaleFilter/Dropdown.Normal",
+    "assets/prefabs/deployable/playerioents/industrialconveyor/ui.dialog.conveyorfilter.prefab/Panel/Mode/FilterDropdown",
+    "HealthBelowEvent/Event/MemoryOutputSlotDropDown"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "222222",
+   "image_type": "simple",
+   "used": 117,
+   "examples": [
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/context-menu/add-friend-steam",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/context-menu/join-game",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/context-menu/add-friend-steam"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/7.84",
+   "image_type": "tiled",
+   "used": 93,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingoverlay.prefab",
+    "assets/prefabs/misc/marketplace/ui.dialog.marketterminal.prefab/ShopDetails/ShopOrder/Header",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.ProjectileWeapon/inner/Panel (1)/ShieldCompatible"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/25.3",
+   "image_type": "tiled",
+   "used": 84,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.ProjectileWeapon/inner/Panel (1)/MinigunSlowDown/Slider/Fill Area/Fill",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/Left/GunInformation/inner/Panel (1)/MinigunSlowDown/Slider/Fill Area/Fill",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/Left/SeedInformation/inner/Panel (1)/LightResilience/Slider/Fill Area/Fill"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/89.41",
+   "image_type": "tiled",
+   "used": 62,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_chatold.prefab/EmojiPopup/SkinArray",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Bottom/Chat/GameUI.Hud.Chat/EmojiPopup/SkinArray",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Chat/EmojiPopup/SkinArray"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "292929",
+   "image_type": "tiled",
+   "used": 60,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/soundtrack/menuui2_store_dlc_soundtrack.prefab/ParentGroup/Body/ImageContainer/Tracklist_Container/Tracklist/Column Container/Tracklist_Row (6)/toggle-music/off",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/soundtrack/menuui2_store_dlc_soundtrack.prefab/ParentGroup/Body/ImageContainer/Tracklist_Container/Tracklist/Column Container (1)/Tracklist_Row_Alt (3)/toggle-music/off",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/soundtrack/menuui2_store_dlc_soundtrack.prefab/ParentGroup/Body/ImageContainer/Tracklist_Container/Tracklist/Column Container (1)/Tracklist_Row_Alt/toggle-music/off"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45",
+   "image_type": "tiled",
+   "used": 54,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.sculpture.prefab/Body/Bottom/Chat/GameUI.Hud.Chat/Input Bar/OpenMuteList",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/GameUI.Hud.Chat/Input Bar/EmojiPicker",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/GameUI.Hud.Chat/Input Bar/DMPicker"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "000000/10.2",
+   "image_type": "simple",
+   "used": 46,
+   "examples": [
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/InterestPoints/UI.Map.InterestPoint/EditPopup/BottomLayout/LabelRow/RustInput.Normal",
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/InterestPoints/UI.Map.InterestPoint/EditPopup/BottomLayout/LabelRow/RustInput.Normal",
+    "assets/prefabs/tools/map/ui/ui.map.interestpoint.prefab/EditPopup/BottomLayout/LabelRow/RustInput.Normal"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "131313/50.2",
+   "image_type": "tiled",
+   "used": 44,
+   "examples": [
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LeaderInterestPoints/UI.Map.TeamInterestPoint/EditPopup/Background",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LeaderInterestPoints/UI.Map.TeamInterestPoint/EditPopup/Background",
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LocalPings/UI.Map.TeamInterestPoint/EditPopup/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "131313/81.57",
+   "image_type": "tiled",
+   "used": 44,
+   "examples": [
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LocalPings/UI.Map.TeamInterestPoint/EditPopup/BottomLayout/Background",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LocalPings/UI.Map.TeamInterestPoint/EditPopup/BottomLayout/Background",
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LeaderInterestPoints/UI.Map.TeamInterestPoint/EditPopup/BottomLayout/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C4C4C4/4.71",
+   "image_type": "tiled",
+   "used": 40,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/Playback/DemoPlayback/ShotName",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/Top",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.recordshot.prefab/PreRecord/Top"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FFFFFF",
+   "image_type": "tiled",
+   "used": 35,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_premiumfaq.prefab/Body",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/Controls/AddSellOrder/CurrencyItemControls/add",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/Controls/AddSellOrder/CurrencyItemControls/minus"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "838383/25.1",
+   "image_type": "tiled",
+   "used": 32,
+   "examples": [
+    "UI.Dialog.AssignToFriend/DialogBackground/Grey",
+    "UI.Dialog.SleepingBag.Rename/DialogBackground/Grey",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.assigntofriend.prefab/DialogBackground/Grey"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "000000/25.1",
+   "image_type": "simple",
+   "used": 31,
+   "examples": [
+    "GameUI.Clan/Inset/Content/Main/Frame/Body/Announcement/Header/Right/CancelMotd",
+    "GameUI.Clan/Inset/Content/Main/Frame/Body/Ranks/List/Scroll View/Viewport/Content/GameUI.Clan.Rank/Background/MoveUp",
+    "GameUI.Clan/Inset/Content/Main/Frame/Body/Settings/EditLogo"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "27241D",
+   "image_type": "tiled",
+   "used": 29,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.keyframetrack.prefab",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.recordshot.prefab/PreRecord",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/3.14",
+   "image_type": "tiled",
+   "used": 25,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/ShieldHelath",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Thirst",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Health"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "AA4734",
+   "image_type": "simple",
+   "used": 24,
+   "examples": [
+    "assets/bundled/prefabs/ui/oven/lootpanel_oven.prefab/Controls/Panel/On/Switch Off",
+    "assets/bundled/prefabs/ui/oven/lootpanel_bbq.prefab/Controls/Panel/On/Switch Off",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.campfire.prefab/LootPanel_BBQ/Controls/Panel/On/Switch Off"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/25.1",
+   "image_type": "tiled",
+   "used": 23,
+   "examples": [
+    "assets/prefabs/voiceaudio/telephone/ui/phonedialler.prefab/DiallingRoot/DialingPanel/DialView/Numbers/Grid/6",
+    "assets/prefabs/voiceaudio/telephone/ui/phonedialler.prefab/DiallingRoot/DialingPanel/DialView/Numbers/Grid/4",
+    "assets/prefabs/voiceaudio/telephone/ui/phonedialler.prefab/DiallingRoot/DialingPanel/DialView/Numbers/0"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C8543F",
+   "image_type": "tiled",
+   "used": 22,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/Left/UI.InfoPanel.FlameThrowerWeapon (1)/inner/Panel (1)/Damage - ItemModifiableStatValueSlider/Slider/Handle Slide Area/Handle/NegativeModificationSlider/Fill Area/Fill",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.ProjectileWeapon/inner/Panel (1)/FireRate - ItemModifiableStatValueSlider/Slider/Handle Slide Area/Handle/NegativeModificationSlider/Fill Area/Fill",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Information/Description/UI.InfoPanel.ProjectileWeapon/inner/Panel (1)/Recoil - ItemModifiableStatValueSlider/Slider/Handle Slide Area/Handle/PositiveModificationSlider/Fill Area/Fill"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2D3840",
+   "image_type": "simple",
+   "used": 22,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.generic_resizable.prefab/lootpanel.SortingSettings/Body/Stack/Control/Toggle.Stack",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.hitchtrough.prefab/lootpanel.SortingSettings/Options/Auto/RustToggle.Normal",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.sortingsettings.prefab/Options/Stack/RustToggle.Normal"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "506879",
+   "image_type": "simple",
+   "used": 22,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.generic_resizable.prefab/lootpanel.SortingSettings/Body/Stack/Control/Toggle.Stack/Image",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.hitchtrough.prefab/lootpanel.SortingSettings/Options/Auto/RustToggle.Normal/Image",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.sortingsettings.prefab/Options/Stack/RustToggle.Normal/Image"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "95BF4B",
+   "image_type": "tiled",
+   "used": 20,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/Left/GunInformation/inner/Panel (1)/Range - ItemModifiableStatValueSlider/Slider/Handle Slide Area/Handle/PositiveModificationSlider/Fill Area/Fill",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.ProjectileWeapon/inner/Panel (1)/Range - ItemModifiableStatValueSlider/Slider/Handle Slide Area/Handle/PositiveModificationSlider/Fill Area/Fill",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.ProjectileWeapon/inner/Panel (1)/Damage - ItemModifiableStatValueSlider/Slider/Handle Slide Area/Handle/PositiveModificationSlider/Fill Area/Fill"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "141311",
+   "image_type": "tiled",
+   "used": 19,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Right/Container/Tools",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Right/Container/Frames",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Right/Container/BrushColor"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "E97563/47.06",
+   "image_type": "tiled",
+   "used": 18,
+   "examples": [
+    "UI.Dialog.AssignToFriend/Panel/Panel/Panel/Cancel",
+    "UI.Dialog.SleepingBag.Rename/Panel/Panel/Buttons/CancelButton",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sleepingbag.rename.prefab/Panel/Panel/Buttons/CancelButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "4F4E4C",
+   "image_type": "simple",
+   "used": 18,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.hbhf.prefab/Panel/Panel/unauthed_players",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.sculpture.prefab/Right/Container/BrushType/Body/Placement/AdvancedPlacement",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.sculpture.prefab/Right/Container/BrushType/Body/Mirror/MirrorX"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "838383",
+   "image_type": "tiled",
+   "used": 18,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/Devices/DevicesHide",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/Devices/DevicesShow",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/Left/GunInformation/inner/Panel (1)/ShieldCompatible/Slider/Fill Area/Fill"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/29.8",
+   "image_type": "simple",
+   "used": 17,
+   "examples": [
+    "UI.Dialog.AssignToFriend/Panel/Panel/Panel/RustInput.InputField",
+    "UI.Dialog.SleepingBag.Rename/Panel/Panel/InputField",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.assigntofriend.prefab/Panel/Panel/Panel/RustInput.InputField"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/7.84",
+   "image_type": "simple",
+   "used": 17,
+   "examples": [
+    "GameUI.Inventory/Inset/GameUI.Navigation/Layout/Clan",
+    "GameUI.Contacts/Inset/GameUI.Navigation/Layout/Inventory",
+    "GameUI.Crafting/Inset/GameUI.Navigation/Layout/Inventory"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1E547B",
+   "image_type": "simple",
+   "used": 16,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/BottomRow/NewFolder",
+    "assets/prefabs/misc/marketplace/ui.dialog.marketterminal.prefab/VendingSearch/Open",
+    "assets/prefabs/deployable/playerioents/industrialconveyor/ui.dialog.conveyorfilter.prefab/Panel/Items/Right/Paste_JSON"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "465826/78.43",
+   "image_type": "simple",
+   "used": 16,
+   "examples": [
+    "assets/prefabs/voiceaudio/telephone/ui/voicemaildialog.prefab/GameUI.Hud.LocalVoiceChat",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.LocalVoiceChat",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Float/GameUI.Hud.LocalVoiceChat"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "B23401",
+   "image_type": "tiled",
+   "used": 16,
+   "examples": [
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Information/Description/UI.InfoPanel.MeleeWeapon/inner/Panel (1)/ShieldCompatible/Slider/Background",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Information/Description/UI.InfoPanel.ProjectileWeapon/inner/Panel (1)/ShieldCompatible/Slider/Background",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.MeleeWeapon/inner/Panel (1)/OreGather/Slider/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D201F/54.9",
+   "image_type": "simple",
+   "used": 16,
+   "examples": [
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Crafting/Bottom/Grid/UI.Blueprint.Craft.Row (2)/itemName",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Crafting/Bottom/Grid/UI.Blueprint.Craft.Row (2)/amount",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Crafting/Bottom/Grid/UI.Blueprint.Craft.Row (2)/needed"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/85.1",
+   "image_type": "simple",
+   "used": 15,
+   "examples": [
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Chat/EmojiAutocomplete",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Chat/EmojiAutocomplete",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_chatold.prefab/EmojiAutocomplete"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2578B4",
+   "image_type": "simple",
+   "used": 15,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Controls/RotationControls/RotateRight",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Controls/RotationControls/RotateLeft",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Controls/RotationControls/FlattenRotation"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "359FE9/62.8",
+   "image_type": "tiled",
+   "used": 15,
+   "examples": [
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Left/Blueprints/Categories/Electrical/Highlight",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Left/Blueprints/Categories/Fun/Highlight",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Left/Blueprints/Categories/Favourite/Highlight"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "5D7239",
+   "image_type": "simple",
+   "used": 13,
+   "examples": [
+    "assets/bundled/prefabs/ui/oven/lootpanel_oven.prefab/Controls/Panel/Off/Switch On",
+    "assets/bundled/prefabs/ui/oven/lootpanel_bbq.prefab/Controls/Panel/Off/Switch On",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.biofuel.prefab/Biofuel/Controls/Panel/Powered/PowerState"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "838383/28.63",
+   "image_type": "tiled",
+   "used": 13,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Bottom/Chat/GameUI.Hud.Chat/DMPickerList/friends-list_body/section_all-friends/Friends_Scrollbar Vertical/Sliding Area/Handle",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/_prefabs/friends-list_body.prefab/section_all-friends/Friends_Scrollbar Vertical/Sliding Area/Handle",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/section_all-friends/Friends_Scrollbar Vertical/Sliding Area/Handle"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "92A76C",
+   "image_type": "tiled",
+   "used": 12,
+   "examples": [
+    "UI.Dialog.SleepingBag.Rename/Panel/Panel/Buttons/SetButton",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sleepingbag.rename.prefab/Panel/Panel/Buttons/SetButton",
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/Panel/Panel/SaveButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "AD4A3A",
+   "image_type": "tiled",
+   "used": 12,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.slotmachine.prefab/Winnings/Right/desc-toomany",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.researchtable.prefab/Item/Right/desc-alreadyresearched",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.researchtable.prefab/Item/Right/desc-dlcnotowned"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "BAB1A8/2.35",
+   "image_type": "tiled",
+   "used": 11,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Left/Bottom/Recommendations/SuggestedItems/Suggestions/UI.VirtualItemIcon (2)/backgroundImage",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Left/Bottom/Recommendations/SuggestedItems/Suggestions/UI.VirtualItemIcon (1)/backgroundImage",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Left/Bottom/Recommendations/SuggestedItems/Suggestions/UI.VirtualItemIcon (8)/backgroundImage"
+   ]
+  },
+  {
+   "sprite": "ui.background.tiletex.psd",
+   "color": "2B2924",
+   "image_type": "simple",
+   "used": 11,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/nexus/menuui.modal.serverinfo.nexus.prefab/Panel/Body/Map/Missing",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_connectmodal.prefab/NexusMap/Loading",
+    "assets/bundled/prefabs/ui/menu2/_pages/nexus/menuui.modal.serverinfo.nexus.prefab/Panel/Body/Map/Loading"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "CD412B/96.08",
+   "image_type": "tiled",
+   "used": 11,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/NegativeEffects",
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/DartEffects",
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Hot"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "8EC62F/46.67",
+   "image_type": "simple",
+   "used": 10,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (1)/Play/Rename/PlayingRoot",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/ShotEntry/Play/Rename/PlayingRoot",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (2)/Play/Rename/PlayingRoot"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C8543F",
+   "image_type": "simple",
+   "used": 10,
+   "examples": [
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag (1)/DeleteButton",
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag/FavouriteButton",
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag (2)/FavouriteButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "333824",
+   "image_type": "simple",
+   "used": 9,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (2)/Play",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (1)/Play",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/ShotEntry/Play"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "7D4318/69.41",
+   "image_type": "tiled",
+   "used": 9,
+   "examples": [
+    "TeamMember/KickOverlay",
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.TeamDock/TeamPanel/Left/MemberPanel/TeamMember (3)/KickOverlay",
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.TeamDock/TeamPanel/Left/MemberPanel/TeamMember (1)/KickOverlay"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "97C93F/27.8",
+   "image_type": "simple",
+   "used": 9,
+   "examples": [
+    "assets/content/ui/gameui/ui.icon.underwear.prefab",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Loadout/Panel/Contents/UnderwearSkinPicker/Pick Skin/Panel/Holder/UI.Icon.Skin",
+    "assets/content/ui/gameui/ui.icon.charm.prefab"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "504D48/50.2",
+   "image_type": "simple",
+   "used": 9,
+   "examples": [
+    "GameUI.Clan/Inset/Content/Main/Frame/Body/Ranks/ModifyRank/Scroll View/Viewport/Content/Promote/Right/Promote",
+    "GameUI.Clan/Inset/Content/Main/Frame/Body/Ranks/ModifyRank/Scroll View/Viewport/Content/Demote/Right/Demote",
+    "GameUI.Clan/Inset/Content/Main/Frame/Body/Ranks/ModifyRank/Scroll View/Viewport/Content/Invite/Right/Invite"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924",
+   "image_type": "tiled",
+   "used": 9,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Controls/Save/AutosaveOptions/ToggleOptionsDisplay/ON",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Body/Controls/Save/AutosaveOptions/ToggleOptionsDisplay/ON",
+    "TabControl.Button.Normal"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C4C4C4/2.35",
+   "image_type": "tiled",
+   "used": 8,
+   "examples": [
+    "assets/prefabs/tools/map/ui/vendorlist.prefab/Scroll/NameInput/Right",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/EngineUI.DemoPlayback.RecordShot/PreRecord/Middle/NameInput/Right",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.recordshot.prefab/PreRecord/Middle/NameInput/Right"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "000000/62.2",
+   "image_type": "filled",
+   "used": 8,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/ShieldHelath/bar",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/AVehicleHealth/bar",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Vitals.Main/AVehicleHealth/bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "505050",
+   "image_type": "tiled",
+   "used": 8,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Float/FavouriteColours",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Float/BottomRight/Brush Image",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Float/BottomRight/Brush Image"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D201F",
+   "image_type": "tiled",
+   "used": 8,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/menuui2_bootstrap.prefab/PageContainer/ErrorPanel",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Right",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.sculpture.prefab/Right"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "000000/0",
+   "image_type": "simple",
+   "used": 8,
+   "examples": [
+    "assets/prefabs/tools/map/ui/ui.map.interestpoint.list.prefab/DeleteButton",
+    "GameUI.Hud/Inset/Overlay/GameUI.Hud.Map/Left/MarkerList/TeamList/UI.Map.InterestPoint.List (2)/DeleteButton",
+    "GameUI.Hud/Inset/Overlay/GameUI.Hud.Map/Left/MarkerList/TeamList/UI.Map.InterestPoint.List/DeleteButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/1.96",
+   "image_type": "tiled",
+   "used": 8,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.reportbug.prefab/Panel/Window/GetInformation/Content",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.muteplayer.prefab/Panel/Window/FindPlayer/ContentMuteList",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.muteplayer.prefab/Panel/Window/GetInformation/Content"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924/0",
+   "image_type": "tiled",
+   "used": 8,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.muteplayer.prefab/Panel/Window/FindPlayer/Bottom",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.reportplayer.prefab/Panel/Window/FindPlayer/Bottom",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.reportbug.prefab/Panel/Window/Finished/Bottom"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "5D7239",
+   "image_type": "tiled",
+   "used": 8,
+   "examples": [
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.Recording/RecordingRoot/Slider/Fill Area/Fill",
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.Recording/RecordingRoot/Slider/Fill Area/Fill",
+    "GameUI.DeathScreen/Container/TopBar/DeathInfoLayout_LifeInfographic/TimeAlive/InfoBox"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1F6BA0",
+   "image_type": "tiled",
+   "used": 7,
+   "examples": [
+    "Tooltip/ScaleRoot/Layout/Background",
+    "Tooltip_AlwaysOntop/ScaleRoot/Layout/Background",
+    "Tooltip_AlwaysOntop_Emoji/ScaleRoot/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "5A3228",
+   "image_type": "simple",
+   "used": 7,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (1)/Delete",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/ShotEntry/Delete",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (2)/Delete"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "445425",
+   "image_type": "simple",
+   "used": 7,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (2)/Play/PlayingRoot",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/ShotEntry/Play/PlayingRoot",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (1)/Play/PlayingRoot"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924/12.55",
+   "image_type": "simple",
+   "used": 6,
+   "examples": [
+    "UI.Dialog.AssignToFriend/Panel/Panel/FriendsList",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.assigntofriend.prefab/Panel/Panel/FriendsList",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.authorizefriend.prefab/Panel/Panel/FriendsList"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D201F/58.82",
+   "image_type": "simple",
+   "used": 6,
+   "examples": [
+    "UI.Dialog.AssignToFriend/Panel",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.authorizefriend.prefab/Panel",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.assigntofriend.prefab/Panel"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924/95.29",
+   "image_type": "simple",
+   "used": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rockpaperscissors.prefab/RPSPanel/SelectionPanel/Scissors/Button (2)",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rockpaperscissors.prefab/RPSPanel/SelectionPanel/Paper/Button (1)",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rockpaperscissors.prefab/RPSPanel/SelectionPanel/Rock/Button"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "DA320E",
+   "image_type": "simple",
+   "used": 6,
+   "examples": [
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/CentringButton",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/CentringButton",
+    "assets/prefabs/satellitecrash/ui/ui.dialog.satellitecontrol.prefab/PanelControl/UI.SatelliteMapUI/Display/Inner/MainWindow/Active/Map/CentringButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "3A432C",
+   "image_type": "simple",
+   "used": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rockpaperscissors.prefab/RPSPanel/SelectionPanel/Scissors",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rockpaperscissors.prefab/RPSPanel/SelectionPanel/Paper",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rockpaperscissors.prefab/RPSPanel/SelectionPanel/Rock"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "34434A",
+   "image_type": "simple",
+   "used": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ButtonRoot/ModifyRoot/RenameRoot/RustInput.Normal",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ButtonRoot/Play",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.folder.prefab/ButtonRoot/ModifyRoot/RenameRoot/RustInput.Normal"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2A2A21",
+   "image_type": "tiled",
+   "used": 6,
+   "examples": [
+    "assets/prefabs/voiceaudio/soundlight/ui.dialog.soundlight.prefab/Panel/Settings/Background/InputRange/RustOption.Normal",
+    "assets/prefabs/voiceaudio/soundlight/ui.dialog.soundlight.prefab/Panel/Settings/Background/Gradient/RustOption.Normal",
+    "assets/prefabs/voiceaudio/soundlight/ui.dialog.soundlight.prefab/Panel/Settings/Background/Speed/RustOption.Normal"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/78.4",
+   "image_type": "simple",
+   "used": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.slotmachine.prefab/Payouts/Buttons/Raise",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.frankensteintable.prefab/Controls/Panel/Off/Switch On",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.mixingtable.prefab/Controls/Panel/Off/Switch On"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "BAB1A8/25.1",
+   "image_type": "simple",
+   "used": 6,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/TopLeftButtons/Changelog.Toggle",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.toolcupboard.prefab/CostPanel/Construction storage/CloseStorage",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.apartment-upkeep.prefab/ToolPanel/Construction storage/CloseStorage"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "A8A29E/0",
+   "image_type": "simple",
+   "used": 5,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.alarm.prefab/Slider/RustInput",
+    "UI.Dialog.IOConfig.DigitalClock.Alarm/Slider/RustInput",
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/Panel/Panel/Alarms/UI.IOConfig.DigitalClock.Alarm/Slider/RustInput"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/14.12",
+   "image_type": "filled",
+   "used": 5,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.alarm.prefab/Slider/Gauge",
+    "UI.Dialog.IOConfig.DigitalClock.Alarm/Slider/Gauge",
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.hbhf.prefab/Panel/Panel/Panel/RustSlider.Normal/Slider"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "504D48/60",
+   "image_type": "tiled",
+   "used": 5,
+   "examples": [
+    "assets/prefabs/voiceaudio/boombox/ui.dialog.radio.prefab/Panel/Mid/Left",
+    "assets/prefabs/deployable/playerioents/industrialconveyor/ui.dialog.conveyorfilter.prefab/Panel/Mid/Left",
+    "assets/prefabs/misc/artist_dlc/ornate frame/ui.dialog.ornateframeconfig.prefab/Panel/Mid/Left"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "A5DD43/11.6",
+   "image_type": "filled",
+   "used": 5,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Health/PendingHealth/bar",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Vitals.Main/Health/PendingHealth/bar",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Vitals.Main/Health/PendingHealth/bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "838383/7.84",
+   "image_type": "tiled",
+   "used": 5,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Right/Container/BrushType/Body/ClampStampButton",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Right/Container/BrushType/Body/ClampStampButton",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.prefab/Right/Container/BrushType/Body/ClampStampButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "BAB1A8/4.71",
+   "image_type": "tiled",
+   "used": 5,
+   "examples": [
+    "assets/content/ui/ui.dialog.rentableshop.prefab/Panel/Mid/ConvoBox_Available",
+    "assets/content/ui/ui.dialog.rentableshop.prefab/Panel/Bottom",
+    "assets/content/ui/ui.dialog.rentableshop.prefab/Panel/Mid/ReceiveBox"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "27241D/90.2",
+   "image_type": "tiled",
+   "used": 5,
+   "examples": [
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.Recording",
+    "GameUI.Hud/Inset/GameUI.Hud.Restrained",
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.Recording"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "AF8D45/49.41",
+   "image_type": "tiled",
+   "used": 5,
+   "examples": [
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag (1)",
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag",
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag (2)"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2E2E2E/98.82",
+   "image_type": "tiled",
+   "used": 5,
+   "examples": [
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag (1)/TimeLocked",
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag/TimeLocked",
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag (2)/TimeLocked"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2E2E2E/78.04",
+   "image_type": "tiled",
+   "used": 5,
+   "examples": [
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag/Unavailable/Overlay",
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag (2)/Unavailable/Overlay",
+    "GameUI.DeathScreen/Container/BottomBar/RespawnPoints/Mask/RespawnPointsContent/UI.Deathscreen.Respawn.Sleepingbag (1)/Unavailable/Overlay"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1C1A16",
+   "image_type": "tiled",
+   "used": 5,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Restrained/Root/Slider/Background",
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.Recording/RecordingRoot/Slider/Background",
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.Recording/RecordingRoot/Slider/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "371209",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/TitleBar/CloseButton",
+    "UICanvas/UI.MLRSUI/Display/Inner/TitleBar/CloseButton",
+    "UICanvas/UI.MLRSUI/Display/Inner/TitleBar/CloseButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FFFFFF/6.27",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.alarm.prefab/ToggleButton",
+    "UI.Dialog.IOConfig.DigitalClock.Alarm/ToggleButton",
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/MuteButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "4F4F4F",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Controls/Save/AutosaveOptions",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Body/Controls/Save/AutosaveOptions",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.prefab/Body/Controls/Save/AutosaveOptions"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "4FB0F4/71.6",
+   "image_type": "filled",
+   "used": 4,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Thirst/bar",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Vitals.Main/Thirst/bar",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Vitals.Main/Thirst/bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "A5DD43/62.2",
+   "image_type": "filled",
+   "used": 4,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Health/bar",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Vitals.Main/Health/bar",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Vitals.Main/Health/bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FB8B39/57.8",
+   "image_type": "filled",
+   "used": 4,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Hunger/bar",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Vitals.Main/Hunger/bar",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Vitals.Main/Hunger/bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FFFC72/62.2",
+   "image_type": "filled",
+   "used": 4,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/AStamina/bar",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Vitals.Main/AStamina/bar",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Vitals.Main/AStamina/bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FFFC72/11.6",
+   "image_type": "filled",
+   "used": 4,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/AStamina/MaxStamina/bar",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/GameUI.Hud.Vitals.Main/AStamina/MaxStamina/bar",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Vitals.Main/AStamina/MaxStamina/bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "4F4734",
+   "image_type": "tiled",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Body/Controls/Save/AutosaveOptions/ToggleOptionsDisplay/OFF",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Controls/Save/AutosaveOptions/ToggleOptionsDisplay/OFF",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.prefab/Body/Controls/Save/AutosaveOptions/ToggleOptionsDisplay/OFF"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "40403D/60",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Float/BottomRight/KeyboardShortcuts/ShowKeyboardShortcutsButton",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Float/BottomRight/KeyboardShortcuts/ShowKeyboardShortcutsButton",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.tattoo.update.prefab/Float/BottomRight/KeyboardShortcuts/ShowKeyboardShortcutsButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "414141",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Float/FavouriteColours/AddColourButton",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Float/FavouriteColours/AddColourButton",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.tattoo.update.prefab/Float/FavouriteColours/AddColourButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FFFFFF",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "UI.Item.Option",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/options/scroll/options-contents/Item.Option 1",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/options/scroll/options-contents/UI.Item.Option"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "222222",
+   "image_type": "tiled",
+   "used": 4,
+   "examples": [
+    "GameUI.DeathScreen/Container/TopBar/SafezoneInfo",
+    "GameUI.DeathScreen/Container/BottomBar",
+    "GameUI.DeathScreen/Container/TopBar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/86.27",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vehicleediting.prefab/InternalLiquidsPanel/Liquid/ExtractCrude",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.chickencoop.prefab/FoodWater/Panel/Buttons/btnFrom",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vehicleediting.prefab/InternalLiquidsPanel/Liquid/btnFrom"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "B23401/54.7",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.cookingworkbench.prefab/Controls/Panel/On/Switch Off",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.recycler.prefab/Controls/Panel/On/Switch Off",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.mixingtable.prefab/Controls/Panel/On/Switch Off"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924/0",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/plugins/rust.ui/controls/rustbutton.toolbar.normal.prefab",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.muteplayer.prefab/Panel/Window/FindPlayer/ContentMuteList/MuteList",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.reportplayer.prefab/Panel/Window/FindPlayer/Content/FriendsList"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "B23401",
+   "image_type": "simple",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Bottom/TopLayout/Prototype/CantAffordPrototype",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Bottom/CantAfford",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Bottom/TopLayout/Prototype/PrototypeFailed"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "13FF00/54.7",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.sellorderadmindisplay.prefab/SellOrder/Element/BuyButton",
+    "UI.SellOrderAdminDisplay/SellOrder/Element/BuyButton",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/Controls/ExistingSellOrders/Sell Order Container/UI.SellOrderAdminDisplay/SellOrder/Element/BuyButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C34F3C",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.alarm.prefab/DeleteButton",
+    "UI.Dialog.IOConfig.DigitalClock.Alarm/DeleteButton",
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/Panel/Panel/Alarms/UI.IOConfig.DigitalClock.Alarm/DeleteButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "5A3228",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.recordshot.prefab/PreRecord/Bottom/RecordButton",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/EngineUI.DemoPlayback.RecordShot/PreRecord/Bottom/RecordButton",
+    "RootScaled/EngineUI.DemoPlayback/Root/EngineUI.DemoPlayback.RecordShot/PreRecord/Bottom/RecordButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "4D4945/60.39",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.alarm.prefab",
+    "UI.Dialog.IOConfig.DigitalClock.Alarm",
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/Panel/Panel/Alarms/UI.IOConfig.DigitalClock.Alarm"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2D2C27",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.recordshot.prefab/PreRecord/Bottom/Cancel",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/EngineUI.DemoPlayback.RecordShot/PreRecord/Bottom/Cancel",
+    "RootScaled/EngineUI.DemoPlayback/Root/EngineUI.DemoPlayback.RecordShot/PreRecord/Bottom/Cancel"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C51700",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "assets/prefabs/deployable/computerstation/rcbookmarkentry.prefab/Disconnect",
+    "RCBookmarkEntry/Disconnect",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/Devices/Scroll View/Viewport/Content/RCBookmarkEntry/Disconnect"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "65B6ED",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ButtonRoot/Play/OpenRoot",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.folder.prefab/ButtonRoot/Play/OpenRoot",
+    "RootScaled/EngineUI.DemoPlayback/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ButtonRoot/Play/OpenRoot"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "3D3D3D/68.63",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "assets/prefabs/deployable/vendingmachine/ui/stats/adminmenustats.singleentry.prefab/Body",
+    "assets/prefabs/deployable/vendingmachine/ui/stats/adminmenustats.emptyentry.prefab",
+    "assets/prefabs/deployable/vendingmachine/ui/stats/adminmenustats.entry.prefab/Body"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "605C51",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.fireworks.design.prefab/Panel/ColorPicker/White",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.stats.prefab/StatsUI/Tabs/RustButton.Toggle",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.fireworks.design.prefab/Panel/Tools/Editor/Placer"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "assets/content/ui/gameui/ui.sellorder.prefab/SellOrder/Element/Buy Section/SellItemControls/add",
+    "assets/content/ui/gameui/ui.sellorder.prefab/SellOrder/Element/Buy Section/SellItemControls/InputField",
+    "assets/content/ui/gameui/ui.sellorder.prefab/SellOrder/Element/Buy Section/SellItemControls/minus"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FFFFFF",
+   "image_type": "filled",
+   "used": 3,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/Old/Outer/AvailableInputs/AvailableInputUI/DismountSlider/Slider",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/Outer/AvailableInputs/AvailableInputUI/DismountSlider/Slider",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/OldUI/Basis/Top/AvailableInputs/AvailableInputUI/DismountSlider/Slider"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "38342E",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.trophy.prefab/Panel/MissingData",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.trophy.prefab/Panel",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.fireworks.design.prefab/Panel/Body"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "5D7239/60",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "assets/prefabs/voiceaudio/boombox/ui.dialog.radio.prefab/Panel/Mid/Left/Bar",
+    "assets/prefabs/deployable/playerioents/industrialconveyor/ui.dialog.conveyorfilter.prefab/Panel/Mid/Left/Bar",
+    "GameUI.Hud/Inset/GameUI.Hud.Recorder/Panel/Bottom/Left/Bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "536534",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Raiding Allowed",
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Buffed",
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Can Build"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D201F",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Bottom/TopLayout/Prototype/PrototypeScrapCost",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/PlayerScrapTotal",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Bottom/ScrapCost"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1F6BA0/70.59",
+   "image_type": "simple",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.chickencoop.prefab/FoodWater/Panel/Buttons/btnTo",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vehicleediting.prefab/EditGroup/Recycle/RecycleButton",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.watercatcher.prefab/Filling/Panel/Buttons/btnTo"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D201F/39.22",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Information/Information/Icon/toggleFavourite",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Information/Information/Stats/amount",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Information/Information/Stats/time"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "CD412B",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/CombatZone",
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Rent Due",
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Decaying"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "050505/81.18",
+   "image_type": "tiled",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.reportbug.prefab/DialogBackground/Grey",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.reportplayer.prefab/DialogBackground/Grey",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.muteplayer.prefab/DialogBackground/Grey"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "353430",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/Playback/DemoPlayback/DemoDubbing/SaveOptions/SaveAs",
+    "RootScaled/EngineUI.DemoPlayback/Root/Playback/DemoPlayback/DemoDubbing/SaveOptions/SaveAs"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C4C4C4/34.12",
+   "image_type": "filled",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/Playback/DemoPlayback/ShotProgress/ShotProgress/Slider",
+    "RootScaled/EngineUI.DemoPlayback/Root/Playback/DemoPlayback/ShotProgress/ShotProgress/Slider"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D201F/98.04",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rockpaperscissors.prefab/RPSPanel",
+    "GameUI.Hud/Inset/Overlay/UI.Dialog.RockPaperScissors/RPSPanel"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "111111/20",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "MenuUI2_DemosWindow_Item",
+    "assets/bundled/prefabs/ui/menu2/_modals/demos/menuui2_demoswindow_item.prefab"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1F6BA0/93.73",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/prefabs/misc/marketplace/ui.dialog.marketterminal.prefab/GettingStartedTip",
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.GameTip"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "111111/99.22",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_friendlist.prefab/Body/friends-list",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Footer/Container/MenuUI2_FriendList/Body/friends-list"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "8E8888/68.24",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/AlarmConfigPopup/Panel/GameObject/m",
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/AlarmConfigPopup/Panel/GameObject/h"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "100705/76.08",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/prefabs/misc/marketplace/ui.dialog.marketterminal.prefab/VendingSearch/SearchRoot/ScrollContent/Content/SearchStoreEntry",
+    "assets/prefabs/misc/marketplace/ui.dialog.search.storeentry.prefab"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/49.41",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/Controls/ExistingSellOrders/UI.Deathscreen.Respawn",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/Controls/AddSellOrder/AddSellOrderButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2A2A21",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.stats.prefab/StatsUI/Tabs/RustButton.Toggle",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.stats.prefab/StatsUI/Tabs/RustButton.Toggle"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "484848",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/SeeStatsButton",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.stats.prefab/SeeStatsButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "212121",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Right/Top/GameUI.Hud.EmojiGallery",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Right/Top/GameUI.Hud.EmojiGallery/RustInput.Normal"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "100705/85.1",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/prefabs/misc/marketplace/ui.dialog.marketterminal.prefab/ShopDetails",
+    "assets/prefabs/misc/marketplace/ui.dialog.marketterminal.prefab/VendingSearch/SearchRoot"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C1BFC1",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/Exit",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/Devices/Accept"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1F6BA0/80",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "assets/prefabs/misc/marketplace/ui.dialog.marketterminal.prefab/PendingOrders",
+    "assets/prefabs/misc/marketplace/ui.dialog.marketterminal.prefab/PowerInfo"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "7D3C32",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Raiding Blocked",
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Building Blocked"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "BAB1A8/12.55",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "GameUI.Clan/Inset/Content/Main/Frame/Tabs/Layout/Announcement",
+    "GameUI.Clan/Inset/Content/Main/Frame/Body/Settings/Colors/White"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "26241E/45.49",
+   "image_type": "filled",
+   "used": 2,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Wounded/WoundedText/ExplanationText/Panel/GameUI.Hud.Wounded.Stat/BarBackground",
+    "GameUI.Hud/Inset/GameUI.Hud.Wounded/WoundedText/ExplanationText/Panel/GameUI.Hud.Wounded.Stat (1)/BarBackground"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924/95.29",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/plugins/rust.ui/controls/menu.normal.prefab/Border",
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.TeamDock/InviteAcceptPanel/Controls/Reject"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "AA4734",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "GameUI.DeathScreen/Container/TopBar/DeathInfoLayout_LifeInfographic/WithWeapon/InfoBox",
+    "GameUI.DeathScreen/Container/TopBar/DeathInfoLayout_LifeInfographic/KillerName/InfoBox"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D201F/78.82",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Bottom/TopLayout/SingleCost",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Bottom/TopLayout/Prototype"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "504D48/80",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "GameUI.ConversationScreen/RightSideLayoutGroup/GameUI.ConversationScreen.AnimalSaleInfo/Contents/RewardHeader/NameEntry (1)",
+    "GameUI.ConversationScreen/RightSideLayoutGroup/GameUI.ConversationScreen.MissionInfo/Contents/RewardHeader/NameEntry (1)"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "16160D/0",
+   "image_type": "tiled",
+   "used": 2,
+   "examples": [
+    "assets/plugins/rust.ui/controls/tabcontrol.normal.prefab/Tabs",
+    "assets/plugins/rust.ui/controls/tabcontrol.vertical.prefab/Tabs"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "403C33",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "assets/plugins/rust.ui/controls/tabcontrol.normal.prefab/Panels",
+    "assets/plugins/rust.ui/controls/tabcontrol.vertical.prefab/Panels"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "CD412B",
+   "image_type": "simple",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vehicleediting.prefab/DestroyPanel/RepairButton",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.slotmachine.prefab/Payouts/Buttons/Lower"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "95BF4B",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "PaintingFavouriteColourButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "92A76C",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/AlarmConfigPopup/Panel/Buttons/Yes"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "656565",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/content/ui/gameui/ui.sellorder.prefab/SellOrder/Element/Buy Section/BuyButton/OutOfStockNotification"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "56302A",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/content/ui/gameui/ui.sellorder.prefab/SellOrder/Element/Buy Section/BuyButton/CantAffordNotification"
+   ]
+  },
+  {
+   "sprite": "ui.background.tiletex.psd",
+   "color": "2B2924/84.31",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/DialogBackground/Panel"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "4B4B4B",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/Devices/BookmarkEntryField"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "000000",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/DialogbackgroundOpaque/Grey"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "3F4245",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/prefabs/deployable/vendingmachine/ui/stats/adminmenustats.entry.prefab/Time/Image"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "D5CBC3/68.24",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/Panel/Panel/AddButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "67625C",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/AlarmConfigPopup/Panel/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "5093C5",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/menuui2_bootstrap.prefab/PageContainer/ErrorPanel/HelpButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "424242/25.1",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/DialogBackground/Grey"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924/85.1",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/DialogBackground/Panel"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "000000/40",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/prefabs/misc/birthday_balloons_2025/ui.dialog.balloonconfig.prefab/Panel/Bottom/ButtonHeader/RustButton.Normal (1)"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/1.96",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/Panel/Panel/Placeholder"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "365984",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/content/ui/gameui/ui.item.pending.prefab"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "E87563",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ioconfig/ui.dialog.ioconfig.digitalclock.prefab/Panel/AlarmConfigPopup/Panel/Buttons/No"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "7E9A4E/50.2",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/prefabs/misc/birthday_balloons_2025/ui.dialog.balloonconfig.prefab/Panel/Bottom/ButtonHeader/RustButton.Normal"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "C2CAB3",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/CustomVitalTemplate"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "191919",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/techtree/ui.techtree.entry.prefab/AnimationParent/Background_AbleToUnlock/Background (1)"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "26241E/74.12",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.repairbench.prefab/LootGrid/SkinLinkButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "5D7239",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Restrained/Root/Slider/Fill Area/Fill"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "8FC72E",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Wounded/WoundedText/ExplanationText/Panel/GameUI.Hud.Wounded.Stat (1)/FillBar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1A1814",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/plugins/rust.ui/controls/container.popup.normal.prefab/Canvas"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1A1916",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/plugins/rust.ui/controls/container.popup.left.prefab/Canvas"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "504D48",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.DeathScreen/Container/TopBar/DeathInfoLayout_LifeInfographic/Distance/InfoBox"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "3F432A",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/techtree/ui.techtree.entry.prefab/AnimationParent/Background_Unlocked/Background (1)"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "B23925",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Recorder/Panel/Bottom/RecordButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "294E67",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/UI.Vital.Workbench 2"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924/74.7",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "UI Background/Blur"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "3B3936/59.61",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Recorder/ConfirmationPopup/Background"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "4D4C48/98.43",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "GameUI.DeathScreen/Container/TopBar/DeathInfoLayout_LifeInfographic/OpenStats"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/6.27",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Right/Contents/QuickCraft/Empty"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/0",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Inventory"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/3.92",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Info"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "838383/0",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/plugins/rust.ui/controls/blocker.normal.prefab"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2E3C16/79.7",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.watercatcher.prefab/Amount/Panel/Image"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "27241D/98.43",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/prefabs/tools/map/ui/ui.map.vendor.singlevendor.prefab/Backing"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "395364",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/techtree/ui.techtree.entry.prefab/AnimationParent/Background_Selected/Background (1)"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "E77C0E/62.2",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Pet/bar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "151413/78.04",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.reportplayer.prefab/Panel/Window/GetInformation/Content/RecentReport"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "93429A",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/ModifyClan"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "CF0000",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Wounded/WoundedText/ExplanationText/Panel/GameUI.Hud.Wounded.Stat/FillBar"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "151413/50.2",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Bottom/TopLayout/WorkbenchRoot"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "DDDDDD",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/session/menuui2_session.prefab/MenuUI2_RustPlus"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "808080/54.7",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.recycler.prefab/Controls/Panel/Disabled/Disabled Button"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "BF5300",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vehicleediting.prefab/EditGroup/Repair/CarLocks/RemoveButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "96B75B",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.reportbug.prefab/Panel/Window/GetInformation/Content/Reason/ButtonGroup.Normal/RustButton.ButtonGroup.Compact"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "738D45/78.43",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.watercatcher.prefab/Amount/Panel/Image/ProgressInner"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "5D7238/29.8",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.DeathScreen/Container/BottomBar/UI.Deathscreen.Respawn"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "825534",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/UI.Vital.Workbench 3"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D1B17/98.04",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.AI/Panel"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "151413/94.12",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.muteplayer.prefab/Panel/Window/FindPlayer/SearchList"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1E1E1E/86.27",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Oxygen"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "AAEE31/94.12",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.TeamDock/InviteAcceptPanel/Controls/Accept"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "546732",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/Comfort"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "526334",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/UI.Vital.Workbench 1"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "566A33",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Vitals/Notices/DecayProtect"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "F7EBE1/27.84",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.TeamDock/NoTeamPanel/CreateTeam"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "FFF8F2/2.75",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vendingmachine.customer.prefab/Insert/Body/TableHeader"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "4D4C48/68.63",
+   "image_type": "simple",
+   "used": 1,
+   "examples": [
+    "GameUI.DeathScreen/Container/TopBar/ReportButton"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "33312B/0",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/plugins/rust.ui/controls/form.horizontal.normal.prefab"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "6A2216",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "assets/content/ui/gameui/ui.item.dropped.prefab"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "2B2924/98.82",
+   "image_type": "tiled",
+   "used": 1,
+   "examples": [
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.TeamDock/TeamPanel/Left/MemberPanel/EditRoot"
+   ]
+  },
+  {
+   "sprite": "ui.background.tile.psd",
+   "color": "1D1D1D/40",
+   "image_type": "filled",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/techtree/ui.techtree.entry.prefab/AnimationParent/Background_Locked/Background"
+   ]
+  }
  ]
 }

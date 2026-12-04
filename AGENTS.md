@@ -148,6 +148,8 @@ The sprite is the picture the colour is painted on (Unity multiplies them). Read
 
 The grain is faint. It shows on dark colours and on bright colours at low opacity. On white it is almost invisible.
 
+The game puts the grain under almost every flat coloured surface of the in-game UI, not only loot cells: buttons (`2B2924`, green `738D45`, red `B23925`), inputs and dropdowns (`414B31`), condition bars (`738D45`), the health and food panels (`F7EBE1/3`), map popups (`131313/50` to `/82`) and the grey dialog backdrop (`838383/25`). 8,861 elements in all, see `effects/README.md`.
+
 ### Inventory and loot cells
 
 | Part | Sprite | Colour |
@@ -269,3 +271,4 @@ Rules 1 to 6 describe how the game's own styles use the colours. Rule 7 is a CUI
    `all/screen_colors.json`.
 9. Text is Roboto Condensed Bold, mostly in capitals, 12 to 18 in size. Never use a default sans font.
 10. Keep slot sizes, gaps and paddings on the game's numbers (62 slots, gaps 4 to 8, paddings 6 to 16).
+11. Put the grain sprite `assets/content/ui/ui.background.tile.psd` under every flat coloured panel, button, input and bar. Leave it out only on text, icons and pictures.

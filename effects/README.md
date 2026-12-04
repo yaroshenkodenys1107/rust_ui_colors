@@ -109,6 +109,43 @@ colours, and very faint at low opacity. On a pure white element it looks like pl
 | `assets/content/ui/ui.background.rounded.pixelated.png` | 16 x 16 | 6 on each side | white, small pixel-style corners |
 | `assets/content/ui/roundedbutton.png` | 256 x 65 | none | white rounded button shape |
 
+### Where the grain is used on the screens
+
+From the client screens (2026-12-03): the grain sprite is under 8861 elements in 220 colour combinations, not only loot cells. Almost every flat coloured surface of the in-game UI is painted on it: buttons, inputs, dropdowns, bars, cells, headers and popups. The newer main menus (`menuui2_*`) mostly use no sprite. Image type: simple = stretched, tiled = repeated at full size, filled = a bar that fills. All rows are in `effects.json` (`grain_uses`).
+
+| Colour | Type | Used | What it is | Example |
+|---|---|---|---|---|
+| `738D45` | filled | 1061 | item condition bar, sliders | `Item.Icon_Furnace/occupiedContents/condition/Condition` |
+| `738D45/0` | tiled | 1018 | slot highlight (shown on hover) | `Item.Icon_Furnace/highlightImage` |
+| `738D45/12.55` | simple | 1018 | condition bar track | `Item.Icon_Furnace/occupiedContents/condition` |
+| `9D583C/90.9` | filled | 1018 | lost max condition (red-brown part of the bar) | `em.Icon_Furnace/occupiedContents/condition/MaxCondition` |
+| `F7EBE1/3.53` | tiled | 971 | inventory and loot cell | `splay.prefab/SellOrder/Element/Currency/backgroundImage` |
+| `FFFFFF/1.57` | tiled | 533 | loadout item cell | `y/Grid/EngineUI2_Loadouts_LoadoutButton_Item/Background` |
+| `738D45` | simple | 214 | green confirm button | `EditPopup/BottomLayout/ButtonRow/RustButton.Success (1)` |
+| `F7EBE1/3.92` | tiled | 213 | loot header, sell order row | `nding machine/ui.sellorderadmindisplay.prefab/SellOrder` |
+| `2B2924` | simple | 209 | normal button | `in_ugc_pattern.prefab/MultiRoot/Button_IncrementForward` |
+| `414B31` | simple | 187 | green input field | `lder/ShotList/ShotEntry (1)/RenameRoot/RustInput.Normal` |
+| `B23925` | simple | 155 | red delete button | `ilScroller/VoicemailContainer/VoicemailEntry (1)/Remove` |
+| `F7EBE1` | simple | 151 | friend row (tinted by code) | `SteamUserButton` |
+| `738D45/0` | simple | 140 |  | `/UI.Map.TeamInterestPoint/EditPopup/Header/DeleteButton` |
+| `F7EBE1/0` | tiled | 126 |  | `inner/Panel (1)/TemperatureResilience/Slider/Background` |
+| `414B31` | tiled | 120 | dropdown | `nu.stats.prefab/StatsUI/TimescaleFilter/Dropdown.Normal` |
+| `222222` | simple | 117 | context menu row | `kerList/friends-list_body/context-menu/add-friend-steam` |
+| `F7EBE1/7.84` | tiled | 93 | vending and market header | `dialogs/vending machine/ui.vendingoverlay.prefab` |
+| `F7EBE1/25.3` | tiled | 84 | stat bar fill | `n/inner/Panel (1)/MinigunSlowDown/Slider/Fill Area/Fill` |
+| `738D45/89.41` | tiled | 62 | emoji skin picker | `home/social/menuui2_chatold.prefab/EmojiPopup/SkinArray` |
+| `292929` | tiled | 60 | music toggle off | `ist/Column Container/Tracklist_Row (6)/toggle-music/off` |
+| `738D45` | tiled | 54 | chat bar button | `Body/Bottom/Chat/GameUI.Hud.Chat/Input Bar/OpenMuteList` |
+| `000000/10.2` | simple | 46 | see-through input | `tPoint/EditPopup/BottomLayout/LabelRow/RustInput.Normal` |
+| `131313/50.2` | tiled | 44 | map marker popup | `estPoints/UI.Map.TeamInterestPoint/EditPopup/Background` |
+| `131313/81.57` | tiled | 44 | map marker popup bottom | `Map.TeamInterestPoint/EditPopup/BottomLayout/Background` |
+| `C4C4C4/4.71` | tiled | 40 |  | `demoplayback.prefab/Root/Playback/DemoPlayback/ShotName` |
+| `FFFFFF` | tiled | 35 |  | `menu2/_modals/menuui2_modal_premiumfaq.prefab/Body` |
+| `838383/25.1` | tiled | 32 | grey backdrop behind dialogs | `UI.Dialog.AssignToFriend/DialogBackground/Grey` |
+| `000000/25.1` | simple | 31 |  | `nt/Main/Frame/Body/Announcement/Header/Right/CancelMotd` |
+| `27241D` | tiled | 29 | demo editor panels | `engine2/demo/engineui.demoplayback.keyframetrack.prefab` |
+| `F7EBE1/3.14` | tiled | 25 | health, thirst and food panels | `dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/ShieldHelath` |
+
 ## How the inventory and loot cells are built
 
 These are the elements of the game's own inventory and loot screens. Format: element name, sprite, colour.
