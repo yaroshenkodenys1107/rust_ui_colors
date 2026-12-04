@@ -1,0 +1,3140 @@
+{
+ "source": "Read on 2026-12-04 from the Rust CLIENT game files (game update of 2026-12-03): `Bundles/shared/assetscenes.bundle` (the screens), `Bundles/ui/store.bundle` and `Bundles/shared/content.bundle`.",
+ "notes": {
+  "outline": "UnityEngine.UI.Outline: copies of the graphic moved by distance [x, y] in 4 directions, drawn in color",
+  "shadow": "UnityEngine.UI.Shadow: one copy moved by distance [x, y] (y negative = down)",
+  "uishadow": "UIEffect UIShadow: style 1 = shadow, blur = blur factor",
+  "trueshadow": "TrueShadow: a real soft shadow. size = blur radius px, spread 0..1, angle in degrees (90 = straight down), distance px",
+  "gradient": "UIEffect UIGradient: dir 0 horizontal (c1 left, c2 right), 1 vertical (c1 top, c2 bottom), 2 angle, 3 diagonal; off1 moves the middle",
+  "border": "UIBorder: line width per side [top, right, bottom, left] and corner radii [top-left, top-right, bottom-right, bottom-left]",
+  "square_border": "SquareBorder: four lines of size px around an item slot",
+  "canvas_group": "CanvasGroup alpha fades a whole group"
+ },
+ "outline": [
+  {
+   "color": "000000/50",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 283,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.Consumable/inner/Panel (1)/HorseDungProductionBoost/Contents",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.ArmorInsert/inner/Panel (1)/Explosion/Contents",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.ArmorInsert/inner/Panel (1)/Cold/Contents"
+   ]
+  },
+  {
+   "color": "000000",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 116,
+   "examples": [
+    "assets/prefabs/misc/easter/ui/gameui.hud.easterhuntnotify.prefab/Warning/Image",
+    "assets/prefabs/misc/easter/ui/gameui.hud.easterhuntnotify.prefab/HuntNote/EggRight",
+    "assets/prefabs/misc/easter/ui/gameui.hud.easterhuntnotify.prefab/Warning/Text"
+   ]
+  },
+  {
+   "color": "000000/70.2",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 64,
+   "examples": [
+    "assets/prefabs/misc/easter/ui/gameui.hud.easterscoreboard.prefab/Layout/BunnyEntry/EggAmount",
+    "assets/prefabs/misc/easter/ui/gameui.hud.easterscoreboard.prefab/Layout/BunnyEntry/UserName",
+    "assets/prefabs/misc/halloween/ui/gameui.hud.halloweenscoreboard.prefab/Layout/BunnyEntry/EggAmount"
+   ]
+  },
+  {
+   "color": "000000",
+   "distance": [
+    2.0,
+    2.0
+   ],
+   "graphic_alpha": 1,
+   "count": 53,
+   "examples": [
+    "WorldUI/Lower Text",
+    "WorldUI/Lower Text",
+    "WorldUI/Lower Text"
+   ]
+  },
+  {
+   "color": "000000/50.98",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 20,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/ActiveUsage/Icon",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/Interference/Icon",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/InfinitePower/Icon"
+   ]
+  },
+  {
+   "color": "4A5167/44.71",
+   "distance": [
+    -1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 13,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/_prefabs/friends-list_body.prefab/friends-list_footer-link-discord/Discord/Discord_Button",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Bottom/Chat/GameUI.Hud.Chat/DMPickerList/friends-list_body/friends-list_footer-link-discord/Discord/Discord_Button",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/friends-list_footer-link-discord/Discord/Discord_Button"
+   ]
+  },
+  {
+   "color": "000000/50",
+   "distance": [
+    2.0,
+    -2.0
+   ],
+   "graphic_alpha": 1,
+   "count": 13,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/Controls/NameControls/StoreNameTitle",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/Controls/ExistingSellOrders/ExistingSellOrderTItle",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/old/ui.vendingadminmenuold.prefab/Controls/AddSellOrder/AddSellOrderTitle"
+   ]
+  },
+  {
+   "color": "000000/85.88",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 3,
+   "examples": [
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint/Information/Description/UI.InfoPanel.Armor/inner/Panel (1)/CandyVision/Label",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.techtree.prefab/TechTreeRoot/Contents/Overlay/SidePanel/SelectedNodeUI/Middle/ItemDescriptionContents/UI.InfoPanel.Armor/inner/Panel (1)/CandyVision/Label",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Vertical/Horizontal/Left/ArmorInformation/inner/Panel (1)/CandyVision/Label"
+   ]
+  },
+  {
+   "color": "000000",
+   "distance": [
+    2.0,
+    -2.0
+   ],
+   "graphic_alpha": 1,
+   "count": 2,
+   "examples": [
+    "assets/prefabs/player/player_nametag.prefab/Text",
+    "UIRoot/WorldUI (1)/BlockInfo"
+   ]
+  },
+  {
+   "color": "FFFFFF/35.29",
+   "distance": [
+    0.003,
+    0.012
+   ],
+   "graphic_alpha": 1,
+   "count": 1,
+   "examples": [
+    "UIRoot/WorldUI/UI Box"
+   ]
+  }
+ ],
+ "shadow": [
+  {
+   "color": "000000/74.9",
+   "distance": [
+    8.0,
+    -8.0
+   ],
+   "graphic_alpha": 1,
+   "count": 617,
+   "examples": [
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/ClanContainer/ClanPosition (1)/NameTag",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/ClanContainer/ClanPosition (1)/NameTag",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/UI.Map.DeathPoint/NameTag"
+   ]
+  },
+  {
+   "color": "000000/78.04",
+   "distance": [
+    0.0,
+    -1.97
+   ],
+   "graphic_alpha": 1,
+   "count": 87,
+   "examples": [
+    "MenuUI2_Store_Premium_SkinItem/AnimatedContainer/Container/Body/TagHeader",
+    "MenuUI2_Store_Premium_SkinItem_Plain/AnimatedContainer/Container/Body/TagHeader",
+    "MenuUI2_Store_General_SkinTile_NoPrice/AnimatedContainer/Container/Body/TagHeader"
+   ]
+  },
+  {
+   "color": "000000/26.27",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "graphic_alpha": 1,
+   "count": 42,
+   "examples": [
+    "MenuUI2_Store_Premium_SkinItem_Plain/AnimatedContainer/Container/Header/OwnedTag/TagOwned",
+    "MenuUI2_Store_General_SkinTile_NoPrice/AnimatedContainer/Container/Header/OwnedTag/TagOwned",
+    "MenuUI2_Store_Premium_SkinItem/AnimatedContainer/Container/Header/OwnedTag/TagOwned"
+   ]
+  },
+  {
+   "color": "000000/20.78",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "graphic_alpha": 1,
+   "count": 29,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings_popupwarning_safemode.prefab/WarningDialog/Box/Body/Footer/Button_Understand",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/MenuUI2_Component_Popup_Warning/WarningDialog/Box/Body/Footer/Button_Leave",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings_popupwarning_safemode.prefab/WarningDialog/Box/Body/Footer/Button_Leave"
+   ]
+  },
+  {
+   "color": "000000/50",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 13,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Thirst/bar/text 1",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Health/text",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Hunger/bar/text 1"
+   ]
+  },
+  {
+   "color": "000000/89.41",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 12,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Thirst/icon",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Health/icon",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Vitals.Main/Hunger/icon"
+   ]
+  },
+  {
+   "color": "2C2723/67.84",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 10,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/Input (3)/RightText",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/Input (2)/RightText",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/Input (1)/RightText"
+   ]
+  },
+  {
+   "color": "2C2723/74.9",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 10,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/Input (1)/LeftText",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/Input/LeftText",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ParentPanel/Input (3)/LeftText"
+   ]
+  },
+  {
+   "color": "000000/73.33",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 9,
+   "examples": [
+    "GameUI.DeathScreen/Container/TopBar/DeathInfoLayout_LifeInfographic/WithWeapon/InfoBox/SpriteIcon",
+    "GameUI.DeathScreen/Container/LifeStats/Viewport/Content/KillsRoot/AnimalsKilled/SpriteIcon",
+    "GameUI.DeathScreen/Container/LifeStats/Viewport/Content/WeaponsRoot/GameUI.DeathScreen.Infographic.LineStatWeapon/SpriteIcon"
+   ]
+  },
+  {
+   "color": "2B2B2B",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "graphic_alpha": 1,
+   "count": 7,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools_navigation.prefab/Navigation/Button_CopyPastes",
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools_navigation.prefab/Navigation/Button_ServerAdmin",
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools_navigation.prefab/Navigation/Button_Items"
+   ]
+  },
+  {
+   "color": "000000",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 7,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/ActionPrompt/ActionPromptLabel",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/ActiveRC/Label (2)",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/CurrentTime/CurrentTimeLabel"
+   ]
+  },
+  {
+   "color": "000000/50",
+   "distance": [
+    2.0,
+    -2.0
+   ],
+   "graphic_alpha": 1,
+   "count": 4,
+   "examples": [
+    "assets/content/ui/ui.dialog.rentableshop.prefab/Panel/Top/Circle",
+    "CraftingQueue.Icon/Cancel",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Left/Queue/Panel/CraftingQueue.Icon (1)/Cancel"
+   ]
+  },
+  {
+   "color": "2C2723/13.73",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 2,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/WeaponRackInfo/WeaponInfo/Scale/Header/TitleAreaDynamic/SkinName",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/WeaponRackInfo/WeaponInfo/Scale/Header/TitleAreaDynamic/TitleText"
+   ]
+  },
+  {
+   "color": "000000/94.51",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "graphic_alpha": 1,
+   "count": 2,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/WireInfo/CreativeModeText",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/GameUI.Hud.Crosshair.IOEntity/ClearingText"
+   ]
+  },
+  {
+   "color": "000000",
+   "distance": [
+    2.0,
+    -2.0
+   ],
+   "graphic_alpha": 1,
+   "count": 1,
+   "examples": [
+    "OverlayCanvas/PerfText/Text"
+   ]
+  },
+  {
+   "color": "0F0F0F/50.2",
+   "distance": [
+    0.0,
+    -3.0
+   ],
+   "graphic_alpha": 1,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.videoplayer.prefab/Canvas/Area/Controls/Close"
+   ]
+  }
+ ],
+ "uishadow": [
+  {
+   "blur": 1.0,
+   "color": "000000/26.27",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 436,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/warhammer/menuui2_store_dlc_warhammer.prefab/ParentGroup/Body/Left/Box_Body/Texts/Body/Tags/Dates/Release Date",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_packs/exhibit decor pack/menuui2_store_pageoverlay_exhibitdecorpack.prefab/ParentGroup/Body/Left/Box_Body/Texts/Body/Tags/ItemsContained",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_packs/bar games pack/menuui2_store_pageoverlay_bargamespack.prefab/ParentGroup/Body/Left/Box_Body/Texts/Body/Tags/Dates/Release Date"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/29.8",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 286,
+   "examples": [
+    "MenuUI2_Modal_PremiumSubscribe/Popup/SubscriptionInfo/Button_CancelSubscription",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Plans/Plan_Annual/Button_Subscribe",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Plans/Plan_SixMonths/Button_Subscribe"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/37.65",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 200,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/voiceprops/menuui2_store_dlc_voiceprops.prefab/ParentGroup/Body/ImageContainer/TextContainer/Tags/Variants",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/soundtrack/menuui2_store_dlc_soundtrack.prefab/ParentGroup/Body/ImageContainer/TextContainer/Tags/Variants",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/sunburn/menuui2_store_dlc_sunburn.prefab/ParentGroup/Body/ImageContainer/TextContainer/Tags/Item"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/20",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 197,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/engineui2_serveradmin_playerinfopanel.prefab/Body/Body/MutePlayer/Input_MuteDuration",
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/engineui2_serveradmin_playerinfopanel.prefab/Body/Body/BanPlayer/Input_BanReason",
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/engineui2_serveradmin_playerinfopanel.prefab/Body/Body/KickPlayer/Input_KickReason"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/50",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 151,
+   "examples": [
+    "EngineUI2_Console_CommandListEntry",
+    "assets/bundled/prefabs/ui/engine2/developertools/console/engineui2_console_commandlist.prefab/TableContainer/Top Header/Left/Button_Client",
+    "assets/bundled/prefabs/ui/engine2/developertools/console/engineui2_console_commandlist.prefab/TableContainer/Top Header/Left/Button_Server"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/17.65",
+   "distance": [
+    0.0,
+    -2.6
+   ],
+   "style": 1,
+   "count": 108,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_popup_saveloadout.prefab/Scaled/Body/Button_Close",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Main/Button_Close",
+    "MenuUI2_Modal_PremiumManage/Popup/Main/Button_Close"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/20",
+   "distance": [
+    0.0,
+    -1.99
+   ],
+   "style": 1,
+   "count": 100,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_packs/storage boxes/menuui2_store_pageoverlay_storageboxes.prefab/ParentGroup/Button_Back",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_buildingskins/legacy wood/menuui2_store_pageoverlay_legacywood.prefab/ParentGroup/Button_Back",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_hazmat/plague doctor/menuui2_store_pageoverlay_plaguedoctor.prefab/ParentGroup/Button_Back"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/18.43",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 72,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_connectmodal.prefab/Body/HeaderBody/ServerInfo/Tags/MinigameTags/BuildServer/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_connectmodal.prefab/Body/HeaderBody/ServerInfo/Tags/RegionTags/Oceania/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_connectmodal.prefab/Body/HeaderBody/ServerInfo/Tags/MinigameTags/Roleplay/Background"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/21.96",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 37,
+   "examples": [
+    "MenuUI2_Store_General_OverlayCarouselButton/MovingParent/ImageParent/Image",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/section_all-friends/Friends_Viewport/Friends_Content/Friends_Pending/Section_Header",
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_modal_genericitem.prefab/ScaledParent/Body/Container/Gallery/Carousel/Content/MenuUI2_Store_General_OverlayCarouselButton/MovingParent/ImageParent/Image"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/25.49",
+   "distance": [
+    0.0,
+    -1.62
+   ],
+   "style": 1,
+   "count": 21,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_popup_countryselect.prefab/Body/SplitPanels/LeftPanel/Continents/Antarctica",
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_popup_countryselect.prefab/Body/SplitPanels/LeftPanel/Continents/Europe",
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_popup_countryselect.prefab/Body/SplitPanels/LeftPanel/Continents/South America"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/24.71",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 20,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_item.prefab/ScaledParent/Body/Container/Body/Right/Body/Toasts/Toast_Delete/Button_Warning",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_bagcrafting.prefab/ScaledParent/Body/Container/Body/Right/Body/Toasts/Toast_CantCraft/Message_Success",
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_modal_genericitem.prefab/ScaledParent/Body/Container/Body/Right/Body/Toasts/Toast_Warning/Button_Warning"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/50",
+   "distance": [
+    1.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 17,
+   "examples": [
+    "assets/prefabs/deployable/dartboard/ui/new/leaderboardentry.prefab/Name",
+    "assets/prefabs/deployable/dartboard/ui/new/leaderboardentry.prefab/Throws",
+    "assets/prefabs/deployable/dartboard/ui/new/leaderboardentry.prefab/Time"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/25",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 17,
+   "examples": [
+    "MenuUI2_Modal_PremiumPerk/Pages/Page",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Main/Content/Contents/Rows/ItemRowTemplate/Text_Name",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Main/Content/Contents/Rows/FeaturedRowTemplate/Text_Quantity"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/46.67",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 14,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools_navigation.prefab/Navigation/ConsoleGroup/Button_Net",
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools_navigation.prefab/Navigation/ConsoleGroup/Button_Info",
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools.prefab/Body/Navigation/Navigation/ConsoleGroup/Button_Net"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/0",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 13,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/_prefabs/friends-list_body.prefab/friends-list_footer-link-discord/Discord/Discord_Button",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.neon.prefab/Body/Bottom/Chat/GameUI.Hud.Chat/DMPickerList/friends-list_body/friends-list_footer-link-discord/Discord/Discord_Button",
+    "assets/prefabs/deployable/card table/ui/cardgameui.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/friends-list_footer-link-discord/Discord/Discord_Button"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/31.37",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 10,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_chatandparty.prefab/Party_Container/Button_Invite",
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Left/Party_Container/Button_HiddenPartyMember",
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/PremiumGroup/Button_CharacterCreator"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/50.2",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 9,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/console/engineui2_console_commandlist.prefab/TableContainer/Top Header/Right/EngineUI2_SearchBar",
+    "assets/bundled/prefabs/ui/engine2/developertools/devlists/engineui2_searchbar.prefab",
+    "assets/bundled/prefabs/ui/engine2/developertools/console/engineui2_console.prefab/CommandList/TableContainer/Top Header/Right/EngineUI2_SearchBar"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/10",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/SettingsGroup/Options_Settings_Button",
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/PremiumGroup/Options_Premium_Button",
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/NotificationsGroup/Options_Notifications_Button"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/15",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 5,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/SettingsGroup/Options_Quit_Button",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/featured/menuui2_store_featured.prefab/RightColumn/MenuUI2_Store_PremiumTile/AnimatedContainer/PremiumHeader",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/menuui2_store_premiumtile.prefab/AnimatedContainer/PremiumHeader"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/36.08",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 5,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult.prefab/ParentGroup/SkinInfoTexts/TitleContainer",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult.prefab/ParentGroup/SkinInfoTexts/SubtitleContainer",
+    "MenuUI2_Store_CheckoutResult/ParentGroup/SkinInfoTexts/TitleContainer"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/27.84",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_tutorial.prefab/MenuUI2_Component_Popup_Generic/Scaled/Body/Body/Button_Container/Button_Proceed",
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_tutorial.prefab/MenuUI2_Component_Popup_Generic/Scaled/Body/Body/Button_Container/Button_Cancel",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_Tutorial/MenuUI2_Component_Popup_Generic/Scaled/Body/Body/Button_Container/Button_Proceed"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/6",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/NotificationsGroup/Options_Notifications_Button/NotificationsIcon",
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/PremiumGroup/Options_Premium_Button/CrateBadge",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Header/Container/Header/Options/PremiumGroup/Options_Premium_Button/CrateBadge"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/50",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Left/Middle/ModifySellOrderButton",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Left/Middle/DiscardSellOrderButton",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Left/Middle/CreateSellOrderButton"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/50",
+   "distance": [
+    2.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_advert_twitchcampaign.prefab",
+    "MenuUI2_Home_Advert_TwitchCampaign",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home.prefab/Left/Weekly Skins"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "FFFFFF",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/menuui2_store_premiumtile.prefab/AnimatedContainer/PremiumHeader/Text_Premium",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/featured/menuui2_store_featured.prefab/RightColumn/MenuUI2_Store_PremiumTile/AnimatedContainer/PremiumHeader/Text_Premium",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/menuui2_store.prefab/Body/FEATURED/RightColumn/MenuUI2_Store_PremiumTile/AnimatedContainer/PremiumHeader/Text_Premium"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/31.76",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/common/engineui2_commandrow.prefab",
+    "assets/bundled/prefabs/ui/engine2/developertools/common/engineui2_commandrow_altrow.prefab"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/7.84",
+   "distance": [
+    0.0,
+    -3.0
+   ],
+   "style": 2,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory_item.prefab/Container",
+    "MenuUI2_SteamInventory_Item/Container"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/15",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/PremiumGroup/Options_Premium_Button/Text_Premium",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Header/Container/Header/Options/PremiumGroup/Options_Premium_Button/Text_Premium"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/25.49",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/featured/menuui2_store_featured.prefab/Main/WeeklySkins/Container/Header/Refreshes_In",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/menuui2_store.prefab/Body/FEATURED/Main/WeeklySkins/Container/Header/Refreshes_In"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/28.24",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/menuui2_store_cart.prefab/Footer/Btn_Checkout",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/menuui2_store.prefab/Cart/MenuUI2_Store_Cart/Footer/Btn_Checkout"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/64.31",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/loading screen/menuui2_loadingscreen.prefab/Page/Page/Top/WarningMessage",
+    "RootScaled/MenuUI2_LoadingScreen/Page/Page/Top/WarningMessage"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/35",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_premiumfaq.prefab/Body/Texts/Button_Website",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_PremiumFAQ/Body/Texts/Button_Website"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/40",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_patchinfo.prefab/TextContainer/Patch_Info_Header/Tag",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home.prefab/Right/Patch Info/TextContainer/Patch_Info_Header/Tag"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/23.53",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Right/Button_Social/OnlineIcon",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Footer/Container/Footer/Right/Button_Social/OnlineIcon"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "5E733A/50",
+   "distance": [
+    2.0,
+    -2.0
+   ],
+   "style": 2,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_newitem.prefab/Body",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory.prefab/Overlays/MenuUI2_SteamInventory_Modal_NewItem/Body"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/29.02",
+   "distance": [
+    0.0,
+    -2.0
+   ],
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory.prefab/SidebarContainer/Crafting/Button_Refresh",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory.prefab/SidebarContainer/Crafting/WorkshopButtonContainer/Button_Workshop"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/29.8",
+   "distance": [
+    0.0,
+    -1.0
+   ],
+   "style": 1,
+   "count": 1,
+   "examples": [
+    "BoatBuildingRequiredItemIcon/Tile_Wheel"
+   ]
+  },
+  {
+   "blur": 1.0,
+   "color": "000000/17.65",
+   "distance": [
+    0.0,
+    -1.5
+   ],
+   "style": 1,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/Right/Gestures/Buttons/List/Content/OwnedGestures/Header/Button_Delete"
+   ]
+  }
+ ],
+ "trueshadow": [
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/18.43",
+   "distance": 36.6,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.29,
+   "count": 113,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_misc/rpg/menuui2_store_pageoverlay_rpg.prefab/SkinViewer",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_packs/jungle/menuui2_store_pageoverlay_jungle.prefab/SkinViewer",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_misc/bowless crossbow/menuui2_store_pageoverlay_bowlesscrossbow.prefab/SkinViewer"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/36.86",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 8.0,
+   "spread": 0.0,
+   "count": 70,
+   "examples": [
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Plans/Plan_Monthly/Button_Subscribe/Price",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Plans/Plan_Annual/Button_Subscribe/Price",
+    "MenuUI2_Store_Weekly_SkinItem/AnimatedContainer/Container/Header/Cart/CartButton"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/40.39",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 6.43,
+   "spread": 0.0,
+   "count": 40,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/ui_settings_gesturewheel.prefab/Gesture_1/Normal/Circle",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/ui_settings_gestures.prefab/Wheel/Widgets/Gesture_4/Normal/Circle",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/ui_settings_gestures.prefab/Wheel/Widgets/Gesture_5/Normal/Circle"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/60",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.0,
+   "count": 37,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/copypastes/engineui2_copypaste_filebutton.prefab",
+    "MenuUI2_Store_CheckoutResult_Button/AnimatedParent/Image/HttpIcon/Image",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_chat.prefab/DMSelector"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "FFFFFF",
+   "distance": 1.09,
+   "inset": 0,
+   "size": 5.29,
+   "spread": 0.3,
+   "count": 18,
+   "examples": [
+    "assets/prefabs/deployable/pooltable/ui/newball.prefab/Inner/Highlight",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar/NewBall (2)/Inner/Highlight",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar/NewBall (7)/Inner/Highlight"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/91.37",
+   "distance": 4.81,
+   "inset": 0,
+   "size": 9.06,
+   "spread": 0.28,
+   "count": 18,
+   "examples": [
+    "assets/prefabs/deployable/pooltable/ui/newball.prefab",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar/NewBall (12)",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar/NewBall (7)"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "4D2727/80",
+   "distance": 0.5,
+   "inset": 1,
+   "size": 12.24,
+   "spread": 0.14,
+   "count": 18,
+   "examples": [
+    "assets/prefabs/deployable/pooltable/ui/newball.prefab/Inner",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar/NewBall (5)/Inner",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar/NewBall (13)/Inner"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/68.24",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 28.2,
+   "spread": 0.0,
+   "count": 18,
+   "examples": [
+    "MenuUI2_Store_CheckoutResult_Button/AnimatedParent/Image",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult_premium.prefab/ParentGroup/Footer/Carousel/Content/Item (3)/AnimatedParent/Image",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult.prefab/ParentGroup/Footer/Carousel/Content/Item (3)/AnimatedParent/Image"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000",
+   "distance": 0.0,
+   "inset": 1,
+   "size": 1.56,
+   "spread": 0.09,
+   "count": 16,
+   "examples": [
+    "assets/prefabs/deployable/pooltable/ui/newball.prefab/Inner/STRIPES/Bottom",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar/NewBall (12)/Inner/STRIPES/Bottom",
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar/NewBall (7)/Inner/STRIPES/Bottom"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/9.02",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 12.43,
+   "spread": 0.55,
+   "count": 16,
+   "examples": [
+    "MenuUI2_Store_Premium_SkinItem_Plain/AnimatedContainer",
+    "MenuUI2_Store_Premium_SkinItem/AnimatedContainer",
+    "MenuUI2_Store_Premium_SkinItem_LaunchReward/AnimatedContainer"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "CD412B/14.12",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 60.0,
+   "spread": 0.0,
+   "count": 15,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_popup_warning.prefab/WarningDialog",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/MenuUI2_Component_Popup_Warning/WarningDialog",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory_popup_deletewarning.prefab/WarningDialog"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/15",
+   "distance": 29.0,
+   "inset": 0,
+   "size": 35.0,
+   "spread": 0.0,
+   "count": 14,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_loadoutbutton.prefab",
+    "EngineUI2_Loadouts_LoadoutButton",
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts.prefab/Body/GridView/Grid/EngineUI2_Loadouts_LoadoutButton (11)"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "FFDA47/60",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 6.7,
+   "spread": 0.0,
+   "count": 13,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_modal_genericitem.prefab/ScaledParent/Body/Container/Body/Right/Body/Top/Tags/Tag_Glows",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/menuui2_fullscreenskinviewer.prefab/Texts/Tags/Tag_Glows",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_item.prefab/ScaledParent/Body/Container/Body/Right/Body/Top/Tags/Tag_Glows"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/15",
+   "distance": 14.0,
+   "inset": 0,
+   "size": 17.0,
+   "spread": 0.0,
+   "count": 13,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/context-menu",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sign.update.pumpkin.prefab/Body/Bottom/Chat/GameUI.Hud.Chat/DMPickerList/friends-list_body/context-menu",
+    "assets/prefabs/deployable/dartboard/ui/dartsgame.ui.prefab/GameUI.Hud.Chat/DMPickerList/friends-list_body/context-menu"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/31.76",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.0,
+   "count": 12,
+   "examples": [
+    "MenuUI2_Store_Premium_SkinItem_Plain/AnimatedContainer/Container/ImageContainer/ScaledParent/HttpImage/RawImage",
+    "MenuUI2_Store_Premium_SkinItem/AnimatedContainer/Container/ImageContainer/ScaledParent/HttpImage/RawImage",
+    "MenuUI2_Store_Premium_SkinItem_LaunchReward/AnimatedContainer/Container/ImageContainer/ScaledParent/HttpImage/RawImage"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/43.92",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 50.0,
+   "spread": 0.0,
+   "count": 9,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_bagcrafting.prefab/ScaledParent/Body",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_bagopening.prefab/ScaledParent/Body",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_item.prefab/ScaledParent/Body"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/40",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.0,
+   "count": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_friendlist.prefab/Body/friends-list",
+    "assets/bundled/prefabs/ui/menu2/_components/sidebarcontainer.prefab/Gradient",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play.prefab/Body/SidebarContainer/Gradient"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/41.96",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 13.76,
+   "spread": 0.0,
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/workshop/menuui2_workshop_itembutton.prefab/Shadow",
+    "assets/bundled/prefabs/ui/menu2/_pages/workshop/menuui2_workshop_myitembutton.prefab/Shadow",
+    "MenuUI2_Workshop_ItemButton/Shadow"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/27.84",
+   "distance": 4.0,
+   "inset": 0,
+   "size": 5.0,
+   "spread": 0.0,
+   "count": 3,
+   "examples": [
+    "Tooltip_MenuUI2/ScaleRoot/Layout",
+    "Tooltip_EngineUI2_AlwaysOntop/ScaleRoot/Layout",
+    "Tooltip_MenuUI2_AlwaysOntop/ScaleRoot/Layout"
+   ]
+  },
+  {
+   "angle": 0.0,
+   "blend": 0,
+   "color": "000000/48.24",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 35.6,
+   "spread": 0.32,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/ugc/engineui2_serveradmin_ugcfilteringpanel.prefab/Body",
+    "assets/bundled/prefabs/ui/engine2/developertools/copypastes/engineui2_copypaste.prefab/Header/Right/Button_PasteOptions/OptionsPanel/Body",
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/engineui2_serveradmin.prefab/Body/User Generated Content/Body/Container/Body/FilteringPanel/Body"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 1,
+   "color": "73736B/14.66",
+   "distance": 0.0,
+   "inset": 1,
+   "size": 8.57,
+   "spread": 0.0,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/components/adminsellorderholder.prefab/SellOrder/ItemHolder/Spotlight",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Left/Middle/SellOrderCreators/YourItem/SellOrder/ItemHolder/Spotlight",
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Left/Middle/SellOrderCreators/Cost/SellOrder/ItemHolder/Spotlight"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/92.16",
+   "distance": 0.84,
+   "inset": 0,
+   "size": 0.39,
+   "spread": 0.0,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/menuui2_bootstrap.prefab/PageContainer/InteractionModal/Holder/Right/Exit",
+    "assets/bundled/prefabs/ui/menu2/_modals/interactiontoast.prefab/Holder/Right/Exit",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Footer/Container/InteractionToast/Holder/Right/Exit"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/24.71",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.0,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_connectmodal.prefab/Body/Container",
+    "assets/bundled/prefabs/ui/menu2/_pages/session/menuui2_session.prefab/Body/Columns/ConnectModal/Body/Container",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play.prefab/ConnectModal/Body/Container"
+   ]
+  },
+  {
+   "angle": 0.0,
+   "blend": 0,
+   "color": "000000/15.69",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 24.3,
+   "spread": 0.32,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/engineui2_serveradmin_playerinfopanel.prefab/Body",
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/engineui2_serveradmin.prefab/Body/Players/PlayerInfoPanel/Body"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/30.59",
+   "distance": 34.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.15,
+   "count": 2,
+   "examples": [
+    "DraggedGesture/Normal",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/draggedgesture.prefab/Normal"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/36.08",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_quitmodal.prefab/ScaledParent/Bg",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_QuitModal/ScaledParent/Bg"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/60",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 50.0,
+   "spread": 0.0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_tutorial.prefab/MenuUI2_Component_Popup_Generic/Scaled/Body",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_Tutorial/MenuUI2_Component_Popup_Generic/Scaled/Body"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/60",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 15.0,
+   "spread": 0.0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_tutorial.prefab/MenuUI2_Component_Popup_Generic/Scaled/Body/Header",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_Tutorial/MenuUI2_Component_Popup_Generic/Scaled/Body/Header"
+   ]
+  },
+  {
+   "angle": 0.0,
+   "blend": 0,
+   "color": "000000/60",
+   "distance": 20.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_popup_countryselect.prefab/Body/SplitPanels/LeftPanel",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play.prefab/CountrySelectModal/Body/SplitPanels/LeftPanel"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "7D7561/63.92",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 74.3,
+   "spread": 0.04,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/ui_settings_gestures.prefab/Wheel/Wheel",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/CenterContainer/Body/Gestures/Wheel/Wheel"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/47.45",
+   "distance": 0.0,
+   "inset": 0,
+   "size": 134.4,
+   "spread": 0.28,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Icon3D",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_Premium/Icon3D"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/20",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_modal_shockbyte.prefab/Body/Popup",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play.prefab/ShockbyteModal/Body/Popup"
+   ]
+  },
+  {
+   "angle": 56.03,
+   "blend": 0,
+   "color": "000000/30.59",
+   "distance": 2.0,
+   "inset": 0,
+   "size": 15.0,
+   "spread": 0.0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Branding/RustLogo",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Header/Container/Header/Branding/RustLogo"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/60",
+   "distance": 11.6,
+   "inset": 0,
+   "size": 12.0,
+   "spread": 0.17,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/vending machine/ui.vendingadminmenu.prefab/Flex/Right/Top/Button.SeeStats"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 1,
+   "color": "1B1D1A",
+   "distance": 0.0,
+   "inset": 1,
+   "size": 79.7,
+   "spread": 0.69,
+   "count": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.BinocularOverlay/range"
+   ]
+  },
+  {
+   "angle": 90.0,
+   "blend": 0,
+   "color": "000000/60",
+   "distance": 12.0,
+   "inset": 0,
+   "size": 32.0,
+   "spread": 0.33,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vendingmachine.customer.prefab/Insert/Header/icon"
+   ]
+  }
+ ],
+ "gradient": [
+  {
+   "c1": "413F3D",
+   "c2": "2F2D2B",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.609,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 160,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings_tweakkeybind.prefab/TH_CONTROLS/Bind 2",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings_tweakkeybind.prefab/TH_CONTROLS/Bind 1",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/CenterContainer/Body/Content/Keybinds/Binds/Movements/Container/+left/TH_CONTROLS/Bind 1"
+   ]
+  },
+  {
+   "c1": "BFC3C0",
+   "c2": "D7BEBA",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": -0.366,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 95,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin_row.prefab/Left/Subtext/MenuUI2_Play_Tags/GamemodeTags/Hardcore/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_tags.prefab/GamemodeTags/Hardcore/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_serverentry.prefab/Holder/Right/TH_Name/ServerInfo/Tags/GamemodeTags/Hardcore/Background"
+   ]
+  },
+  {
+   "c1": "BCC3BF",
+   "c2": "B5C3AD",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": -0.366,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 95,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_serverentry.prefab/Holder/Right/TH_Name/ServerInfo/Tags/GamemodeTags/Softcore/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin.prefab/Body/MenuUI2_Home_QuickJoin_Row/Left/Subtext/MenuUI2_Play_Tags/GamemodeTags/Softcore/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin_row.prefab/Left/Subtext/MenuUI2_Play_Tags/GamemodeTags/Softcore/Background"
+   ]
+  },
+  {
+   "c1": "413F3D",
+   "c2": "2F2D2B",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.5,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 67,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_popup_saveloadout.prefab/Scaled/Footer/Buttons/Button2",
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_popup_saveloadout.prefab/Scaled/Body/Button_Close",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Main/Button_Close"
+   ]
+  },
+  {
+   "c1": "FFFFFF/7.06",
+   "c2": "FFFFFF/2.75",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 19,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/menuui2_store_dlc.prefab/Body/Content/DLCs/Grid/Voice Props/Footer/Button_ViewOnSteam",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/sunburn/menuui2_store_dlc_sunburn.prefab/ParentGroup/Body/Left/Box_Body/ViewOnSteam/Button_ViewOnSteam",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/menuui2_store_button_viewonsteam.prefab"
+   ]
+  },
+  {
+   "c1": "413F3D",
+   "c2": "352627",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 18,
+   "examples": [
+    "MenuUI2_Store_CheckoutResult_Button/AnimatedParent/Image/HttpIcon",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult.prefab/ParentGroup/Footer/Carousel/Content/Item (3)/AnimatedParent/Image/HttpIcon",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult_premium.prefab/ParentGroup/Footer/Carousel/Content/Item (3)/AnimatedParent/Image/HttpIcon"
+   ]
+  },
+  {
+   "c1": "68823A",
+   "c2": "5D7238",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.5,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 13,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_popup_saveloadout.prefab/Scaled/Footer/Buttons/Button1",
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_popup_generic.prefab/Scaled/Footer/Buttons/Button1",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings_popup_crosshairexport.prefab/Scaled/Footer/Buttons/Button_CopyCode"
+   ]
+  },
+  {
+   "c1": "000000/0",
+   "c2": "000000/0",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.5,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 11,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Navigation/NavButton_Session",
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Navigation/NavButton_Play",
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Navigation/NavButton_Store"
+   ]
+  },
+  {
+   "c1": "413F3D",
+   "c2": "2F2D2B",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 10,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory_item.prefab/Container",
+    "assets/bundled/prefabs/ui/menu2/_pages/workshop/menuui2_workshop_myitembutton.prefab/Container",
+    "assets/bundled/prefabs/ui/menu2/_modals/notifications/menuui2_notifications.prefab/Body/Items/Empty/Image"
+   ]
+  },
+  {
+   "c1": "2E2C2A",
+   "c2": "242220",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 9,
+   "examples": [
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Main",
+    "MenuUI2_Modal_PremiumManage/Popup/Main",
+    "MenuUI2_Modal_PremiumPerk/Popup/Main"
+   ]
+  },
+  {
+   "c1": "000000/0",
+   "c2": "000000/50.2",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 9,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_bagcrafting.prefab/ScaledParent/Body/Container/Body/Left/SkinViewer/Gradient",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_bagopening.prefab/ScaledParent/Body/Container/Body/Left/SkinViewer/Gradient",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_item.prefab/ScaledParent/Body/Container/Body/Left/SkinViewer/Gradient"
+   ]
+  },
+  {
+   "c1": "3D1F14/0",
+   "c2": "3D1F14/55.29",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 9,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/menuui2_store_pageoverlay_base.prefab/ParentGroup/Body/ImageContainer/ImageVideo Container/Gradient",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_buildingskins/scrap king/menuui2_store_pageoverlay_scrapking.prefab/ParentGroup/Body/ImageContainer/ImageVideo Container/Gradient",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_buildingskins/crypt/menuui2_store_pageoverlay_crypt.prefab/ParentGroup/Body/ImageContainer/ImageVideo Container/Gradient"
+   ]
+  },
+  {
+   "c1": "B9AADC",
+   "c2": "D39EA2",
+   "c3": "9899A8",
+   "c4": "A8A9B8",
+   "dir": 3,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 7,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Right/User/PremiumFrame/InnerBand/_UIBorder",
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Right/Notification/UI.Chat.Item/Avatar/PremiumFrame/InnerBand/_UIBorder",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Footer/Container/Footer/Right/Notification/UI.Chat.Item/Avatar/PremiumFrame/InnerBand/_UIBorder"
+   ]
+  },
+  {
+   "c1": "636363",
+   "c2": "75786B",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.067,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 7,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_premiumfaq.prefab/Body",
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_verifiedservers.prefab/Body",
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_charactercustomisation.prefab/Body"
+   ]
+  },
+  {
+   "c1": "8B71C4",
+   "c2": "B55E64",
+   "c3": "54556F",
+   "c4": "6F6F88",
+   "dir": 3,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 7,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Right/User/PremiumFrame/_UIBorder",
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Right/Notification/UI.Chat.Item/Avatar/PremiumFrame/_UIBorder",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_chat_item.prefab/Avatar/PremiumFrame/_UIBorder"
+   ]
+  },
+  {
+   "c1": "383634",
+   "c2": "2E2C2A",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_popup_saveloadout.prefab/Scaled/Body",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings_popup_crosshairexport.prefab/Scaled/Body",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings_popup_crosshairimport.prefab/Scaled/Body"
+   ]
+  },
+  {
+   "c1": "050504/80",
+   "c2": "27241D/80",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Background/Accent",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premiumcrateopening.prefab/PremiumBackdrop/Background/Accent",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult_premium.prefab/ParentGroup/Background/Accent"
+   ]
+  },
+  {
+   "c1": "1A140B/70.98",
+   "c2": "372914",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 4,
+   "examples": [
+    "MenuUI2_Store_Premium_SkinItem_Plain/AnimatedContainer/Container/GlowGradient",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Footer/Viewport_Rewards/Rewards/Skins/MenuUI2_Store_Premium_SkinItem_Plain/AnimatedContainer/Container/GlowGradient",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_store_premium_skinitem_plain.prefab/AnimatedContainer/Container/GlowGradient"
+   ]
+  },
+  {
+   "c1": "2E2C2A",
+   "c2": "463A27",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 4,
+   "examples": [
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Plans",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/SubscriptionInfo",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premiumsubscribe.prefab/Popup/Plans"
+   ]
+  },
+  {
+   "c1": "D09B43/0",
+   "c2": "D09B43/40",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Owned/Bg",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Buy/Bg",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_Premium/Body/Owned/Bg"
+   ]
+  },
+  {
+   "c1": "27241D",
+   "c2": "FFD99A",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.402,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult_premium.prefab/ParentGroup/Gradient",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Gradient",
+    "MenuUI2_Store_CheckoutResult_Premium/ParentGroup/Gradient"
+   ]
+  },
+  {
+   "c1": "111111/0",
+   "c2": "CD412B/14.9",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.328,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/sidebarcontainer.prefab/Gradient",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play.prefab/Body/SidebarContainer/Gradient",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/SidebarContainer/Gradient"
+   ]
+  },
+  {
+   "c1": "FFFFFF/19.22",
+   "c2": "FFFFFF/1.96",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 0,
+   "off1": 0.036,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 1,
+   "count": 3,
+   "examples": [
+    "assets/prefabs/tools/map/ui/vendorlist.prefab/Gradient",
+    "assets/bundled/prefabs/ui/vendorlist.prefab/Gradient",
+    "GameUI.Hud/Inset/Overlay/GameUI.Hud.Map/Left/VendorList/Gradient"
+   ]
+  },
+  {
+   "c1": "1D1A15",
+   "c2": "3A1F17",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 3,
+   "examples": [
+    "MenuUI2_Store_Weekly_SkinItem_Featured/AnimatedContainer/Container/RedBG",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/limited/menuui2_store_limited_skinitem_featured.prefab/AnimatedContainer/Container/RedBG",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/limited/menuui2_store_weekly_skinitem_featured.prefab/AnimatedContainer/Container/RedBG"
+   ]
+  },
+  {
+   "c1": "D09B43/6",
+   "c2": "D09B43/20",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "MenuUI2_Store_Premium_PerkTile/AnimatedContainer",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_store_premium_perktile.prefab/AnimatedContainer"
+   ]
+  },
+  {
+   "c1": "000000/0",
+   "c2": "000000/44.85",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "MenuUI2_Modal_PremiumPerk/Popup/Main/Art",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premiumperk.prefab/Popup/Main/Art"
+   ]
+  },
+  {
+   "c1": "413F3D/42.75",
+   "c2": "2F2D2B/47.45",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.5,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/ui_settings_gestures.prefab/Header/Button_Left",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/CenterContainer/Body/Gestures/Header/Button_Left"
+   ]
+  },
+  {
+   "c1": "111111/0",
+   "c2": "111111",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/loading screen/menuui2_loadingscreen.prefab/Page/Page/MenuUI2_ScrollFadeGradient",
+    "RootScaled/MenuUI2_LoadingScreen/Page/Page/MenuUI2_ScrollFadeGradient"
+   ]
+  },
+  {
+   "c1": "3A1B16",
+   "c2": "5B251C",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Options/SettingsGroup/Options_Quit_Button",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Header/Container/Header/Options/SettingsGroup/Options_Quit_Button"
+   ]
+  },
+  {
+   "c1": "5D7239",
+   "c2": "5D7239/0",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_newitem.prefab/Body/ModalContainer/Body/IconContainer/IconCircle",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory.prefab/Overlays/MenuUI2_SteamInventory_Modal_NewItem/Body/ModalContainer/Body/IconContainer/IconCircle"
+   ]
+  },
+  {
+   "c1": "554427",
+   "c2": "524227",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/featured/menuui2_store_featured.prefab/Main/WeeklySkins/Container",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/menuui2_store.prefab/Body/FEATURED/Main/WeeklySkins/Container"
+   ]
+  },
+  {
+   "c1": "AA4734/0",
+   "c2": "AA4734/36.86",
+   "c3": "AA4734/0",
+   "c4": "AA4734/0",
+   "dir": 2,
+   "off1": 0.248,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Branding/MouseGradient",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Header/Container/Header/Branding/MouseGradient"
+   ]
+  },
+  {
+   "c1": "AA4734/0",
+   "c2": "AA4734/44.71",
+   "c3": "AA4734/0",
+   "c4": "AA4734/0",
+   "dir": 1,
+   "off1": 0.248,
+   "off2": 0.0,
+   "rot": 7.0,
+   "style": 1,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/header/menuui2_header.prefab/Branding",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Header/Container/Header/Branding"
+   ]
+  },
+  {
+   "c1": "242220/93.73",
+   "c2": "201E1C",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": -0.342,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_companion.prefab/Container",
+    "assets/bundled/prefabs/ui/menu2/_pages/session/menuui2_session.prefab/MenuUI2_Companion/Container"
+   ]
+  },
+  {
+   "c1": "2B4451",
+   "c2": "222222",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": -0.329,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_modal_shockbyte.prefab/Body/Popup",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play.prefab/ShockbyteModal/Body/Popup"
+   ]
+  },
+  {
+   "c1": "413F3D",
+   "c2": "3A3836",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_premiumfaq.prefab/Body/Texts/Button_Website",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_PremiumFAQ/Body/Texts/Button_Website"
+   ]
+  },
+  {
+   "c1": "333A27",
+   "c2": "1D1D1C",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_newitem.prefab/Body",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory.prefab/Overlays/MenuUI2_SteamInventory_Modal_NewItem/Body"
+   ]
+  },
+  {
+   "c1": "29251E/0",
+   "c2": "524227",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/featured/menuui2_store_featured.prefab/Main/WeeklySkins/Container/MenuUI2_ScrollFadeGradient",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/menuui2_store.prefab/Body/FEATURED/Main/WeeklySkins/Container/MenuUI2_ScrollFadeGradient"
+   ]
+  },
+  {
+   "c1": "403E3C",
+   "c2": "3B3937",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_companion.prefab/Container/Body/State",
+    "assets/bundled/prefabs/ui/menu2/_pages/session/menuui2_session.prefab/MenuUI2_Companion/Container/Body/State"
+   ]
+  },
+  {
+   "c1": "738D45",
+   "c2": "536631",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.367,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/CenterContainer/Body/Content/Gamepad/Staging/Container/Enable Controller",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/CenterContainer/Body/Content/Gamepad/Gamepad/Container/Configure Controls"
+   ]
+  },
+  {
+   "c1": "181616",
+   "c2": "191717/69.8",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.24,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 1,
+   "examples": [
+    "assets/prefabs/deployable/pooltable/ui/pooltable.ui.dialog.prefab/UI/Top/Row/Bar"
+   ]
+  },
+  {
+   "c1": "29251E/0",
+   "c2": "2A261F",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_scrollfadegradient.prefab"
+   ]
+  },
+  {
+   "c1": "111111/50.2",
+   "c2": "111111/80",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Header_Bg"
+   ]
+  },
+  {
+   "c1": "121111",
+   "c2": "391E19",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/character creator/menuui2_charactercreator.prefab/Body/Right/OrbitMotion/OrbitMenu/OptionsHolder"
+   ]
+  },
+  {
+   "c1": "823E32",
+   "c2": "632A20",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 0.367,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/CenterContainer/Body/Content/Gameplay/Button_SafeMode"
+   ]
+  },
+  {
+   "c1": "434343/20",
+   "c2": "1C1C1C/0",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": 1.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 1,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vendingmachine.customer.prefab/Insert/Header"
+   ]
+  },
+  {
+   "c1": "FFFFFF",
+   "c2": "FFFFFF",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 0,
+   "off1": 0.0,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.vendingmachine.customer.prefab"
+   ]
+  },
+  {
+   "c1": "29251E/0",
+   "c2": "2A261F",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": -0.154,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/Right/Tooltip/TooltipImage/Gradient"
+   ]
+  },
+  {
+   "c1": "2D361D",
+   "c2": "21251A",
+   "c3": "FFFFFF",
+   "c4": "FFFFFF",
+   "dir": 1,
+   "off1": -0.533,
+   "off2": 0.0,
+   "rot": 0.0,
+   "style": 0,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/session/menuui2_session.prefab/Body/Columns/SidePanels/Box_Tutorial"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "color": "D19B43",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "count": 190,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin.prefab/Body/MenuUI2_Home_QuickJoin_Row/Left/Subtext/MenuUI2_Play_Tags/AccessPass/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin.prefab/Body/MenuUI2_Home_QuickJoin_Row (1)/Left/Subtext/MenuUI2_Play_Tags/QueueSkip/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/loading screen/menuui2_loadingscreen.prefab/Page/Header/Container_960-1440/Left/Info/ServerInfo/Tags/QueueSkip/Background"
+   ]
+  },
+  {
+   "color": "9C7D75",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "count": 95,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin_row.prefab/Left/Subtext/MenuUI2_Play_Tags/GamemodeTags/Hardcore/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_tags.prefab/GamemodeTags/Hardcore/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_serverentry.prefab/Holder/Right/TH_Name/ServerInfo/Tags/GamemodeTags/Hardcore/Background"
+   ]
+  },
+  {
+   "color": "8A9C75",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "count": 95,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play_serverentry.prefab/Holder/Right/TH_Name/ServerInfo/Tags/GamemodeTags/Softcore/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin.prefab/Body/MenuUI2_Home_QuickJoin_Row/Left/Subtext/MenuUI2_Play_Tags/GamemodeTags/Softcore/Background",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin_row.prefab/Left/Subtext/MenuUI2_Play_Tags/GamemodeTags/Softcore/Background"
+   ]
+  },
+  {
+   "color": "455155",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "count": 36,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/ApartmentList/Body/Left/Body/Viewport/Plots/Plot1 (1)/Right/Data/EstValue",
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/ApartmentList/Body/Left/Body/Viewport/Shops/Plot1 (1)/Right/Name/Text_UnOccupied",
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/ApartmentList/Body/Left/Body/Viewport/Plots/Plot1/Right/Data/Rooms"
+   ]
+  },
+  {
+   "color": "2B2B2B",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "count": 34,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings_tweakdropdown.prefab/TH_CONTROLS/Dropdown",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/CenterContainer/Body/Content/Controls/Movement/Container/ADS Mode/TH_CONTROLS/Dropdown",
+    "assets/bundled/prefabs/ui/menu2/_pages/settings/menuui2_settings.prefab/Columns/BodyContainer/CenterContainer/Body/Content/Image Effects/PostProcessing/ListContainer/Anti Aliasing/TH_CONTROLS/Dropdown"
+   ]
+  },
+  {
+   "color": "FFFFFF",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "count": 14,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Right/Notification/UI.Chat.Item/Avatar/PremiumFrame",
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Right/User/PremiumFrame",
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Right/User/PremiumFrame/InnerBand"
+   ]
+  },
+  {
+   "color": "262C2D",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    2.0,
+    2.0,
+    2.0,
+    0.0
+   ],
+   "count": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal_plot.prefab/Right",
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal_shop.prefab/Right",
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/ApartmentList/Body/Left/Body/Viewport/Shops/Plot1/Right"
+   ]
+  },
+  {
+   "color": "D09B43",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    0.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "count": 4,
+   "examples": [
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Plans",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/SubscriptionInfo",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premiumsubscribe.prefab/Popup/Plans"
+   ]
+  },
+  {
+   "color": "9DCF45/0",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "count": 4,
+   "examples": [
+    "MenuUI2_Store_Premium_SkinItem_LaunchReward/AnimatedContainer/Container/SelectedBorder",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_store_premium_skinitem_launchreward.prefab/AnimatedContainer/Container/SelectedBorder",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Footer/Viewport_Rewards/Rewards/LaunchReward/LaunchRewardTile/MenuUI2_Store_Premium_SkinItem_LaunchReward/AnimatedContainer/Container/SelectedBorder"
+   ]
+  },
+  {
+   "color": "D09B43",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "count": 4,
+   "examples": [
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Main/Art/Border",
+    "MenuUI2_Modal_PremiumSubscribe/Popup/Main",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premiumsubscribe.prefab/Popup/Main"
+   ]
+  },
+  {
+   "color": "FFFFFF/28",
+   "radius": [
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "sides": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Buy",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Owned",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_Premium/Body/Owned"
+   ]
+  },
+  {
+   "color": "FFFFFF/28",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "count": 2,
+   "examples": [
+    "MenuUI2_Modal_PremiumSubscribe/Popup/SubscriptionInfo/Button_CancelSubscription",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premiumsubscribe.prefab/Popup/SubscriptionInfo/Button_CancelSubscription"
+   ]
+  },
+  {
+   "color": "4D4F4A",
+   "radius": [
+    7.0,
+    0.0,
+    0.0,
+    7.0
+   ],
+   "sides": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_verifiedservers.prefab/Body/Texts/AccountContainer/Container/Account/Account",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_VerifiedServers/Body/Texts/AccountContainer/Container/Account/Account"
+   ]
+  },
+  {
+   "color": "4D4F4A",
+   "radius": [
+    0.0,
+    7.0,
+    7.0,
+    0.0
+   ],
+   "sides": [
+    2.0,
+    2.0,
+    2.0,
+    0.0
+   ],
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_verifiedservers.prefab/Body/Texts/AccountContainer/Container/PremiumStatus/Box",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_VerifiedServers/Body/Texts/AccountContainer/Container/PremiumStatus/Box"
+   ]
+  },
+  {
+   "color": "455154",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/ApartmentList/Body"
+   ]
+  },
+  {
+   "color": "455154",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/ApartmentList/Body/Left/Body"
+   ]
+  },
+  {
+   "color": "455154",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body"
+   ]
+  },
+  {
+   "color": "455154",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    0.0,
+    0.0,
+    2.0,
+    0.0
+   ],
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/ApartmentList/Header"
+   ]
+  },
+  {
+   "color": "455154",
+   "radius": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sides": [
+    0.0,
+    0.0,
+    0.0,
+    6.0
+   ],
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/ApartmentList/Body/Right"
+   ]
+  }
+ ],
+ "square_border": [
+  {
+   "color": "BBB0A7",
+   "size": 2.0,
+   "count": 375,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.animal-storage.prefab/StorageGrid/UI.Item.Icon (5)/squareBorder",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.player_corpse.prefab/LootGridMain/UI.Item.Icon 6/squareBorder",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.attackhelirockets.prefab/Contents_Flares/Panel/LootGrid/UI.Item.Icon 3/squareBorder"
+   ]
+  },
+  {
+   "color": "BAB0A6/20",
+   "size": 1.0,
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.biofuel.prefab/Biofuel/Contents/Input/LootGrid_Input/Item.Icon_Furnace/squareBorder",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.biofuel.prefab/Biofuel/Contents/Input/LootGrid_Input/Item.Icon_Furnace/squareBorder",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.biofuel.prefab/Biofuel/Contents/Input/LootGrid_Input/Item.Icon_Furnace/squareBorder"
+   ]
+  },
+  {
+   "color": "DDD8D3/11.37",
+   "size": 2.0,
+   "count": 3,
+   "examples": [
+    "Item.Icon_Furnace/squareBorder",
+    "assets/bundled/prefabs/ui/oven/item.icon_furnace.prefab/squareBorder",
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.beehive.prefab/Contents/BeehiveRow_Production/Item/Left/Item.Icon_Furnace/squareBorder"
+   ]
+  },
+  {
+   "color": "AC5745/60",
+   "size": 1.5,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/lootpanel.biofuel.prefab/Biofuel/Contents/StirStatus/Bar/Border"
+   ]
+  }
+ ],
+ "rounded_corners": [
+  {
+   "radius": [
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_verifiedservers.prefab/Body/Texts/AccountContainer/Container/Account/Account/ProfilePicture",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Owned/Info/Subscription/Button_ManageSubscription",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_VerifiedServers/Body/Texts/AccountContainer/Container/Account/Account/ProfilePicture"
+   ]
+  },
+  {
+   "radius": [
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "count": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Buy",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Owned",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_Premium/Body/Owned"
+   ]
+  },
+  {
+   "radius": [
+    4.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Body/Owned/Info/NextDrop",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_Premium/Body/Owned/Info/NextDrop"
+   ]
+  },
+  {
+   "radius": [
+    7.0,
+    0.0,
+    0.0,
+    7.0
+   ],
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_verifiedservers.prefab/Body/Texts/AccountContainer/Container/Account/Account",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_VerifiedServers/Body/Texts/AccountContainer/Container/Account/Account"
+   ]
+  },
+  {
+   "radius": [
+    0.0,
+    7.0,
+    7.0,
+    0.0
+   ],
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_verifiedservers.prefab/Body/Texts/AccountContainer/Container/PremiumStatus/Box",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/OverlayCanvas/MenuUI2_Modal_VerifiedServers/Body/Texts/AccountContainer/Container/PremiumStatus/Box"
+   ]
+  }
+ ],
+ "corner_cut": [
+  {
+   "cornerSize": [
+    0.32,
+    1.0
+   ],
+   "m_Color": [
+    0.73,
+    0.71,
+    0.67,
+    1.0
+   ],
+   "m_Maskable": 1.0,
+   "m_Material": null,
+   "m_RaycastPadding": {
+    "w": 0.0,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "m_RaycastTarget": 0.0,
+   "m_Resolution": 0.0,
+   "m_Sprite": null,
+   "m_colorDown": {
+    "rgba": 0
+   },
+   "m_colorUp": {
+    "rgba": 0
+   },
+   "m_cutLL": 0.0,
+   "m_cutLR": 1.0,
+   "m_cutUL": 1.0,
+   "m_cutUR": 0.0,
+   "m_improveResolution": 0.0,
+   "m_makeColumns": 1.0,
+   "m_useColorDown": 0.0,
+   "m_useColorUp": 0.0,
+   "m_useNativeSize": 0.0,
+   "relativeCornerSize": 1.0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_charactercustomisation.prefab/Body/BackgroundContainer",
+    "assets/bundled/prefabs/ui/menu2/_pages/character creator/menuui2_charactercreator.prefab/MenuUI2_Modal_CharacterCustomisation/Body/BackgroundContainer"
+   ]
+  },
+  {
+   "cornerSize": [
+    0.32,
+    1.0
+   ],
+   "m_Color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "m_Maskable": 1.0,
+   "m_Material": null,
+   "m_RaycastPadding": {
+    "w": 0.0,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "m_RaycastTarget": 0.0,
+   "m_Resolution": 0.0,
+   "m_Sprite": null,
+   "m_colorDown": {
+    "rgba": 0
+   },
+   "m_colorUp": {
+    "rgba": 0
+   },
+   "m_cutLL": 0.0,
+   "m_cutLR": 1.0,
+   "m_cutUL": 1.0,
+   "m_cutUR": 0.0,
+   "m_improveResolution": 0.0,
+   "m_makeColumns": 1.0,
+   "m_useColorDown": 0.0,
+   "m_useColorUp": 0.0,
+   "m_useNativeSize": 0.0,
+   "relativeCornerSize": 1.0,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_charactercustomisation.prefab/Body/BackgroundContainer/HeroMask",
+    "assets/bundled/prefabs/ui/menu2/_pages/character creator/menuui2_charactercreator.prefab/MenuUI2_Modal_CharacterCustomisation/Body/BackgroundContainer/HeroMask"
+   ]
+  }
+ ],
+ "blur": [
+  {
+   "amount": null,
+   "kind": "UIBlurCanvasesBehind",
+   "size": null,
+   "count": 103,
+   "examples": [
+    "UI.Dialog.AssignToFriend/DialogBackground/Panel",
+    "UI.Dialog.SleepingBag.Rename/DialogBackground/Panel",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sleepingbag.rename.prefab/DialogBackground/Panel"
+   ]
+  },
+  {
+   "amount": 1.0,
+   "kind": "UIBackgroundBlur",
+   "size": 0.0,
+   "count": 39,
+   "examples": [
+    "UI.Dialog.AssignToFriend",
+    "UI.Dialog.SleepingBag.Rename",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.assigntofriend.prefab"
+   ]
+  }
+ ],
+ "canvas_group": [
+  {
+   "alpha": 1.0,
+   "blocks": true,
+   "interactable": true,
+   "count": 3088,
+   "examples": [
+    "Item.Icon_Furnace",
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools_navigation.prefab/Navigation/Button_CopyPastes",
+    "assets/prefabs/misc/halloween/ui/gameui.hud.halloweenhuntnotify.prefab/HuntNote/Text"
+   ]
+  },
+  {
+   "alpha": 1.0,
+   "blocks": false,
+   "interactable": false,
+   "count": 2041,
+   "examples": [
+    "Tooltip",
+    "Tooltip_MenuUI2",
+    "Tooltip_AlwaysOntop"
+   ]
+  },
+  {
+   "alpha": 0.0,
+   "blocks": false,
+   "interactable": false,
+   "count": 1831,
+   "examples": [
+    "Item.Icon_Furnace/occupiedContents",
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_loadoutbutton.prefab/Body/Grid/EngineUI2_Loadouts_LoadoutButton_Item/Content",
+    "assets/bundled/prefabs/ui/engine2/developertools/loadouts/engineui2_loadouts_loadoutbutton.prefab/Body/Grid/EngineUI2_Loadouts_LoadoutButton_Item (5)/Content"
+   ]
+  },
+  {
+   "alpha": 0.0,
+   "blocks": true,
+   "interactable": true,
+   "count": 48,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/copypastes/engineui2_copypaste_headerbutton.prefab/Icons/UpIcon",
+    "assets/prefabs/misc/easter/ui/gameui.hud.easterhuntnotify.prefab/Warning",
+    "assets/bundled/prefabs/ui/engine2/developertools/copypastes/engineui2_copypaste_headerbutton.prefab/Icons/DownIcon"
+   ]
+  },
+  {
+   "alpha": 0.1,
+   "blocks": true,
+   "interactable": true,
+   "count": 18,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_item.prefab/ScaledParent/Body/Container/Gallery/Arrows/Right",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_bagopening.prefab/ScaledParent/Body/Container/Gallery/Arrows/Left",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_bagcrafting.prefab/ScaledParent/Body/Container/Gallery/Arrows/Left"
+   ]
+  },
+  {
+   "alpha": 0.8,
+   "blocks": false,
+   "interactable": false,
+   "count": 16,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Protection/fire",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Protection/blunt",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Center Top/SelectedItem/Protection/cold"
+   ]
+  },
+  {
+   "alpha": 0.4,
+   "blocks": true,
+   "interactable": true,
+   "count": 15,
+   "examples": [
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Left/Blueprints/Categories/Electrical",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Left/Blueprints/Categories/Fun",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Left/Blueprints/Categories/Favourite"
+   ]
+  },
+  {
+   "alpha": 1.0,
+   "blocks": false,
+   "interactable": true,
+   "count": 8,
+   "examples": [
+    "assets/bundled/prefabs/ui/lootpanels/livestockanimal.status.prefab/Header/NameInput",
+    "assets/bundled/prefabs/ui/menu2/menuui2_bootstrap.prefab",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premiumcrateopening.prefab/Hint"
+   ]
+  },
+  {
+   "alpha": 0.8,
+   "blocks": true,
+   "interactable": false,
+   "count": 7,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Loadout/Panel/Contents/Protections/cold",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Loadout/Panel/Contents/Protections/explosion",
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Loadout/Panel/Contents/Protections/radiation"
+   ]
+  },
+  {
+   "alpha": 0.7,
+   "blocks": false,
+   "interactable": false,
+   "count": 6,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.recordshot.prefab/Recording",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/EngineUI.DemoPlayback.RecordShot/Recording",
+    "assets/content/vehicles/attackhelicopter/ui.dialog.attackheli.prefab/UIMargin/CrosshairInnerOutofAmmoShadow"
+   ]
+  },
+  {
+   "alpha": 1.0,
+   "blocks": true,
+   "interactable": false,
+   "count": 6,
+   "examples": [
+    "assets/prefabs/voiceaudio/boombox/ui.dialog.radio.prefab/Panel/Mid/Left",
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_rustplus.prefab",
+    "GameUI.Hud/Inset/GameUI.Hud.Warnings/SmallWarnings/PeacekeeperTurretWarningIcon"
+   ]
+  },
+  {
+   "alpha": 0.5,
+   "blocks": true,
+   "interactable": true,
+   "count": 5,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/character creator/menuui2_charactercreator_character_slot_holder.prefab/Slot1/PortraitHover",
+    "assets/bundled/prefabs/ui/menu2/_pages/character creator/menuui2_charactercreator_character_slot.prefab/PortraitHover",
+    "assets/bundled/prefabs/ui/menu2/_pages/character creator/menuui2_charactercreator.prefab/Body/Layout/SlotPanel/Slot3Holder/Slot3/PortraitCell/PortraitHover"
+   ]
+  },
+  {
+   "alpha": 0.45,
+   "blocks": false,
+   "interactable": false,
+   "count": 5,
+   "examples": [
+    "assets/content/vehicles/attackhelicopter/ui.attackhelimonitor.prefab/ZoomArrowShadow",
+    "assets/content/vehicles/attackhelicopter/ui.attackhelimonitor.prefab/TurretPositionOuterShadow",
+    "assets/content/vehicles/attackhelicopter/ui.attackhelimonitor.prefab/ZoomBarShadow"
+   ]
+  },
+  {
+   "alpha": 0.6,
+   "blocks": false,
+   "interactable": false,
+   "count": 5,
+   "examples": [
+    "assets/content/vehicles/attackhelicopter/ui.dialog.attackheli.prefab/UIMargin/CrosshairOuterShadow",
+    "assets/content/vehicles/attackhelicopter/ui.dialog.attackheli.prefab/UIMargin/CrosshairHitMarker",
+    "assets/content/vehicles/attackhelicopter/ui.dialog.attackheli.prefab/UIMargin/CrosshairInnerShadow"
+   ]
+  },
+  {
+   "alpha": 0.9,
+   "blocks": false,
+   "interactable": false,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.rccomputer.prefab/GameUI.ProgressBar/Bar",
+    "GameUI.Hud/Inset/GameUI.Hud.Crosshair/healthTip/container",
+    "GameUI.ProgressBar/Bar"
+   ]
+  },
+  {
+   "alpha": 0.8,
+   "blocks": true,
+   "interactable": true,
+   "count": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/modals/menuui2_component_popup_countryselect.prefab/Body/SplitPanels/RightPanel/CountryChoices/Countries/Viewport/Holder/CountrySelectEntry/TH_VALUE/Text_Value",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play.prefab/CountrySelectModal/Body/SplitPanels/RightPanel/CountryChoices/Countries/Viewport/Holder/CountrySelectEntry/TH_VALUE/Text_Value",
+    "GameUI.Crafting/Inset/Crafting Menu/Panel/Right/SelectedBlueprint"
+   ]
+  },
+  {
+   "alpha": 0.55,
+   "blocks": false,
+   "interactable": false,
+   "count": 2,
+   "examples": [
+    "assets/content/vehicles/attackhelicopter/ui.attackhelimonitor.prefab/CrosshairInnerShadow",
+    "assets/content/vehicles/attackhelicopter/ui.dialog.attackheli.prefab/UIMargin/GhostCrosshair/CrosshairInnerShadow"
+   ]
+  },
+  {
+   "alpha": 0.25,
+   "blocks": false,
+   "interactable": false,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premiumcrateopening.prefab/PremiumBackdrop",
+    "MenuUI2_PremiumCrateOpening/PremiumBackdrop"
+   ]
+  },
+  {
+   "alpha": 0.0,
+   "blocks": false,
+   "interactable": true,
+   "count": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premiumcrateopening.prefab/Whiteout",
+    "MenuUI2_PremiumCrateOpening/Whiteout"
+   ]
+  },
+  {
+   "alpha": 0.97,
+   "blocks": true,
+   "interactable": true,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Body/Splashscreen"
+   ]
+  },
+  {
+   "alpha": 0.0,
+   "blocks": true,
+   "interactable": false,
+   "count": 1,
+   "examples": [
+    "GameUI.Inventory/Inset/Inventory Menu/Container/Loadout/Panel/Contents/Protections/Buffs"
+   ]
+  },
+  {
+   "alpha": 0.75,
+   "blocks": false,
+   "interactable": false,
+   "count": 1,
+   "examples": [
+    "GameUI.Hud/Inset/GameUI.Hud.CameraOverlay/Viewfinder"
+   ]
+  },
+  {
+   "alpha": 0.98,
+   "blocks": true,
+   "interactable": true,
+   "count": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/FadedBackground/PageBackground"
+   ]
+  },
+  {
+   "alpha": 0.6,
+   "blocks": true,
+   "interactable": true,
+   "count": 1,
+   "examples": [
+    "GameUI.Hud/Inset/Bottom/GameUI.Hud.TeamDock/TeamPanel/Right"
+   ]
+  }
+ ],
+ "rect_mask": [
+  {
+   "padding": {
+    "w": 0.0,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "softness": [
+    0,
+    0
+   ],
+   "count": 1002,
+   "examples": [
+    "UI.Dialog.AssignToFriend/Panel/Panel/Panel/RustInput.InputField/Text Area",
+    "UI.Dialog.SleepingBag.Rename/Panel/Panel/InputField/Text Area",
+    "assets/bundled/prefabs/ui/engine2/demo/engineui.demoplayback.prefab/Root/ShotList/ShotsView/Content/EngineUI.DemoPlayback.Folder/ShotList/ShotEntry (1)/Play/Rename"
+   ]
+  }
+ ]
+}

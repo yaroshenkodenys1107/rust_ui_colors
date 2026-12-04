@@ -1,0 +1,11396 @@
+[
+ {
+  "hex": "FFFFFF",
+  "count": 34773,
+  "used_as": {
+   "RustFlexText.m_Color": 9672,
+   "Image.m_Color": 6875,
+   "RustIcon.m_Color": 6000,
+   "RustText.m_Color": 4864,
+   "RawImage.m_Color": 602
+  }
+ },
+ {
+  "hex": "FFFFFF/25.1",
+  "count": 6254,
+  "used_as": {
+   "Image.m_Color": 6208,
+   "Button.m_Colors.m_HighlightedColor": 23,
+   "Button.m_Colors.m_SelectedColor": 23
+  }
+ },
+ {
+  "hex": "000000",
+  "count": 5708,
+  "used_as": {
+   "RustButton._embeddedNormal.BgStart": 418,
+   "RustButton._embeddedNormal.BgEnd": 418,
+   "RustButton._embeddedHovered.BgStart": 418,
+   "RustButton._embeddedHovered.BgEnd": 418,
+   "RustButton._embeddedPressed.BgStart": 320
+  }
+ },
+ {
+  "hex": "F7EBE1",
+  "count": 4661,
+  "used_as": {
+   "Image.m_Color": 2959,
+   "Text.m_Color": 684,
+   "RustText.m_fontColor": 547,
+   "RustIcon.m_fontColor": 207,
+   "TextMeshProUGUI.m_fontColor": 149
+  }
+ },
+ {
+  "hex": "E4DAD1",
+  "count": 3756,
+  "used_as": {
+   "Image.m_Color": 2633,
+   "RustFlexText.m_fontColor": 743,
+   "RustText.m_fontColor": 296,
+   "RustIcon.m_fontColor": 63,
+   "RustButton._embeddedHovered.Fg": 9
+  }
+ },
+ {
+  "hex": "F7FFFF",
+  "count": 3102,
+  "used_as": {
+   "Image.m_Color": 3102
+  }
+ },
+ {
+  "hex": "ECE3DB/47.06",
+  "count": 3046,
+  "used_as": {
+   "Image.m_Color": 2375,
+   "RustIcon.m_fontColor": 665,
+   "RustButton._embeddedNormal.Icon": 2,
+   "RustButton._embeddedHovered.Icon": 2,
+   "RustButton._embeddedPressed.Icon": 2
+  }
+ },
+ {
+  "hex": "2B2924",
+  "count": 2888,
+  "used_as": {
+   "Image.m_Color": 2882,
+   "RustText.m_fontColor": 3,
+   "RawImage.m_Color": 2,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "F5F5F5",
+  "count": 2876,
+  "used_as": {
+   "Button.m_Colors.m_SelectedColor": 570,
+   "Button.m_Colors.m_HighlightedColor": 562,
+   "RTLTMP_InputField.m_Colors.m_HighlightedColor": 382,
+   "RTLTMP_InputField.m_Colors.m_SelectedColor": 382,
+   "Slider.m_Colors.m_HighlightedColor": 145
+  }
+ },
+ {
+  "hex": "222222",
+  "count": 2716,
+  "used_as": {
+   "Image.m_Color": 2622,
+   "RustFlexText.m_fontColor": 46,
+   "RustButton._embeddedNormal.Bg": 17,
+   "RustButton._embeddedPressed.Bg": 17,
+   "RustIcon.m_fontColor": 12
+  }
+ },
+ {
+  "hex": "FFFFFF/0",
+  "count": 2690,
+  "used_as": {
+   "Image.m_Color": 2134,
+   "Button.m_Colors.m_NormalColor": 272,
+   "NonDrawingGraphic.m_Color": 232,
+   "RustIcon.m_fontColor": 25,
+   "Toggle.m_Colors.m_NormalColor": 15
+  }
+ },
+ {
+  "hex": "738D45",
+  "count": 2267,
+  "used_as": {
+   "Image.m_Color": 1344,
+   "ItemIcon.conditionFillColor": 895,
+   "RustIcon.m_fontColor": 18,
+   "RTLTMP_InputField.m_SelectionColor": 5,
+   "InputField.m_SelectionColor": 3
+  }
+ },
+ {
+  "hex": "774700/84.31",
+  "count": 2230,
+  "used_as": {
+   "Image.m_Color": 2230
+  }
+ },
+ {
+  "hex": "918A84",
+  "count": 2185,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2185
+  }
+ },
+ {
+  "hex": "C9C0B8",
+  "count": 1678,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1435,
+   "RustText.m_fontColor": 205,
+   "Image.m_Color": 30,
+   "RustIcon.m_fontColor": 8
+  }
+ },
+ {
+  "hex": "A800FF/78.43",
+  "count": 1646,
+  "used_as": {
+   "Image.m_Color": 1646
+  }
+ },
+ {
+  "hex": "000000/0",
+  "count": 1600,
+  "used_as": {
+   "ItemIcon.unoccupiedColor": 888,
+   "Image.m_Color": 240,
+   "RustButton._embeddedDisabled.Bg": 218,
+   "NonDrawingGraphic.m_Color": 152,
+   "UIGradient.m_Color1": 22
+  }
+ },
+ {
+  "hex": "FFFFFF/32.2",
+  "count": 1577,
+  "used_as": {
+   "Text.m_Color": 1577
+  }
+ },
+ {
+  "hex": "C8C8C8",
+  "count": 1501,
+  "used_as": {
+   "Button.m_Colors.m_PressedColor": 570,
+   "RTLTMP_InputField.m_Colors.m_PressedColor": 382,
+   "Toggle.m_Colors.m_PressedColor": 160,
+   "Slider.m_Colors.m_PressedColor": 145,
+   "Scrollbar.m_Colors.m_PressedColor": 120
+  }
+ },
+ {
+  "hex": "BAB1A8",
+  "count": 1479,
+  "used_as": {
+   "RustFlexText.m_fontColor": 985,
+   "RustIcon.m_fontColor": 177,
+   "RustText.m_fontColor": 166,
+   "Image.m_Color": 86,
+   "Text.m_Color": 21
+  }
+ },
+ {
+  "hex": "BAB1A8/5.88",
+  "count": 1341,
+  "used_as": {
+   "Image.m_Color": 1339,
+   "RustButton._embeddedNormal.Bg": 2
+  }
+ },
+ {
+  "hex": "C8C8C8/50.2",
+  "count": 1316,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 445,
+   "RTLTMP_InputField.m_Colors.m_DisabledColor": 382,
+   "Toggle.m_Colors.m_DisabledColor": 160,
+   "Slider.m_Colors.m_DisabledColor": 145,
+   "Scrollbar.m_Colors.m_DisabledColor": 120
+  }
+ },
+ {
+  "hex": "738D45/0",
+  "count": 1158,
+  "used_as": {
+   "Image.m_Color": 1158
+  }
+ },
+ {
+  "hex": "738D45/12.55",
+  "count": 1018,
+  "used_as": {
+   "Image.m_Color": 1018
+  }
+ },
+ {
+  "hex": "9D583C/90.9",
+  "count": 1018,
+  "used_as": {
+   "Image.m_Color": 1018
+  }
+ },
+ {
+  "hex": "9BCE40",
+  "count": 1018,
+  "used_as": {
+   "Image.m_Color": 1018
+  }
+ },
+ {
+  "hex": "636363/52.2",
+  "count": 1014,
+  "used_as": {
+   "Image.m_Color": 1014
+  }
+ },
+ {
+  "hex": "F7EBE1/3.53",
+  "count": 974,
+  "used_as": {
+   "Image.m_Color": 972,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "1F6BA0/78.43",
+  "count": 895,
+  "used_as": {
+   "ItemIcon.selectedBackgroundColor": 895
+  }
+ },
+ {
+  "hex": "1F84A0",
+  "count": 895,
+  "used_as": {
+   "ItemIcon.refrigeratedConditionFillColor": 895
+  }
+ },
+ {
+  "hex": "FFFFFF/32.16",
+  "count": 892,
+  "used_as": {
+   "RawImage.m_Color": 891,
+   "RepairBenchPanel.gotColor": 1
+  }
+ },
+ {
+  "hex": "5D7239",
+  "count": 841,
+  "used_as": {
+   "Image.m_Color": 669,
+   "RustFlexText.m_fontColor": 95,
+   "RustButton._embeddedPressed.Bg": 31,
+   "RustButton._embeddedNormal.Bg": 17,
+   "RustIcon.m_fontColor": 15
+  }
+ },
+ {
+  "hex": "ECE3DB",
+  "count": 832,
+  "used_as": {
+   "RustFlexText.m_fontColor": 822,
+   "RustIcon.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "9DCF45",
+  "count": 781,
+  "used_as": {
+   "RustIcon.m_fontColor": 391,
+   "RustFlexText.m_fontColor": 348,
+   "RustText.m_fontColor": 37,
+   "UI_HistoryGraph.m_Color": 3,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "C9C0B8/46.67",
+  "count": 649,
+  "used_as": {
+   "RustFlexText.m_fontColor": 436,
+   "RustIcon.m_fontColor": 168,
+   "Image.m_Color": 26,
+   "RustText.m_fontColor": 19
+  }
+ },
+ {
+  "hex": "000000/74.9",
+  "count": 617,
+  "used_as": {
+   "Shadow.m_EffectColor": 617
+  }
+ },
+ {
+  "hex": "2B2924/95.29",
+  "count": 615,
+  "used_as": {
+   "Image.m_Color": 609,
+   "RustText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "000000/29.8",
+  "count": 610,
+  "used_as": {
+   "Image.m_Color": 323,
+   "UIShadow.m_EffectColor": 287
+  }
+ },
+ {
+  "hex": "FFFFFF/1.57",
+  "count": 533,
+  "used_as": {
+   "Image.m_Color": 533
+  }
+ },
+ {
+  "hex": "323232",
+  "count": 504,
+  "used_as": {
+   "RTLTMP_InputField.m_CaretColor": 385,
+   "Text.m_Color": 45,
+   "TMP_InputField.m_CaretColor": 36,
+   "TmProEmojiInputField.m_CaretColor": 20,
+   "InputField.m_CaretColor": 17
+  }
+ },
+ {
+  "hex": "FFFFFF/71.76",
+  "count": 498,
+  "used_as": {
+   "Image.m_Color": 495,
+   "RawImage.m_Color": 3
+  }
+ },
+ {
+  "hex": "000000/50",
+  "count": 487,
+  "used_as": {
+   "Outline.m_EffectColor": 296,
+   "UIShadow.m_EffectColor": 174,
+   "Shadow.m_EffectColor": 17
+  }
+ },
+ {
+  "hex": "000000/26.27",
+  "count": 478,
+  "used_as": {
+   "UIShadow.m_EffectColor": 436,
+   "Shadow.m_EffectColor": 42
+  }
+ },
+ {
+  "hex": "97D52E",
+  "count": 463,
+  "used_as": {
+   "Text.m_Color": 463
+  }
+ },
+ {
+  "hex": "000000/20",
+  "count": 453,
+  "used_as": {
+   "UIShadow.m_EffectColor": 297,
+   "Image.m_Color": 122,
+   "RustButton._embeddedNormal.Bg": 31,
+   "TrueShadow.color": 2,
+   "CoverImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/58.82",
+  "count": 437,
+  "used_as": {
+   "Text.m_Color": 375,
+   "RustFlexText.m_fontColor": 60,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/34.9",
+  "count": 436,
+  "used_as": {
+   "RustIcon.m_fontColor": 218,
+   "RustButton._embeddedNormal.Icon": 218
+  }
+ },
+ {
+  "hex": "BBB0A7",
+  "count": 430,
+  "used_as": {
+   "SquareBorder.Color": 375,
+   "RustText.m_fontColor": 49,
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "AAEE31/94.12",
+  "count": 423,
+  "used_as": {
+   "Image.m_Color": 387,
+   "MissionsHUDToDo.CompletedHighlightColor": 12,
+   "AchievementTodo.HighlightColor": 10,
+   "Text.m_Color": 7,
+   "RawImage.m_Color": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/57.65",
+  "count": 419,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 268,
+   "RustText.m_fontColor": 148,
+   "Text.m_Color": 3
+  }
+ },
+ {
+  "hex": "413F3D",
+  "count": 409,
+  "used_as": {
+   "UIGradient.m_Color1": 257,
+   "Image.m_Color": 148,
+   "RustButton._embeddedNormal.Bg": 2,
+   "RustButton._embeddedHovered.Bg": 2
+  }
+ },
+ {
+  "hex": "A8CEFF/75.29",
+  "count": 381,
+  "used_as": {
+   "RTLTMP_InputField.m_SelectionColor": 312,
+   "TMP_InputField.m_SelectionColor": 34,
+   "TmProEmojiInputField.m_SelectionColor": 20,
+   "InputField.m_SelectionColor": 14,
+   "ConsoleTMPInputField.m_SelectionColor": 1
+  }
+ },
+ {
+  "hex": "D19B43",
+  "count": 380,
+  "used_as": {
+   "BorderGraphic.m_Color": 190,
+   "UIBorder.color": 190
+  }
+ },
+ {
+  "hex": "B5DD6F",
+  "count": 368,
+  "used_as": {
+   "RustText.m_fontColor": 355,
+   "Image.m_Color": 7,
+   "Text.m_Color": 6
+  }
+ },
+ {
+  "hex": "706B66",
+  "count": 356,
+  "used_as": {
+   "RustIcon.m_fontColor": 354,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/16.47",
+  "count": 327,
+  "used_as": {
+   "Image.m_Color": 327
+  }
+ },
+ {
+  "hex": "FFFFFF/21.18",
+  "count": 327,
+  "used_as": {
+   "Image.m_Color": 327
+  }
+ },
+ {
+  "hex": "F8D4CE",
+  "count": 323,
+  "used_as": {
+   "RustText.m_fontColor": 317,
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "B23925",
+  "count": 321,
+  "used_as": {
+   "Image.m_Color": 321
+  }
+ },
+ {
+  "hex": "FF7E69",
+  "count": 321,
+  "used_as": {
+   "RustIcon.m_fontColor": 321
+  }
+ },
+ {
+  "hex": "DA320E",
+  "count": 320,
+  "used_as": {
+   "Image.m_Color": 207,
+   "RustText.m_fontColor": 57,
+   "UICircleSimple.m_Color": 12,
+   "Scrollbar.m_Colors.m_NormalColor": 12,
+   "Scrollbar.m_Colors.m_SelectedColor": 12
+  }
+ },
+ {
+  "hex": "B5DD6F/34.9",
+  "count": 315,
+  "used_as": {
+   "RustText.m_fontColor": 167,
+   "RustIcon.m_fontColor": 148
+  }
+ },
+ {
+  "hex": "414B31",
+  "count": 313,
+  "used_as": {
+   "Image.m_Color": 313
+  }
+ },
+ {
+  "hex": "5D7238",
+  "count": 311,
+  "used_as": {
+   "Image.m_Color": 293,
+   "UIGradient.m_Color2": 13,
+   "RustIcon.m_fontColor": 3,
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/23.53",
+  "count": 307,
+  "used_as": {
+   "Button.m_Colors.m_HighlightedColor": 151,
+   "Button.m_Colors.m_SelectedColor": 151,
+   "RustIcon.m_fontColor": 4,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "222222/69.8",
+  "count": 307,
+  "used_as": {
+   "Image.m_Color": 307
+  }
+ },
+ {
+  "hex": "E4DAD1/11.37",
+  "count": 295,
+  "used_as": {
+   "RustIcon.m_fontColor": 295
+  }
+ },
+ {
+  "hex": "95BF4B",
+  "count": 293,
+  "used_as": {
+   "ItemTextValue.good": 254,
+   "Image.m_Color": 29,
+   "RustText.m_fontColor": 7,
+   "RustIcon.m_fontColor": 2,
+   "LootPanelRecycler.goodStatsColor": 1
+  }
+ },
+ {
+  "hex": "111111/29.8",
+  "count": 293,
+  "used_as": {
+   "Image.m_Color": 293
+  }
+ },
+ {
+  "hex": "8EC62F",
+  "count": 293,
+  "used_as": {
+   "Image.m_Color": 129,
+   "RustFlexText.m_fontColor": 55,
+   "RustIcon.m_fontColor": 41,
+   "RustButton._embeddedNormal.Fg": 15,
+   "RustButton._embeddedNormal.Icon": 15
+  }
+ },
+ {
+  "hex": "1A1716",
+  "count": 275,
+  "used_as": {
+   "RustText.m_fontColor": 274,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "CD412B",
+  "count": 273,
+  "used_as": {
+   "Image.m_Color": 123,
+   "RustFlexText.m_fontColor": 110,
+   "RustIcon.m_fontColor": 20,
+   "RustText.m_fontColor": 10,
+   "RawImage.m_Color": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/35.29",
+  "count": 268,
+  "used_as": {
+   "Image.m_Color": 268
+  }
+ },
+ {
+  "hex": "FF872F",
+  "count": 268,
+  "used_as": {
+   "ItemTextValue.bad": 263,
+   "Text.m_Color": 2,
+   "RustText.m_fontColor": 2,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2F2D2B",
+  "count": 237,
+  "used_as": {
+   "UIGradient.m_Color2": 237
+  }
+ },
+ {
+  "hex": "BAB1A8/20",
+  "count": 235,
+  "used_as": {
+   "RustIcon.m_fontColor": 208,
+   "Image.m_Color": 13,
+   "RustFlexText.m_fontColor": 12,
+   "RustInput._embeddedNormal.Icon": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/3.92",
+  "count": 231,
+  "used_as": {
+   "Image.m_Color": 229,
+   "UIClanMember.HighlightColor": 2
+  }
+ },
+ {
+  "hex": "222222/80",
+  "count": 230,
+  "used_as": {
+   "Image.m_Color": 230
+  }
+ },
+ {
+  "hex": "371209",
+  "count": 222,
+  "used_as": {
+   "Image.m_Color": 160,
+   "RustText.m_fontColor": 41,
+   "Scrollbar.m_Colors.m_DisabledColor": 12,
+   "RustIcon.m_fontColor": 6,
+   "Button.m_Colors.m_DisabledColor": 2
+  }
+ },
+ {
+  "hex": "AA4734",
+  "count": 222,
+  "used_as": {
+   "Image.m_Color": 91,
+   "RustIcon.m_fontColor": 88,
+   "RustButton._embeddedHovered.Icon": 18,
+   "RustButton._embeddedDisabled.Icon": 18,
+   "RustText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "FFFFFF/50.2",
+  "count": 219,
+  "used_as": {
+   "RustButton._embeddedPressed.Icon": 218,
+   "RustButton._embeddedHovered.Icon": 1
+  }
+ },
+ {
+  "hex": "1D1D1D/61.57",
+  "count": 200,
+  "used_as": {
+   "Image.m_Color": 200
+  }
+ },
+ {
+  "hex": "E4DAD1/5.1",
+  "count": 200,
+  "used_as": {
+   "RustIcon.m_fontColor": 200
+  }
+ },
+ {
+  "hex": "000000/37.65",
+  "count": 200,
+  "used_as": {
+   "UIShadow.m_EffectColor": 200
+  }
+ },
+ {
+  "hex": "BBD988",
+  "count": 197,
+  "used_as": {
+   "RustText.m_fontColor": 180,
+   "RustFlexText.m_fontColor": 17
+  }
+ },
+ {
+  "hex": "FFF7D0",
+  "count": 190,
+  "used_as": {
+   "RustFlexText.m_fontColor": 190
+  }
+ },
+ {
+  "hex": "8A9C75",
+  "count": 190,
+  "used_as": {
+   "BorderGraphic.m_Color": 95,
+   "UIBorder.color": 95
+  }
+ },
+ {
+  "hex": "D19B43/13",
+  "count": 190,
+  "used_as": {
+   "Image.m_Color": 190
+  }
+ },
+ {
+  "hex": "9C7D75",
+  "count": 190,
+  "used_as": {
+   "UIBorder.color": 95,
+   "BorderGraphic.m_Color": 95
+  }
+ },
+ {
+  "hex": "E4DAD1/40",
+  "count": 187,
+  "used_as": {
+   "RustIcon.m_fontColor": 187
+  }
+ },
+ {
+  "hex": "000000/18.43",
+  "count": 185,
+  "used_as": {
+   "TrueShadow.color": 113,
+   "UIShadow.m_EffectColor": 72
+  }
+ },
+ {
+  "hex": "BAB1A8/40",
+  "count": 183,
+  "used_as": {
+   "RustIcon.m_fontColor": 179,
+   "RustButton._embeddedNormal.Icon": 3,
+   "RustButton._embeddedPressed.Icon": 1
+  }
+ },
+ {
+  "hex": "27241D/90.2",
+  "count": 174,
+  "used_as": {
+   "Image.m_Color": 163,
+   "CardGamePlayerWidget.inactiveBackground": 10,
+   "CardGameUI.colourNeutralUI": 1
+  }
+ },
+ {
+  "hex": "D6D6D6",
+  "count": 165,
+  "used_as": {
+   "Image.m_Color": 162,
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/22.35",
+  "count": 165,
+  "used_as": {
+   "RustText.m_fontColor": 161,
+   "RustFlexText.m_fontColor": 3,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "AA4834",
+  "count": 164,
+  "used_as": {
+   "Image.m_Color": 163,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "C9C0B8/15.69",
+  "count": 164,
+  "used_as": {
+   "RustFlexText.m_fontColor": 164
+  }
+ },
+ {
+  "hex": "4F93C5",
+  "count": 164,
+  "used_as": {
+   "RustFlexText.m_fontColor": 82,
+   "RustIcon.m_fontColor": 82
+  }
+ },
+ {
+  "hex": "FFFFFF/39.2",
+  "count": 162,
+  "used_as": {
+   "Image.m_Color": 162
+  }
+ },
+ {
+  "hex": "E4DAD1/50.2",
+  "count": 162,
+  "used_as": {
+   "RustIcon.m_fontColor": 81,
+   "RustFlexText.m_fontColor": 79,
+   "RustInput._embeddedDisabled.Fg": 2
+  }
+ },
+ {
+  "hex": "BAB1A8/50.2",
+  "count": 161,
+  "used_as": {
+   "RustIcon.m_fontColor": 74,
+   "Image.m_Color": 71,
+   "RustButton._embeddedDisabled.Fg": 6,
+   "RustButton._embeddedDisabled.Icon": 6,
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "B2B2B2/78.04",
+  "count": 157,
+  "used_as": {
+   "Image.m_Color": 157
+  }
+ },
+ {
+  "hex": "6E0000/83.53",
+  "count": 154,
+  "used_as": {
+   "RawImage.m_Color": 154
+  }
+ },
+ {
+  "hex": "C91ED8/94.12",
+  "count": 154,
+  "used_as": {
+   "Image.m_Color": 154
+  }
+ },
+ {
+  "hex": "C91ED8",
+  "count": 154,
+  "used_as": {
+   "Text.m_Color": 154
+  }
+ },
+ {
+  "hex": "2B2924/88.63",
+  "count": 154,
+  "used_as": {
+   "Image.m_Color": 154
+  }
+ },
+ {
+  "hex": "4DD82D",
+  "count": 153,
+  "used_as": {
+   "Image.m_Color": 122,
+   "RustText.m_fontColor": 31
+  }
+ },
+ {
+  "hex": "292929",
+  "count": 152,
+  "used_as": {
+   "Image.m_Color": 152
+  }
+ },
+ {
+  "hex": "000000/40",
+  "count": 152,
+  "used_as": {
+   "Image.m_Color": 139,
+   "TrueShadow.color": 6,
+   "RustIcon.m_fontColor": 5,
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/15.69",
+  "count": 151,
+  "used_as": {
+   "Button.m_Colors.m_PressedColor": 151
+  }
+ },
+ {
+  "hex": "5E5E5E/16.08",
+  "count": 151,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 151
+  }
+ },
+ {
+  "hex": "E4DAD1/29.8",
+  "count": 151,
+  "used_as": {
+   "RustFlexText.m_fontColor": 46,
+   "RustButton._embeddedNormal.Fg": 43,
+   "RustButton._embeddedPressed.Fg": 43,
+   "RustIcon.m_fontColor": 19
+  }
+ },
+ {
+  "hex": "2B2924/37.65",
+  "count": 150,
+  "used_as": {
+   "Image.m_Color": 150
+  }
+ },
+ {
+  "hex": "A2DB40",
+  "count": 148,
+  "used_as": {
+   "SteamUserButton.colorTeamOnline": 148
+  }
+ },
+ {
+  "hex": "9CC852/53.73",
+  "count": 148,
+  "used_as": {
+   "SteamUserButton.colorTeamOffline": 148
+  }
+ },
+ {
+  "hex": "52CFFD",
+  "count": 148,
+  "used_as": {
+   "SteamUserButton.colorFriendOnline": 148
+  }
+ },
+ {
+  "hex": "418EAB",
+  "count": 148,
+  "used_as": {
+   "SteamUserButton.colorFriendOffline": 148
+  }
+ },
+ {
+  "hex": "F7EBE1/90.2",
+  "count": 148,
+  "used_as": {
+   "SteamUserButton.colorOnline": 148
+  }
+ },
+ {
+  "hex": "737373/44.31",
+  "count": 148,
+  "used_as": {
+   "SteamUserButton.colorOffline": 148
+  }
+ },
+ {
+  "hex": "F7EBE1/18.04",
+  "count": 148,
+  "used_as": {
+   "RustText.m_fontColor": 148
+  }
+ },
+ {
+  "hex": "DFD9D4",
+  "count": 147,
+  "used_as": {
+   "RustText.m_fontColor": 144,
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "86FF7C",
+  "count": 143,
+  "used_as": {
+   "Text.m_Color": 143
+  }
+ },
+ {
+  "hex": "BAE56F/94.12",
+  "count": 142,
+  "used_as": {
+   "RustIcon.m_fontColor": 71,
+   "RustText.m_fontColor": 71
+  }
+ },
+ {
+  "hex": "BBD988/0",
+  "count": 140,
+  "used_as": {
+   "RustText.m_fontColor": 140
+  }
+ },
+ {
+  "hex": "C4C4C4/10.2",
+  "count": 137,
+  "used_as": {
+   "Image.m_Color": 137
+  }
+ },
+ {
+  "hex": "BAB1A8/1.57",
+  "count": 135,
+  "used_as": {
+   "Image.m_Color": 46,
+   "RustButton._embeddedNormal.Bg": 43,
+   "RustButton._embeddedPressed.Bg": 43,
+   "UI_HistoryGraph.trackColor": 3
+  }
+ },
+ {
+  "hex": "262626/45.49",
+  "count": 132,
+  "used_as": {
+   "Image.m_Color": 132
+  }
+ },
+ {
+  "hex": "D09B43",
+  "count": 131,
+  "used_as": {
+   "Image.m_Color": 87,
+   "RustFlexText.m_fontColor": 12,
+   "BorderGraphic.m_Color": 8,
+   "UIBorder.color": 8,
+   "RustIcon.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "F7EBE1/0",
+  "count": 127,
+  "used_as": {
+   "Image.m_Color": 127
+  }
+ },
+ {
+  "hex": "F7EBE1/38.43",
+  "count": 125,
+  "used_as": {
+   "Text.m_Color": 107,
+   "TextMeshProUGUI.m_fontColor": 6,
+   "ItemTextValue.bad": 6,
+   "ItemTextValue.good": 6
+  }
+ },
+ {
+  "hex": "F7EBE1/50.2",
+  "count": 123,
+  "used_as": {
+   "Image.m_Color": 44,
+   "RustText.m_fontColor": 40,
+   "Text.m_Color": 35,
+   "RustIcon.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "4C5B30",
+  "count": 121,
+  "used_as": {
+   "Image.m_Color": 121
+  }
+ },
+ {
+  "hex": "8DC330",
+  "count": 121,
+  "used_as": {
+   "Image.m_Color": 121
+  }
+ },
+ {
+  "hex": "9DCF45/50.2",
+  "count": 121,
+  "used_as": {
+   "RustIcon.m_fontColor": 121
+  }
+ },
+ {
+  "hex": "FFFFFF/52.55",
+  "count": 119,
+  "used_as": {
+   "Button.m_Colors.m_NormalColor": 119
+  }
+ },
+ {
+  "hex": "C8C8C8/0",
+  "count": 117,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 111,
+   "InputField.m_Colors.m_PressedColor": 3,
+   "InputField.m_Colors.m_DisabledColor": 3
+  }
+ },
+ {
+  "hex": "8EC62E",
+  "count": 116,
+  "used_as": {
+   "RustIcon.m_fontColor": 113,
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "B23401/85.88",
+  "count": 114,
+  "used_as": {
+   "Image.m_Color": 114
+  }
+ },
+ {
+  "hex": "2E2E2E/95.29",
+  "count": 111,
+  "used_as": {
+   "Image.m_Color": 111
+  }
+ },
+ {
+  "hex": "F7EBE1/7.84",
+  "count": 110,
+  "used_as": {
+   "Image.m_Color": 110
+  }
+ },
+ {
+  "hex": "2B2B2B",
+  "count": 110,
+  "used_as": {
+   "BorderGraphic.m_Color": 35,
+   "UIBorder.color": 34,
+   "Image.m_Color": 31,
+   "Shadow.m_EffectColor": 7,
+   "MonumentMarker.dayColor": 2
+  }
+ },
+ {
+  "hex": "000000/17.65",
+  "count": 109,
+  "used_as": {
+   "UIShadow.m_EffectColor": 109
+  }
+ },
+ {
+  "hex": "C9C0B8/10.2",
+  "count": 104,
+  "used_as": {
+   "Image.m_Color": 104
+  }
+ },
+ {
+  "hex": "5D7239/14.12",
+  "count": 104,
+  "used_as": {
+   "Image.m_Color": 104
+  }
+ },
+ {
+  "hex": "FFFCFA",
+  "count": 102,
+  "used_as": {
+   "Image.m_Color": 90,
+   "RustText.m_fontColor": 12
+  }
+ },
+ {
+  "hex": "F7EBE1/80",
+  "count": 102,
+  "used_as": {
+   "RustFlexText.m_fontColor": 49,
+   "Image.m_Color": 49,
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "BEBEBE",
+  "count": 100,
+  "used_as": {
+   "Text.m_Color": 100
+  }
+ },
+ {
+  "hex": "C1BFC1",
+  "count": 98,
+  "used_as": {
+   "RustIcon.m_fontColor": 52,
+   "RustText.m_fontColor": 24,
+   "Image.m_Color": 10,
+   "Text.m_Color": 7,
+   "RCBookmarkEntry.activeColor": 3
+  }
+ },
+ {
+  "hex": "333030",
+  "count": 98,
+  "used_as": {
+   "Image.m_Color": 97,
+   "RustInput._embeddedHovered.Bg": 1
+  }
+ },
+ {
+  "hex": "434040",
+  "count": 97,
+  "used_as": {
+   "Image.m_Color": 97
+  }
+ },
+ {
+  "hex": "BAB1A8/10.2",
+  "count": 95,
+  "used_as": {
+   "Image.m_Color": 93,
+   "RustButton._embeddedHovered.Bg": 2
+  }
+ },
+ {
+  "hex": "BFC3C0",
+  "count": 95,
+  "used_as": {
+   "UIGradient.m_Color1": 95
+  }
+ },
+ {
+  "hex": "D7BEBA",
+  "count": 95,
+  "used_as": {
+   "UIGradient.m_Color2": 95
+  }
+ },
+ {
+  "hex": "BCC3BF",
+  "count": 95,
+  "used_as": {
+   "UIGradient.m_Color1": 95
+  }
+ },
+ {
+  "hex": "B5C3AD",
+  "count": 95,
+  "used_as": {
+   "UIGradient.m_Color2": 95
+  }
+ },
+ {
+  "hex": "F7EBE1/78.43",
+  "count": 94,
+  "used_as": {
+   "RustText.m_fontColor": 51,
+   "Text.m_Color": 20,
+   "RustFlexText.m_fontColor": 14,
+   "Image.m_Color": 6,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "A1A09F",
+  "count": 94,
+  "used_as": {
+   "UIGene.PositiveTextColour": 47,
+   "UIGene.NegativeTextColour": 47
+  }
+ },
+ {
+  "hex": "3F3F3F/81.96",
+  "count": 92,
+  "used_as": {
+   "Image.m_Color": 92
+  }
+ },
+ {
+  "hex": "BAB1A8/52.55",
+  "count": 90,
+  "used_as": {
+   "Image.m_Color": 30,
+   "RustFlexText.m_fontColor": 30,
+   "RustIcon.m_fontColor": 30
+  }
+ },
+ {
+  "hex": "000000/36.86",
+  "count": 89,
+  "used_as": {
+   "TrueShadow.color": 70,
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "000000/78.04",
+  "count": 88,
+  "used_as": {
+   "Shadow.m_EffectColor": 87,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "D19D46",
+  "count": 87,
+  "used_as": {
+   "Image.m_Color": 87
+  }
+ },
+ {
+  "hex": "BAB1A8/71.76",
+  "count": 85,
+  "used_as": {
+   "RustFlexText.m_fontColor": 45,
+   "RustIcon.m_fontColor": 40
+  }
+ },
+ {
+  "hex": "0E0E0E/94.51",
+  "count": 85,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 85
+  }
+ },
+ {
+  "hex": "931313",
+  "count": 85,
+  "used_as": {
+   "Image.m_Color": 85
+  }
+ },
+ {
+  "hex": "FFFFFF/80",
+  "count": 85,
+  "used_as": {
+   "InfoBar.GoodColor": 40,
+   "RustText.m_fontColor": 31,
+   "Text.m_Color": 13,
+   "RustButton._embeddedPressed.Icon": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/25.3",
+  "count": 84,
+  "used_as": {
+   "Image.m_Color": 84
+  }
+ },
+ {
+  "hex": "242A21",
+  "count": 83,
+  "used_as": {
+   "Image.m_Color": 74,
+   "RustText.m_fontColor": 9
+  }
+ },
+ {
+  "hex": "C9C0B8/19.61",
+  "count": 83,
+  "used_as": {
+   "RustFlexText.m_fontColor": 83
+  }
+ },
+ {
+  "hex": "F7EBE1/45.88",
+  "count": 83,
+  "used_as": {
+   "Text.m_Color": 59,
+   "RustText.m_fontColor": 24
+  }
+ },
+ {
+  "hex": "606F46",
+  "count": 82,
+  "used_as": {
+   "Image.m_Color": 82
+  }
+ },
+ {
+  "hex": "1C3F5A",
+  "count": 82,
+  "used_as": {
+   "Image.m_Color": 82
+  }
+ },
+ {
+  "hex": "EDE4DD",
+  "count": 82,
+  "used_as": {
+   "RustFlexText.m_fontColor": 82
+  }
+ },
+ {
+  "hex": "D45A47/80",
+  "count": 82,
+  "used_as": {
+   "RustIcon.m_fontColor": 82
+  }
+ },
+ {
+  "hex": "78736F",
+  "count": 82,
+  "used_as": {
+   "Text.m_Color": 82
+  }
+ },
+ {
+  "hex": "989898",
+  "count": 82,
+  "used_as": {
+   "CoverImage.m_Color": 82
+  }
+ },
+ {
+  "hex": "000000/50.2",
+  "count": 81,
+  "used_as": {
+   "Image.m_Color": 63,
+   "UIShadow.m_EffectColor": 9,
+   "UIGradient.m_Color2": 9
+  }
+ },
+ {
+  "hex": "73A645",
+  "count": 81,
+  "used_as": {
+   "Image.m_Color": 81
+  }
+ },
+ {
+  "hex": "8A837E",
+  "count": 80,
+  "used_as": {
+   "RustIcon.m_fontColor": 40,
+   "Image.m_Color": 40
+  }
+ },
+ {
+  "hex": "E4DAD1/69.8",
+  "count": 79,
+  "used_as": {
+   "RustIcon.m_fontColor": 75,
+   "RustInput._embeddedHovered.Icon": 2,
+   "RustFlexText.m_fontColor": 1,
+   "RustButton._embeddedHovered.Icon": 1
+  }
+ },
+ {
+  "hex": "60891B/78.43",
+  "count": 77,
+  "used_as": {
+   "UIGene.PositiveColour": 77
+  }
+ },
+ {
+  "hex": "AA4734/78.43",
+  "count": 77,
+  "used_as": {
+   "UIGene.NegativeColour": 77
+  }
+ },
+ {
+  "hex": "5D7238/0",
+  "count": 76,
+  "used_as": {
+   "Image.m_Color": 76
+  }
+ },
+ {
+  "hex": "ECE3DB/58.82",
+  "count": 76,
+  "used_as": {
+   "RustFlexText.m_fontColor": 76
+  }
+ },
+ {
+  "hex": "F7EBE1/86.27",
+  "count": 74,
+  "used_as": {
+   "RustText.m_fontColor": 47,
+   "Text.m_Color": 25,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "455155",
+  "count": 72,
+  "used_as": {
+   "BorderGraphic.m_Color": 36,
+   "UIBorder.color": 36
+  }
+ },
+ {
+  "hex": "586541",
+  "count": 71,
+  "used_as": {
+   "RustIcon.m_fontColor": 71
+  }
+ },
+ {
+  "hex": "AA4735",
+  "count": 70,
+  "used_as": {
+   "Image.m_Color": 70
+  }
+ },
+ {
+  "hex": "C9C0B8/58.82",
+  "count": 69,
+  "used_as": {
+   "RustFlexText.m_fontColor": 69
+  }
+ },
+ {
+  "hex": "585859/75.29",
+  "count": 68,
+  "used_as": {
+   "RTLTMP_InputField.m_SelectionColor": 68
+  }
+ },
+ {
+  "hex": "85B631",
+  "count": 66,
+  "used_as": {
+   "RustFlexText.m_fontColor": 66
+  }
+ },
+ {
+  "hex": "000000/70.2",
+  "count": 64,
+  "used_as": {
+   "Outline.m_EffectColor": 64
+  }
+ },
+ {
+  "hex": "40403D",
+  "count": 63,
+  "used_as": {
+   "Image.m_Color": 63
+  }
+ },
+ {
+  "hex": "4C4C4C",
+  "count": 62,
+  "used_as": {
+   "RustFlexText.m_fontColor": 31,
+   "RustIcon.m_fontColor": 31
+  }
+ },
+ {
+  "hex": "738D45/89.41",
+  "count": 62,
+  "used_as": {
+   "Image.m_Color": 62
+  }
+ },
+ {
+  "hex": "111111",
+  "count": 61,
+  "used_as": {
+   "Image.m_Color": 58,
+   "UIGradient.m_Color2": 2,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/1.96",
+  "count": 61,
+  "used_as": {
+   "Image.m_Color": 59,
+   "RustInput._embeddedNormal.Bg": 2
+  }
+ },
+ {
+  "hex": "F1583D",
+  "count": 60,
+  "used_as": {
+   "RustFlexText.m_fontColor": 60
+  }
+ },
+ {
+  "hex": "F1E6DB",
+  "count": 58,
+  "used_as": {
+   "RustFlexText.m_fontColor": 58
+  }
+ },
+ {
+  "hex": "BAB1A8/5.1",
+  "count": 57,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 43,
+   "Image.m_Color": 14
+  }
+ },
+ {
+  "hex": "E7DCD1/0",
+  "count": 56,
+  "used_as": {
+   "RustIcon.m_fontColor": 56
+  }
+ },
+ {
+  "hex": "F7EBE1/80.78",
+  "count": 55,
+  "used_as": {
+   "RustText.m_fontColor": 55
+  }
+ },
+ {
+  "hex": "504D48/60",
+  "count": 55,
+  "used_as": {
+   "Image.m_Color": 45,
+   "RepairCostIndicatorRow.OkColour": 4,
+   "BuildCostIndicatorRow.OkColour": 4,
+   "LivestockAnimalStatusWidget.WildOwnerColor": 2
+  }
+ },
+ {
+  "hex": "AAEE31",
+  "count": 55,
+  "used_as": {
+   "RawImage.m_Color": 36,
+   "RustText.m_fontColor": 10,
+   "TeamMemberElement.onlineColor": 9
+  }
+ },
+ {
+  "hex": "000000/63.92",
+  "count": 54,
+  "used_as": {
+   "Image.m_Color": 54
+  }
+ },
+ {
+  "hex": "4D483D",
+  "count": 54,
+  "used_as": {
+   "RustIcon.m_fontColor": 54
+  }
+ },
+ {
+  "hex": "F7EBE1/70.98",
+  "count": 52,
+  "used_as": {
+   "RustText.m_fontColor": 30,
+   "Text.m_Color": 16,
+   "RustIcon.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "8AB046",
+  "count": 52,
+  "used_as": {
+   "ChickenCoopStatusNeedWidget.ProgressPositiveColour": 25,
+   "Image.m_Color": 19,
+   "LivestockGeneWidget.GoodColour": 8
+  }
+ },
+ {
+  "hex": "F7EBE1/34.1",
+  "count": 52,
+  "used_as": {
+   "Text.m_Color": 45,
+   "RustText.m_fontColor": 6,
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "000000/21.96",
+  "count": 51,
+  "used_as": {
+   "UIShadow.m_EffectColor": 37,
+   "Image.m_Color": 13,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FF0000",
+  "count": 50,
+  "used_as": {
+   "Image.m_Color": 45,
+   "Text.m_Color": 3,
+   "HostileNote.hostileColor": 1,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "000000/60",
+  "count": 49,
+  "used_as": {
+   "TrueShadow.color": 45,
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "B23401",
+  "count": 49,
+  "used_as": {
+   "Image.m_Color": 27,
+   "RustIcon.m_fontColor": 11,
+   "TeamMemberElement.deadColor": 9,
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "000000/63.14",
+  "count": 48,
+  "used_as": {
+   "Image.m_Color": 48
+  }
+ },
+ {
+  "hex": "121210",
+  "count": 48,
+  "used_as": {
+   "RustIcon.m_fontColor": 38,
+   "RustFlexText.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "787160",
+  "count": 47,
+  "used_as": {
+   "RustText.m_fontColor": 44,
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/29.02",
+  "count": 46,
+  "used_as": {
+   "Image.m_Color": 46
+  }
+ },
+ {
+  "hex": "000000/10.2",
+  "count": 46,
+  "used_as": {
+   "Image.m_Color": 46
+  }
+ },
+ {
+  "hex": "FFFFFF/18.4",
+  "count": 46,
+  "used_as": {
+   "RawImage.m_Color": 46
+  }
+ },
+ {
+  "hex": "B2B2B2/45.49",
+  "count": 46,
+  "used_as": {
+   "Image.m_Color": 46
+  }
+ },
+ {
+  "hex": "F7EBE1/87.06",
+  "count": 46,
+  "used_as": {
+   "RustText.m_fontColor": 46
+  }
+ },
+ {
+  "hex": "131313/50.2",
+  "count": 44,
+  "used_as": {
+   "Image.m_Color": 44
+  }
+ },
+ {
+  "hex": "131313/81.57",
+  "count": 44,
+  "used_as": {
+   "Image.m_Color": 44
+  }
+ },
+ {
+  "hex": "526F3E",
+  "count": 44,
+  "used_as": {
+   "ChickenCoopStatusNeedWidget.BackgroundPositiveColour": 25,
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "000000/40.39",
+  "count": 44,
+  "used_as": {
+   "TrueShadow.color": 40,
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "85CDFF",
+  "count": 44,
+  "used_as": {
+   "MissionsHUDToDo.CompletedColor": 12,
+   "RustFlexText.m_fontColor": 12,
+   "Text.m_Color": 10,
+   "AchievementTodo.DeadColor": 10
+  }
+ },
+ {
+  "hex": "506879",
+  "count": 44,
+  "used_as": {
+   "RustText.m_fontColor": 22,
+   "Image.m_Color": 22
+  }
+ },
+ {
+  "hex": "000000/25.1",
+  "count": 43,
+  "used_as": {
+   "Image.m_Color": 38,
+   "RustButton._embeddedHovered.Bg": 5
+  }
+ },
+ {
+  "hex": "E4DAD1/65.88",
+  "count": 43,
+  "used_as": {
+   "RustButton._embeddedHovered.Fg": 43
+  }
+ },
+ {
+  "hex": "000000/9.8",
+  "count": 43,
+  "used_as": {
+   "Image.m_Color": 42,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "E26C16",
+  "count": 42,
+  "used_as": {
+   "Image.m_Color": 14,
+   "RustText.m_fontColor": 13,
+   "Text.m_Color": 6,
+   "RustIcon.m_fontColor": 3,
+   "RawImage.m_Color": 2
+  }
+ },
+ {
+  "hex": "111111/49.02",
+  "count": 42,
+  "used_as": {
+   "Image.m_Color": 42
+  }
+ },
+ {
+  "hex": "DCDCDC",
+  "count": 42,
+  "used_as": {
+   "Image.m_Color": 42
+  }
+ },
+ {
+  "hex": "0040FF",
+  "count": 41,
+  "used_as": {
+   "UITransitionEffect.m_DissolveColor": 41
+  }
+ },
+ {
+  "hex": "908B87",
+  "count": 41,
+  "used_as": {
+   "RustIcon.m_fontColor": 22,
+   "Image.m_Color": 15,
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "2B2924/85.49",
+  "count": 40,
+  "used_as": {
+   "Image.m_Color": 40
+  }
+ },
+ {
+  "hex": "475235",
+  "count": 40,
+  "used_as": {
+   "Image.m_Color": 40
+  }
+ },
+ {
+  "hex": "C4C4C4/4.71",
+  "count": 40,
+  "used_as": {
+   "Image.m_Color": 40
+  }
+ },
+ {
+  "hex": "AA4734/80",
+  "count": 40,
+  "used_as": {
+   "InfoBar.BadColor": 40
+  }
+ },
+ {
+  "hex": "D4EEAE",
+  "count": 40,
+  "used_as": {
+   "RustIcon.m_fontColor": 40
+  }
+ },
+ {
+  "hex": "161515",
+  "count": 40,
+  "used_as": {
+   "Image.m_Color": 40
+  }
+ },
+ {
+  "hex": "AC462F",
+  "count": 39,
+  "used_as": {
+   "ChickenCoopStatusNeedWidget.ProgressNegativeColour": 25,
+   "LivestockGeneWidget.BadColour": 8,
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "F7EBE1/3.14",
+  "count": 39,
+  "used_as": {
+   "Image.m_Color": 39
+  }
+ },
+ {
+  "hex": "4F4E4C",
+  "count": 39,
+  "used_as": {
+   "Image.m_Color": 39
+  }
+ },
+ {
+  "hex": "838383",
+  "count": 38,
+  "used_as": {
+   "Image.m_Color": 18,
+   "TeamMemberElement.offlineColor": 9,
+   "RustText.m_fontColor": 7,
+   "Text.m_Color": 3,
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FFD272",
+  "count": 38,
+  "used_as": {
+   "Image.m_Color": 22,
+   "Text.m_Color": 13,
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "1D1D1D",
+  "count": 38,
+  "used_as": {
+   "RustFlexText.m_fontColor": 36,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "444444",
+  "count": 38,
+  "used_as": {
+   "Image.m_Color": 38
+  }
+ },
+ {
+  "hex": "5093C5",
+  "count": 37,
+  "used_as": {
+   "Image.m_Color": 17,
+   "RawImage.m_Color": 8,
+   "RustIcon.m_fontColor": 6,
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "FFFFFF/40",
+  "count": 37,
+  "used_as": {
+   "Image.m_Color": 37
+  }
+ },
+ {
+  "hex": "27241D",
+  "count": 37,
+  "used_as": {
+   "Image.m_Color": 31,
+   "UIGradient.m_Color1": 4,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "767676/16.86",
+  "count": 36,
+  "used_as": {
+   "CanvasLineRenderer.m_Color": 36
+  }
+ },
+ {
+  "hex": "454545",
+  "count": 36,
+  "used_as": {
+   "RustButton._embeddedNormal.Icon": 18,
+   "RustIcon.m_fontColor": 18
+  }
+ },
+ {
+  "hex": "26241E",
+  "count": 36,
+  "used_as": {
+   "Image.m_Color": 36
+  }
+ },
+ {
+  "hex": "6F972A",
+  "count": 36,
+  "used_as": {
+   "Image.m_Color": 36
+  }
+ },
+ {
+  "hex": "BAB1AB",
+  "count": 36,
+  "used_as": {
+   "RustFlexText.m_fontColor": 36
+  }
+ },
+ {
+  "hex": "161616",
+  "count": 36,
+  "used_as": {
+   "Image.m_Color": 34,
+   "CoverImage.m_Color": 2
+  }
+ },
+ {
+  "hex": "BAB1A8/2.35",
+  "count": 35,
+  "used_as": {
+   "Image.m_Color": 17,
+   "RustButton._embeddedNormal.Bg": 9,
+   "RustButton._embeddedPressed.Bg": 9
+  }
+ },
+ {
+  "hex": "F7EBE1/6.27",
+  "count": 35,
+  "used_as": {
+   "Image.m_Color": 35
+  }
+ },
+ {
+  "hex": "8FC432",
+  "count": 34,
+  "used_as": {
+   "RustText.m_fontColor": 18,
+   "RustIcon.m_fontColor": 16
+  }
+ },
+ {
+  "hex": "000000/15",
+  "count": 34,
+  "used_as": {
+   "TrueShadow.color": 27,
+   "UIShadow.m_EffectColor": 7
+  }
+ },
+ {
+  "hex": "EEB436",
+  "count": 34,
+  "used_as": {
+   "RustText.m_fontColor": 34
+  }
+ },
+ {
+  "hex": "211D1F/94.9",
+  "count": 33,
+  "used_as": {
+   "RustButton._embeddedNormal.Bg": 11,
+   "RustButton._embeddedPressed.Bg": 11,
+   "Image.m_Color": 11
+  }
+ },
+ {
+  "hex": "C8543F",
+  "count": 33,
+  "used_as": {
+   "Image.m_Color": 33
+  }
+ },
+ {
+  "hex": "C9C0B8/5.1",
+  "count": 33,
+  "used_as": {
+   "Image.m_Color": 33
+  }
+ },
+ {
+  "hex": "838383/25.1",
+  "count": 32,
+  "used_as": {
+   "Image.m_Color": 32
+  }
+ },
+ {
+  "hex": "504D48",
+  "count": 32,
+  "used_as": {
+   "Image.m_Color": 32
+  }
+ },
+ {
+  "hex": "837D78",
+  "count": 32,
+  "used_as": {
+   "RustIcon.m_fontColor": 8,
+   "RustButton._embeddedNormal.Icon": 8,
+   "RustButton._embeddedHovered.Icon": 8,
+   "RustButton._embeddedPressed.Icon": 8
+  }
+ },
+ {
+  "hex": "000000/15.29",
+  "count": 31,
+  "used_as": {
+   "Image.m_Color": 31
+  }
+ },
+ {
+  "hex": "000000/5.1",
+  "count": 31,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 31
+  }
+ },
+ {
+  "hex": "000000/1.96",
+  "count": 31,
+  "used_as": {
+   "RustButton._embeddedPressed.Bg": 31
+  }
+ },
+ {
+  "hex": "754C46",
+  "count": 31,
+  "used_as": {
+   "ChickenCoopStatusNeedWidget.BackgroundNegativeColour": 25,
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "C1FF55",
+  "count": 31,
+  "used_as": {
+   "Image.m_Color": 31
+  }
+ },
+ {
+  "hex": "7D7A75",
+  "count": 30,
+  "used_as": {
+   "RustText.m_fontColor": 14,
+   "RustIcon.m_fontColor": 14,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "5BB4B3",
+  "count": 30,
+  "used_as": {
+   "RustFlexText.m_fontColor": 29,
+   "UI_Console_Display.ClientColour": 1
+  }
+ },
+ {
+  "hex": "0E0E0E/23.92",
+  "count": 30,
+  "used_as": {
+   "Image.m_Color": 30
+  }
+ },
+ {
+  "hex": "00FFFF/94.12",
+  "count": 30,
+  "used_as": {
+   "RustFlexText.m_fontColor": 30
+  }
+ },
+ {
+  "hex": "5A5A5A",
+  "count": 30,
+  "used_as": {
+   "Image.m_Color": 30
+  }
+ },
+ {
+  "hex": "4D4F4A/8.63",
+  "count": 30,
+  "used_as": {
+   "Image.m_Color": 30
+  }
+ },
+ {
+  "hex": "E8FFBF/94.12",
+  "count": 30,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 30
+  }
+ },
+ {
+  "hex": "A59E97",
+  "count": 30,
+  "used_as": {
+   "RustFlexText.m_fontColor": 18,
+   "RustIcon.m_fontColor": 12
+  }
+ },
+ {
+  "hex": "455154",
+  "count": 29,
+  "used_as": {
+   "RustFlexText.m_fontColor": 11,
+   "Image.m_Color": 7,
+   "BorderGraphic.m_Color": 5,
+   "UIBorder.color": 5,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "000000/20.78",
+  "count": 29,
+  "used_as": {
+   "Shadow.m_EffectColor": 29
+  }
+ },
+ {
+  "hex": "292929/40",
+  "count": 29,
+  "used_as": {
+   "Image.m_Color": 29
+  }
+ },
+ {
+  "hex": "5E5E5E",
+  "count": 28,
+  "used_as": {
+   "RustFlexText.m_fontColor": 9,
+   "RustIcon.m_fontColor": 9,
+   "RawImage.m_Color": 5,
+   "Image.m_Color": 4,
+   "TechTreeLine.lockedColor": 1
+  }
+ },
+ {
+  "hex": "BBB0A7/5.49",
+  "count": 28,
+  "used_as": {
+   "Image.m_Color": 14,
+   "RawImage.m_Color": 14
+  }
+ },
+ {
+  "hex": "A0DF31",
+  "count": 28,
+  "used_as": {
+   "Image.m_Color": 28
+  }
+ },
+ {
+  "hex": "000000/50.98",
+  "count": 28,
+  "used_as": {
+   "Outline.m_EffectColor": 20,
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "504D48/50.2",
+  "count": 28,
+  "used_as": {
+   "Image.m_Color": 28
+  }
+ },
+ {
+  "hex": "8FC72E",
+  "count": 27,
+  "used_as": {
+   "Image.m_Color": 26,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "86817D/68.63",
+  "count": 27,
+  "used_as": {
+   "RustIcon.m_fontColor": 27
+  }
+ },
+ {
+  "hex": "A6A6A6/39.2",
+  "count": 27,
+  "used_as": {
+   "Image.m_Color": 27
+  }
+ },
+ {
+  "hex": "A18600/39.2",
+  "count": 27,
+  "used_as": {
+   "Image.m_Color": 27
+  }
+ },
+ {
+  "hex": "353430",
+  "count": 26,
+  "used_as": {
+   "Image.m_Color": 26
+  }
+ },
+ {
+  "hex": "2B2924/50.2",
+  "count": 26,
+  "used_as": {
+   "Image.m_Color": 25,
+   "PieShape.m_Color": 1
+  }
+ },
+ {
+  "hex": "45532C",
+  "count": 26,
+  "used_as": {
+   "Image.m_Color": 26
+  }
+ },
+ {
+  "hex": "396472/2.75",
+  "count": 26,
+  "used_as": {
+   "Image.m_Color": 26
+  }
+ },
+ {
+  "hex": "458ACF",
+  "count": 26,
+  "used_as": {
+   "RustFlexText.m_fontColor": 26
+  }
+ },
+ {
+  "hex": "222222/90.2",
+  "count": 25,
+  "used_as": {
+   "Image.m_Color": 25
+  }
+ },
+ {
+  "hex": "F7EBE1/25.1",
+  "count": 25,
+  "used_as": {
+   "Image.m_Color": 23,
+   "Text.m_Color": 2
+  }
+ },
+ {
+  "hex": "333C22",
+  "count": 25,
+  "used_as": {
+   "Image.m_Color": 25
+  }
+ },
+ {
+  "hex": "A1CD44",
+  "count": 25,
+  "used_as": {
+   "RustFlexText.m_fontColor": 25
+  }
+ },
+ {
+  "hex": "BBB0A7/31.76",
+  "count": 24,
+  "used_as": {
+   "OvenLineRow.Color": 24
+  }
+ },
+ {
+  "hex": "BAB1A8/69.8",
+  "count": 24,
+  "used_as": {
+   "Image.m_Color": 14,
+   "RustText.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "121210/71.76",
+  "count": 24,
+  "used_as": {
+   "Image.m_Color": 24
+  }
+ },
+ {
+  "hex": "FFFFFF/60",
+  "count": 24,
+  "used_as": {
+   "Image.m_Color": 10,
+   "RustButton._embeddedNormal.Bg": 10,
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "474745",
+  "count": 24,
+  "used_as": {
+   "Image.m_Color": 8,
+   "RustButton._embeddedNormal.Bg": 8,
+   "RustButton._embeddedPressed.Bg": 8
+  }
+ },
+ {
+  "hex": "A9CED0",
+  "count": 24,
+  "used_as": {
+   "RustFlexText.m_fontColor": 24
+  }
+ },
+ {
+  "hex": "A3C0C0",
+  "count": 24,
+  "used_as": {
+   "Image.m_Color": 12,
+   "RustFlexText.m_fontColor": 7,
+   "RustText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "1D201F",
+  "count": 24,
+  "used_as": {
+   "Image.m_Color": 24
+  }
+ },
+ {
+  "hex": "E1E8CC",
+  "count": 24,
+  "used_as": {
+   "RustButton._embeddedPressed.Fg": 8,
+   "RustButton._embeddedPressed.Icon": 8,
+   "RustFlexText.m_fontColor": 7,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "1D201F/56.08",
+  "count": 24,
+  "used_as": {
+   "Text.m_Color": 23,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "D9D7D6",
+  "count": 24,
+  "used_as": {
+   "RustFlexText.m_fontColor": 24
+  }
+ },
+ {
+  "hex": "FFFFFF/3.92",
+  "count": 24,
+  "used_as": {
+   "Image.m_Color": 24
+  }
+ },
+ {
+  "hex": "FFFFFF/1.18",
+  "count": 23,
+  "used_as": {
+   "Image.m_Color": 23
+  }
+ },
+ {
+  "hex": "65B6ED",
+  "count": 23,
+  "used_as": {
+   "RustFlexText.m_fontColor": 13,
+   "RustIcon.m_fontColor": 5,
+   "Image.m_Color": 4,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "000000/25",
+  "count": 23,
+  "used_as": {
+   "UIShadow.m_EffectColor": 17,
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "1C1C1C/80",
+  "count": 23,
+  "used_as": {
+   "Image.m_Color": 23
+  }
+ },
+ {
+  "hex": "000000/24.71",
+  "count": 23,
+  "used_as": {
+   "UIShadow.m_EffectColor": 20,
+   "TrueShadow.color": 3
+  }
+ },
+ {
+  "hex": "000000/25.49",
+  "count": 23,
+  "used_as": {
+   "UIShadow.m_EffectColor": 23
+  }
+ },
+ {
+  "hex": "FFFFFF/12.55",
+  "count": 23,
+  "used_as": {
+   "Button.m_Colors.m_NormalColor": 23
+  }
+ },
+ {
+  "hex": "AEDB5E",
+  "count": 23,
+  "used_as": {
+   "Button.m_Colors.m_PressedColor": 23
+  }
+ },
+ {
+  "hex": "9D948B/41.96",
+  "count": 23,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 23
+  }
+ },
+ {
+  "hex": "000000/43.14",
+  "count": 22,
+  "used_as": {
+   "Image.m_Color": 22
+  }
+ },
+ {
+  "hex": "CD412B/90.2",
+  "count": 22,
+  "used_as": {
+   "Image.m_Color": 22
+  }
+ },
+ {
+  "hex": "BAB0A6/20",
+  "count": 22,
+  "used_as": {
+   "Image.m_Color": 17,
+   "SquareBorder.Color": 4,
+   "OvenLineRow.Color": 1
+  }
+ },
+ {
+  "hex": "506879/0",
+  "count": 22,
+  "used_as": {
+   "RustText.m_fontColor": 22
+  }
+ },
+ {
+  "hex": "2D3840",
+  "count": 22,
+  "used_as": {
+   "Image.m_Color": 22
+  }
+ },
+ {
+  "hex": "80BBE5",
+  "count": 21,
+  "used_as": {
+   "RustText.m_fontColor": 20,
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "414141",
+  "count": 21,
+  "used_as": {
+   "Image.m_Color": 17,
+   "UI_SteamInventoryPlayerItemModal.loadingColor": 2,
+   "UI_StoreLimitedItemModal.loadingColor": 2
+  }
+ },
+ {
+  "hex": "A8A097/20",
+  "count": 21,
+  "used_as": {
+   "RustIcon.m_fontColor": 21
+  }
+ },
+ {
+  "hex": "A8A097",
+  "count": 21,
+  "used_as": {
+   "RustFlexText.m_fontColor": 21
+  }
+ },
+ {
+  "hex": "404040",
+  "count": 20,
+  "used_as": {
+   "Image.m_Color": 10,
+   "LivestockGeneWidget.UnknownColour": 8,
+   "LivestockLineageWidget.UnknownColour": 2
+  }
+ },
+ {
+  "hex": "151413/92.16",
+  "count": 20,
+  "used_as": {
+   "Image.m_Color": 20
+  }
+ },
+ {
+  "hex": "C9BFB8",
+  "count": 20,
+  "used_as": {
+   "RustText.m_fontColor": 20
+  }
+ },
+ {
+  "hex": "0096FF",
+  "count": 20,
+  "used_as": {
+   "RustIcon.m_fontColor": 19,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "242220",
+  "count": 20,
+  "used_as": {
+   "Image.m_Color": 11,
+   "UIGradient.m_Color2": 9
+  }
+ },
+ {
+  "hex": "111111/36.86",
+  "count": 20,
+  "used_as": {
+   "Image.m_Color": 20
+  }
+ },
+ {
+  "hex": "FFFFFF/20",
+  "count": 20,
+  "used_as": {
+   "RustFlexText.m_fontColor": 18,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "2F2D35",
+  "count": 20,
+  "used_as": {
+   "Image.m_Color": 20
+  }
+ },
+ {
+  "hex": "333333/80",
+  "count": 20,
+  "used_as": {
+   "Image.m_Color": 20
+  }
+ },
+ {
+  "hex": "FFFFFF/7.06",
+  "count": 20,
+  "used_as": {
+   "UIGradient.m_Color1": 19,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "181818",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "FFD272/7.06",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "000000/43.92",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 10,
+   "TrueShadow.color": 9
+  }
+ },
+ {
+  "hex": "232921",
+  "count": 19,
+  "used_as": {
+   "RustText.m_fontColor": 19
+  }
+ },
+ {
+  "hex": "2E2C2A",
+  "count": 19,
+  "used_as": {
+   "UIGradient.m_Color1": 13,
+   "UIGradient.m_Color2": 6
+  }
+ },
+ {
+  "hex": "86AE41",
+  "count": 19,
+  "used_as": {
+   "RustButton._embeddedPressed.Icon": 7,
+   "RustIcon.m_fontColor": 4,
+   "RustFlexText.m_fontColor": 2,
+   "RustButton._embeddedNormal.Icon": 2,
+   "RustButton._embeddedHovered.Icon": 2
+  }
+ },
+ {
+  "hex": "141311",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "645F5B",
+  "count": 19,
+  "used_as": {
+   "RustIcon.m_fontColor": 19
+  }
+ },
+ {
+  "hex": "2B2B2B/36.86",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "0E0E0D",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "F7EBE1/73.4",
+  "count": 19,
+  "used_as": {
+   "BlueprintCraftGridRow.colorOK": 19
+  }
+ },
+ {
+  "hex": "FFCC5B",
+  "count": 19,
+  "used_as": {
+   "BlueprintCraftGridRow.colorBad": 19
+  }
+ },
+ {
+  "hex": "898989/21.57",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "F7EBE1/70.59",
+  "count": 19,
+  "used_as": {
+   "RustText.m_fontColor": 10,
+   "Text.m_Color": 9
+  }
+ },
+ {
+  "hex": "575757/21.57",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "FFFFFF/2.75",
+  "count": 19,
+  "used_as": {
+   "UIGradient.m_Color2": 19
+  }
+ },
+ {
+  "hex": "E4DAD1/29.02",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "222222/48.24",
+  "count": 19,
+  "used_as": {
+   "Image.m_Color": 19
+  }
+ },
+ {
+  "hex": "E97563/47.06",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 18
+  }
+ },
+ {
+  "hex": "1F6BA0",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 15,
+   "RustIcon.m_fontColor": 2,
+   "TMP_InputField.m_SelectionColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/1.96",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 15,
+   "UIGradient.m_Color2": 3
+  }
+ },
+ {
+  "hex": "F2533B",
+  "count": 18,
+  "used_as": {
+   "RustButton._embeddedPressed.Icon": 18
+  }
+ },
+ {
+  "hex": "FFFFFF/67.45",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 18
+  }
+ },
+ {
+  "hex": "000000/91.37",
+  "count": 18,
+  "used_as": {
+   "TrueShadow.color": 18
+  }
+ },
+ {
+  "hex": "292828",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 18
+  }
+ },
+ {
+  "hex": "1E547B",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 18
+  }
+ },
+ {
+  "hex": "27241D/89.8",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 18
+  }
+ },
+ {
+  "hex": "4D2727/80",
+  "count": 18,
+  "used_as": {
+   "TrueShadow.color": 18
+  }
+ },
+ {
+  "hex": "352627",
+  "count": 18,
+  "used_as": {
+   "UIGradient.m_Color2": 18
+  }
+ },
+ {
+  "hex": "000000/68.24",
+  "count": 18,
+  "used_as": {
+   "TrueShadow.color": 18
+  }
+ },
+ {
+  "hex": "828282/37.65",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 18
+  }
+ },
+ {
+  "hex": "5B7074",
+  "count": 18,
+  "used_as": {
+   "RustFlexText.m_fontColor": 18
+  }
+ },
+ {
+  "hex": "F7EBE1/1.96",
+  "count": 18,
+  "used_as": {
+   "Image.m_Color": 11,
+   "RustText.m_fontColor": 7
+  }
+ },
+ {
+  "hex": "F7EBE1/29.8",
+  "count": 17,
+  "used_as": {
+   "Image.m_Color": 17
+  }
+ },
+ {
+  "hex": "2C2C2C",
+  "count": 17,
+  "used_as": {
+   "Image.m_Color": 17
+  }
+ },
+ {
+  "hex": "CD412B/98.04",
+  "count": 17,
+  "used_as": {
+   "UI_PoolTable_BallHolder.redColour": 17
+  }
+ },
+ {
+  "hex": "2E2E2E",
+  "count": 17,
+  "used_as": {
+   "Image.m_Color": 17
+  }
+ },
+ {
+  "hex": "EFDA0D",
+  "count": 17,
+  "used_as": {
+   "Image.m_Color": 16,
+   "UI_PoolTable.localBallColour": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/60",
+  "count": 17,
+  "used_as": {
+   "RustIcon.m_fontColor": 9,
+   "Image.m_Color": 6,
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/65.1",
+  "count": 17,
+  "used_as": {
+   "Image.m_Color": 13,
+   "RustFlexText.m_fontColor": 3,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "EEA942",
+  "count": 17,
+  "used_as": {
+   "RustText.m_fontColor": 17
+  }
+ },
+ {
+  "hex": "FFFFFF/36.86",
+  "count": 17,
+  "used_as": {
+   "Image.m_Color": 16,
+   "RustSlider._embeddedNormal.Bg": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/7.84",
+  "count": 16,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 9,
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "817A75",
+  "count": 16,
+  "used_as": {
+   "RustFlexText.m_fontColor": 16
+  }
+ },
+ {
+  "hex": "2F2F2F",
+  "count": 16,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 16
+  }
+ },
+ {
+  "hex": "5D7238/60",
+  "count": 16,
+  "used_as": {
+   "Image.m_Color": 16
+  }
+ },
+ {
+  "hex": "465826/78.43",
+  "count": 16,
+  "used_as": {
+   "Image.m_Color": 16
+  }
+ },
+ {
+  "hex": "000000/9.02",
+  "count": 16,
+  "used_as": {
+   "TrueShadow.color": 16
+  }
+ },
+ {
+  "hex": "79944A",
+  "count": 16,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 15,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/89.41",
+  "count": 16,
+  "used_as": {
+   "Shadow.m_EffectColor": 12,
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "363636",
+  "count": 16,
+  "used_as": {
+   "Image.m_Color": 10,
+   "RustIcon.m_fontColor": 3,
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "1D201F/54.9",
+  "count": 16,
+  "used_as": {
+   "Image.m_Color": 16
+  }
+ },
+ {
+  "hex": "DDD8D3/11.37",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 12,
+   "SquareBorder.Color": 3
+  }
+ },
+ {
+  "hex": "FAFAFA/87.84",
+  "count": 15,
+  "used_as": {
+   "RustFlexText.m_fontColor": 12,
+   "DartsGameUILeaderboardRow.normalTextColour": 3
+  }
+ },
+ {
+  "hex": "1C5F93/98.04",
+  "count": 15,
+  "used_as": {
+   "UI_PoolTable_BallHolder.blueColour": 15
+  }
+ },
+ {
+  "hex": "000000/34.12",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "738D45/85.1",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "ADD0E9",
+  "count": 15,
+  "used_as": {
+   "RustIcon.m_fontColor": 15
+  }
+ },
+ {
+  "hex": "350C05",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "CD412B/14.12",
+  "count": 15,
+  "used_as": {
+   "TrueShadow.color": 15
+  }
+ },
+ {
+  "hex": "FFFFFF/14.12",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "94C63F",
+  "count": 15,
+  "used_as": {
+   "RustButton._embeddedHovered.Fg": 15
+  }
+ },
+ {
+  "hex": "9CC654",
+  "count": 15,
+  "used_as": {
+   "RustButton._embeddedHovered.Icon": 15
+  }
+ },
+ {
+  "hex": "2578B4",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "C9C0B8/9.8",
+  "count": 15,
+  "used_as": {
+   "RustIcon.m_fontColor": 15
+  }
+ },
+ {
+  "hex": "C9C0B8/49.02",
+  "count": 15,
+  "used_as": {
+   "RustFlexText.m_fontColor": 15
+  }
+ },
+ {
+  "hex": "414141/73.33",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "21221F/97.25",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "F7EBE1/39.7",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "359FE9/62.8",
+  "count": 15,
+  "used_as": {
+   "Image.m_Color": 15
+  }
+ },
+ {
+  "hex": "8FCBF4",
+  "count": 15,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 15
+  }
+ },
+ {
+  "hex": "BAB1A8/50",
+  "count": 15,
+  "used_as": {
+   "RustText.m_fontColor": 15
+  }
+ },
+ {
+  "hex": "F7EBE1/56.86",
+  "count": 14,
+  "used_as": {
+   "RustText.m_fontColor": 13,
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "26241E/78.43",
+  "count": 14,
+  "used_as": {
+   "Image.m_Color": 7,
+   "ItemIcon.unoccupiedColor": 7
+  }
+ },
+ {
+  "hex": "151413/50.2",
+  "count": 14,
+  "used_as": {
+   "Image.m_Color": 14
+  }
+ },
+ {
+  "hex": "171715",
+  "count": 14,
+  "used_as": {
+   "Image.m_Color": 14
+  }
+ },
+ {
+  "hex": "000000/46.67",
+  "count": 14,
+  "used_as": {
+   "UIShadow.m_EffectColor": 14
+  }
+ },
+ {
+  "hex": "000000/31.76",
+  "count": 14,
+  "used_as": {
+   "TrueShadow.color": 12,
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "9DBF5F",
+  "count": 14,
+  "used_as": {
+   "RustIcon.m_fontColor": 7,
+   "RustFlexText.m_fontColor": 7
+  }
+ },
+ {
+  "hex": "FFF6EE/87.45",
+  "count": 14,
+  "used_as": {
+   "RustText.m_fontColor": 14
+  }
+ },
+ {
+  "hex": "BAB1A8/4.31",
+  "count": 14,
+  "used_as": {
+   "Image.m_Color": 14
+  }
+ },
+ {
+  "hex": "0D0C0C/50.2",
+  "count": 14,
+  "used_as": {
+   "Image.m_Color": 14
+  }
+ },
+ {
+  "hex": "2B2924/0",
+  "count": 14,
+  "used_as": {
+   "Image.m_Color": 14
+  }
+ },
+ {
+  "hex": "B6AEA7",
+  "count": 14,
+  "used_as": {
+   "RustFlexText.m_fontColor": 14
+  }
+ },
+ {
+  "hex": "92A76C",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "25241F",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "C9C0B8/47.06",
+  "count": 13,
+  "used_as": {
+   "RustFlexText.m_fontColor": 13
+  }
+ },
+ {
+  "hex": "FFF6EE/65.49",
+  "count": 13,
+  "used_as": {
+   "RustText.m_fontColor": 13
+  }
+ },
+ {
+  "hex": "000000/39.61",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "FFFFFF/69.8",
+  "count": 13,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 10,
+   "RawImage.m_Color": 3
+  }
+ },
+ {
+  "hex": "68823A",
+  "count": 13,
+  "used_as": {
+   "UIGradient.m_Color1": 13
+  }
+ },
+ {
+  "hex": "838383/28.63",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "FFDA46",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "FFDA47/60",
+  "count": 13,
+  "used_as": {
+   "TrueShadow.color": 13
+  }
+ },
+ {
+  "hex": "5D7239/2.75",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "F7EBE1/23.14",
+  "count": 13,
+  "used_as": {
+   "RustIcon.m_fontColor": 13
+  }
+ },
+ {
+  "hex": "151413/87.06",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "65B6ED/20",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "242633",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "4A5167/44.71",
+  "count": 13,
+  "used_as": {
+   "Outline.m_EffectColor": 13
+  }
+ },
+ {
+  "hex": "1D1B1A",
+  "count": 13,
+  "used_as": {
+   "RustFlexText.m_fontColor": 13
+  }
+ },
+ {
+  "hex": "000000/97.25",
+  "count": 13,
+  "used_as": {
+   "Image.m_Color": 13
+  }
+ },
+ {
+  "hex": "F7EBE1/52.55",
+  "count": 13,
+  "used_as": {
+   "RustText.m_fontColor": 12,
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "E4DBD1/31.37",
+  "count": 12,
+  "used_as": {
+   "RustText.m_fontColor": 6,
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "5D7239/90.2",
+  "count": 12,
+  "used_as": {
+   "CardGamePlayerWidget.activeBackground": 10,
+   "Image.m_Color": 1,
+   "CardGameUI.colourGoodUI": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/70",
+  "count": 12,
+  "used_as": {
+   "RustIcon.m_fontColor": 10,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "27241D/80",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 6,
+   "UIGradient.m_Color2": 6
+  }
+ },
+ {
+  "hex": "181818/38.43",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 12
+  }
+ },
+ {
+  "hex": "FFFFFF/6.27",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 12
+  }
+ },
+ {
+  "hex": "FFFFFF/28",
+  "count": 12,
+  "used_as": {
+   "UIBorder.color": 6,
+   "BorderGraphic.m_Color": 6
+  }
+ },
+ {
+  "hex": "0E0E0E",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 12
+  }
+ },
+ {
+  "hex": "262C2D",
+  "count": 12,
+  "used_as": {
+   "BorderGraphic.m_Color": 6,
+   "UIBorder.color": 6
+  }
+ },
+ {
+  "hex": "9DCF44",
+  "count": 12,
+  "used_as": {
+   "RustIcon.m_fontColor": 12
+  }
+ },
+ {
+  "hex": "AA4734/0",
+  "count": 12,
+  "used_as": {
+   "UIGradient.m_Color1": 4,
+   "UIGradient.m_Color3": 4,
+   "UIGradient.m_Color4": 4
+  }
+ },
+ {
+  "hex": "000000/78.43",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 12
+  }
+ },
+ {
+  "hex": "BAB1A8/37.65",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 8,
+   "RustButton._embeddedDisabled.Fg": 2,
+   "RustButton._embeddedDisabled.Icon": 2
+  }
+ },
+ {
+  "hex": "FF6666",
+  "count": 12,
+  "used_as": {
+   "MissionsHUDToDo.FailedColor": 12
+  }
+ },
+ {
+  "hex": "FF0000/94.9",
+  "count": 12,
+  "used_as": {
+   "MissionsHUDToDo.FailedHighlightColor": 12
+  }
+ },
+ {
+  "hex": "3E3C3B",
+  "count": 12,
+  "used_as": {
+   "RustButton._embeddedNormal.Bg": 8,
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "AD4A3A",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 12
+  }
+ },
+ {
+  "hex": "ADADAD/46.27",
+  "count": 12,
+  "used_as": {
+   "RustText.m_fontColor": 12
+  }
+ },
+ {
+  "hex": "CD412B/96.08",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 11,
+   "VitalNoteOxygen.badColour": 1
+  }
+ },
+ {
+  "hex": "782504",
+  "count": 12,
+  "used_as": {
+   "Image.m_Color": 11,
+   "VitalNoteOxygen.iconBadColour": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/74.1",
+  "count": 12,
+  "used_as": {
+   "RustText.m_fontColor": 12
+  }
+ },
+ {
+  "hex": "FF452F",
+  "count": 11,
+  "used_as": {
+   "RustFlexText.m_fontColor": 11
+  }
+ },
+ {
+  "hex": "B23401/78.43",
+  "count": 11,
+  "used_as": {
+   "CardGamePlayerWidget.foldedBackground": 10,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "9A372E",
+  "count": 11,
+  "used_as": {
+   "RustFlexText.m_fontColor": 11
+  }
+ },
+ {
+  "hex": "AA4834/70.59",
+  "count": 11,
+  "used_as": {
+   "OvenLootPanel.AlertBackgroundColor": 11
+  }
+ },
+ {
+  "hex": "E4DBD1/68.63",
+  "count": 11,
+  "used_as": {
+   "OvenLootPanel.AlertTextColor": 11
+  }
+ },
+ {
+  "hex": "26241E/70.2",
+  "count": 11,
+  "used_as": {
+   "OvenLootPanel.OffBackgroundColor": 11
+  }
+ },
+ {
+  "hex": "E4DBD1/51.76",
+  "count": 11,
+  "used_as": {
+   "OvenLootPanel.OffTextColor": 11
+  }
+ },
+ {
+  "hex": "5D7239/56.86",
+  "count": 11,
+  "used_as": {
+   "OvenLootPanel.OnBackgroundColor": 11
+  }
+ },
+ {
+  "hex": "E4DBD1/70.59",
+  "count": 11,
+  "used_as": {
+   "OvenLootPanel.OnTextColor": 11
+  }
+ },
+ {
+  "hex": "211D1F/96.86",
+  "count": 11,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 11
+  }
+ },
+ {
+  "hex": "222222/98.04",
+  "count": 11,
+  "used_as": {
+   "Image.m_Color": 11
+  }
+ },
+ {
+  "hex": "000000/64.71",
+  "count": 11,
+  "used_as": {
+   "Image.m_Color": 6,
+   "UI_Popup_CrosshairImportExport.defaultBackgroundColor": 4,
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/90.2",
+  "count": 11,
+  "used_as": {
+   "RustButton._embeddedPressed.Bg": 10,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "434343",
+  "count": 11,
+  "used_as": {
+   "Image.m_Color": 11
+  }
+ },
+ {
+  "hex": "8F8A86",
+  "count": 11,
+  "used_as": {
+   "RustIcon.m_fontColor": 11
+  }
+ },
+ {
+  "hex": "FF8E60",
+  "count": 11,
+  "used_as": {
+   "Text.m_Color": 6,
+   "RustText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "F7EBE1/76.6",
+  "count": 11,
+  "used_as": {
+   "Image.m_Color": 11
+  }
+ },
+ {
+  "hex": "FFFFFF/9.41",
+  "count": 11,
+  "used_as": {
+   "Image.m_Color": 11
+  }
+ },
+ {
+  "hex": "374918",
+  "count": 11,
+  "used_as": {
+   "Image.m_Color": 11
+  }
+ },
+ {
+  "hex": "E4DAD1/60",
+  "count": 11,
+  "used_as": {
+   "RustFlexText.m_fontColor": 11
+  }
+ },
+ {
+  "hex": "1D201F/16.86",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "E5E2DF",
+  "count": 10,
+  "used_as": {
+   "LivestockGeneWidget.LetterColour": 8,
+   "LivestockLineageWidget.TextColour": 2
+  }
+ },
+ {
+  "hex": "E0D6CD",
+  "count": 10,
+  "used_as": {
+   "RustIcon.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "5A3228",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "312E2D/50.2",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "8EC62F/46.67",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "615C58",
+  "count": 10,
+  "used_as": {
+   "RustIcon.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "ECE3DB/12.16",
+  "count": 10,
+  "used_as": {
+   "RustIcon.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "C4C4C4/34.12",
+  "count": 10,
+  "used_as": {
+   "RustText.m_fontColor": 8,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/31.37",
+  "count": 10,
+  "used_as": {
+   "UIShadow.m_EffectColor": 10
+  }
+ },
+ {
+  "hex": "E6DED4",
+  "count": 10,
+  "used_as": {
+   "RustFlexText.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "5D7239/50.2",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "C55A46",
+  "count": 10,
+  "used_as": {
+   "RustFlexText.m_fontColor": 5,
+   "RustIcon.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "111111/0",
+  "count": 10,
+  "used_as": {
+   "UIGradient.m_Color1": 6,
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "C9C2B8",
+  "count": 10,
+  "used_as": {
+   "RustFlexText.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "59FF4C/70.2",
+  "count": 10,
+  "used_as": {
+   "Text.m_Color": 10
+  }
+ },
+ {
+  "hex": "595959",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "124D67",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "D6472D",
+  "count": 10,
+  "used_as": {
+   "RustText.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "F7EBE1/16.08",
+  "count": 10,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "2E2E2E/99.61",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "E25959",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "2E8CCB",
+  "count": 10,
+  "used_as": {
+   "Image.m_Color": 10
+  }
+ },
+ {
+  "hex": "2C2723/67.84",
+  "count": 10,
+  "used_as": {
+   "Shadow.m_EffectColor": 10
+  }
+ },
+ {
+  "hex": "2C2723/74.9",
+  "count": 10,
+  "used_as": {
+   "Shadow.m_EffectColor": 10
+  }
+ },
+ {
+  "hex": "C9C0B8/20",
+  "count": 10,
+  "used_as": {
+   "RustIcon.m_fontColor": 10
+  }
+ },
+ {
+  "hex": "808080",
+  "count": 9,
+  "used_as": {
+   "LivestockGeneWidget.OkColour": 8,
+   "DartsGameUILeaderboardRow.darkColour": 1
+  }
+ },
+ {
+  "hex": "333824",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "767676/85.1",
+  "count": 9,
+  "used_as": {
+   "CanvasLineRenderer.m_Color": 9
+  }
+ },
+ {
+  "hex": "E4DAD1/70.2",
+  "count": 9,
+  "used_as": {
+   "RustFlexText.m_fontColor": 8,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "C30000",
+  "count": 9,
+  "used_as": {
+   "Text.m_Color": 9
+  }
+ },
+ {
+  "hex": "D09B42",
+  "count": 9,
+  "used_as": {
+   "RustFlexText.m_fontColor": 8,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "82C6F5",
+  "count": 9,
+  "used_as": {
+   "RustText.m_fontColor": 4,
+   "Image.m_Color": 3,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "61D97F/90.2",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "FDFDFD/95.29",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "000000/60.39",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "0C1A13/40.39",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "000000/93.73",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "FFFFFF/3.53",
+  "count": 9,
+  "used_as": {
+   "RawImage.m_Color": 5,
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "D2FF7E/81.96",
+  "count": 9,
+  "used_as": {
+   "Text.m_Color": 9
+  }
+ },
+ {
+  "hex": "000000/33.33",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "111111/50.2",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 8,
+   "UIGradient.m_Color1": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/29.8",
+  "count": 9,
+  "used_as": {
+   "RustText.m_fontColor": 9
+  }
+ },
+ {
+  "hex": "333333/50.2",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "E25300",
+  "count": 9,
+  "used_as": {
+   "TeamMemberElement.woundedColor": 9
+  }
+ },
+ {
+  "hex": "7D4318/69.41",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "97C93F/27.8",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 9
+  }
+ },
+ {
+  "hex": "808080/0",
+  "count": 9,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 9
+  }
+ },
+ {
+  "hex": "2D2A2B",
+  "count": 9,
+  "used_as": {
+   "Image.m_Color": 3,
+   "RustButton._embeddedNormal.Icon": 3,
+   "RustButton._embeddedDisabled.Icon": 3
+  }
+ },
+ {
+  "hex": "000000/73.33",
+  "count": 9,
+  "used_as": {
+   "Shadow.m_EffectColor": 9
+  }
+ },
+ {
+  "hex": "3E3C3B/90.2",
+  "count": 9,
+  "used_as": {
+   "RustButton._embeddedNormal.Bg": 3,
+   "RustButton._embeddedDisabled.Bg": 3,
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFA89A",
+  "count": 9,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 9
+  }
+ },
+ {
+  "hex": "FFFFFF/5.49",
+  "count": 9,
+  "used_as": {
+   "CoverImage.m_Color": 9
+  }
+ },
+ {
+  "hex": "3D1F14/0",
+  "count": 9,
+  "used_as": {
+   "UIGradient.m_Color1": 9
+  }
+ },
+ {
+  "hex": "3D1F14/55.29",
+  "count": 9,
+  "used_as": {
+   "UIGradient.m_Color2": 9
+  }
+ },
+ {
+  "hex": "655050",
+  "count": 8,
+  "used_as": {
+   "DartsGameUIScoreRow.crossedOutColour": 8
+  }
+ },
+ {
+  "hex": "BBB0A7/15.69",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "C4C4C4/2.35",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "D94033/95",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "B44A36",
+  "count": 8,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4,
+   "RustIcon.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "9F4542",
+  "count": 8,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 8
+  }
+ },
+ {
+  "hex": "000000/35",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 6,
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "62625F",
+  "count": 8,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 8
+  }
+ },
+ {
+  "hex": "9DCF45/0",
+  "count": 8,
+  "used_as": {
+   "UIBorder.color": 4,
+   "BorderGraphic.m_Color": 4
+  }
+ },
+ {
+  "hex": "000000/90.2",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "FFFFFF/13.33",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "8B8B8B/85.1",
+  "count": 8,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 8
+  }
+ },
+ {
+  "hex": "000000/62.2",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "E0E0E0/81.96",
+  "count": 8,
+  "used_as": {
+   "Text.m_Color": 8
+  }
+ },
+ {
+  "hex": "3ECC32/94.9",
+  "count": 8,
+  "used_as": {
+   "RustText.m_fontColor": 8
+  }
+ },
+ {
+  "hex": "9C958D",
+  "count": 8,
+  "used_as": {
+   "RustIcon.m_fontColor": 8
+  }
+ },
+ {
+  "hex": "505050",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "242424",
+  "count": 8,
+  "used_as": {
+   "RustText.m_fontColor": 8
+  }
+ },
+ {
+  "hex": "3B462A",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "2A2A21",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "4D4F4A",
+  "count": 8,
+  "used_as": {
+   "BorderGraphic.m_Color": 4,
+   "UIBorder.color": 4
+  }
+ },
+ {
+  "hex": "111111/76.47",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "242322",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "4A4846",
+  "count": 8,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 8
+  }
+ },
+ {
+  "hex": "3E3C3B/50.2",
+  "count": 8,
+  "used_as": {
+   "RustButton._embeddedDisabled.Bg": 8
+  }
+ },
+ {
+  "hex": "738D45/78.4",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "26241E/63.92",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "504D48/89.8",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "AA4734/60",
+  "count": 8,
+  "used_as": {
+   "RepairCostIndicatorRow.MissingColour": 4,
+   "BuildCostIndicatorRow.MissingColour": 4
+  }
+ },
+ {
+  "hex": "FFE000/90.2",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "000000/36.47",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "FCFF00",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "F7EBE1/58.04",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "8B6700",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "97C93F",
+  "count": 8,
+  "used_as": {
+   "Image.m_Color": 8
+  }
+ },
+ {
+  "hex": "5AE232/5.49",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "000000/27.84",
+  "count": 7,
+  "used_as": {
+   "UIShadow.m_EffectColor": 4,
+   "TrueShadow.color": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/28.63",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "445425",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "0D0C0C/94.9",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "8E7C5E/85.1",
+  "count": 7,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 7
+  }
+ },
+ {
+  "hex": "24A817",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "C4BDB6",
+  "count": 7,
+  "used_as": {
+   "RustIcon.m_fontColor": 7
+  }
+ },
+ {
+  "hex": "000000/36.08",
+  "count": 7,
+  "used_as": {
+   "UIShadow.m_EffectColor": 5,
+   "TrueShadow.color": 2
+  }
+ },
+ {
+  "hex": "000000/96.47",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "B9AADC",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color1": 7
+  }
+ },
+ {
+  "hex": "D39EA2",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color2": 7
+  }
+ },
+ {
+  "hex": "9899A8",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color3": 7
+  }
+ },
+ {
+  "hex": "A8A9B8",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color4": 7
+  }
+ },
+ {
+  "hex": "636363",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color1": 7
+  }
+ },
+ {
+  "hex": "75786B",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color2": 7
+  }
+ },
+ {
+  "hex": "F7EBE1/39.22",
+  "count": 7,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 4,
+   "RustText.m_fontColor": 2,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/12.55",
+  "count": 7,
+  "used_as": {
+   "Text.m_Color": 3,
+   "RustText.m_fontColor": 3,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "A6FFD6",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "1C3A2C",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "000000/38.43",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "8B71C4",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color1": 7
+  }
+ },
+ {
+  "hex": "B55E64",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color2": 7
+  }
+ },
+ {
+  "hex": "54556F",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color3": 7
+  }
+ },
+ {
+  "hex": "6F6F88",
+  "count": 7,
+  "used_as": {
+   "UIGradient.m_Color4": 7
+  }
+ },
+ {
+  "hex": "302F2E/10.2",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "F7EBE1/72.8",
+  "count": 7,
+  "used_as": {
+   "Text.m_Color": 5,
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "EEE3DA",
+  "count": 7,
+  "used_as": {
+   "RustText.m_fontColor": 7
+  }
+ },
+ {
+  "hex": "9BB46E",
+  "count": 7,
+  "used_as": {
+   "Text.m_Color": 4,
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "504D48/38.82",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "F7EBE1/66.6",
+  "count": 7,
+  "used_as": {
+   "Text.m_Color": 4,
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "E0D6CD/27.45",
+  "count": 7,
+  "used_as": {
+   "RustIcon.m_fontColor": 7
+  }
+ },
+ {
+  "hex": "ECE9E3/34.9",
+  "count": 7,
+  "used_as": {
+   "RustIcon.m_fontColor": 7
+  }
+ },
+ {
+  "hex": "F7EBE1/35.3",
+  "count": 7,
+  "used_as": {
+   "Image.m_Color": 7
+  }
+ },
+ {
+  "hex": "2B2924/12.55",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "BBB0A7/7.84",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "DA320E/37.65",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "1D201F/58.82",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "202020",
+  "count": 6,
+  "used_as": {
+   "RustText.m_fontColor": 4,
+   "SatelliteThrusterButton.hoverLabelColor": 2
+  }
+ },
+ {
+  "hex": "A0E12E/71.76",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "F6F6F6",
+  "count": 6,
+  "used_as": {
+   "Text.m_Color": 6
+  }
+ },
+ {
+  "hex": "26211C",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "F7EBE1/69.8",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "3A432C",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "504D48/20",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "FFFFFF/68.63",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "F5F5F5/0",
+  "count": 6,
+  "used_as": {
+   "InputField.m_Colors.m_HighlightedColor": 3,
+   "InputField.m_Colors.m_SelectedColor": 3
+  }
+ },
+ {
+  "hex": "683628",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "5193C3",
+  "count": 6,
+  "used_as": {
+   "RustIcon.m_fontColor": 3,
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "C8C8C8/7.84",
+  "count": 6,
+  "used_as": {
+   "Button.m_Colors.m_PressedColor": 6
+  }
+ },
+ {
+  "hex": "FFFFFF/70.59",
+  "count": 6,
+  "used_as": {
+   "RustText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "34434A",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "C9C0B8/7.06",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "383634",
+  "count": 6,
+  "used_as": {
+   "UIGradient.m_Color1": 6
+  }
+ },
+ {
+  "hex": "5D7239/80",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "6D6862",
+  "count": 6,
+  "used_as": {
+   "RustIcon.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "0E0E0E/42.75",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "FFFFFF/73.4",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 4,
+   "Button.m_Colors.m_NormalColor": 2
+  }
+ },
+ {
+  "hex": "111111/90.2",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "050504/80",
+  "count": 6,
+  "used_as": {
+   "UIGradient.m_Color1": 6
+  }
+ },
+ {
+  "hex": "3E321C",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 3,
+   "RustIcon.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "C9C0B8/12.94",
+  "count": 6,
+  "used_as": {
+   "RustIcon.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "000000/10",
+  "count": 6,
+  "used_as": {
+   "UIShadow.m_EffectColor": 6
+  }
+ },
+ {
+  "hex": "05080D",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "E0DEDD/55.29",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "E5E3E3/69.8",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "7B7A7A",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "375C76",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "0A0E13",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "C9C0B8/19.22",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "403E3C/80",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "FFFFFF/12.16",
+  "count": 6,
+  "used_as": {
+   "RawImage.m_Color": 3,
+   "RustButton._embeddedHovered.Bg": 2,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "161514/25",
+  "count": 6,
+  "used_as": {
+   "RustButton._embeddedNormal.Bg": 2,
+   "RustButton._embeddedDisabled.Bg": 2,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/75.3",
+  "count": 6,
+  "used_as": {
+   "RustText.m_fontColor": 4,
+   "Text.m_Color": 2
+  }
+ },
+ {
+  "hex": "101010",
+  "count": 6,
+  "used_as": {
+   "RustButton._embeddedNormal.Bg": 2,
+   "RustButton._embeddedDisabled.Bg": 2,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "718946",
+  "count": 6,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 2,
+   "RustButton._embeddedPressed.Bg": 2,
+   "RustButton._embeddedDisabled.Bg": 2
+  }
+ },
+ {
+  "hex": "D2C8C8",
+  "count": 6,
+  "used_as": {
+   "RustIcon.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "667344",
+  "count": 6,
+  "used_as": {
+   "RawImage.m_Color": 5,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "AC472E",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "C1BFC1/61.57",
+  "count": 6,
+  "used_as": {
+   "RustText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "A6C177",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "FFFFFF/53.33",
+  "count": 6,
+  "used_as": {
+   "RawImage.m_Color": 6
+  }
+ },
+ {
+  "hex": "8AB047",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "F4F4F4",
+  "count": 6,
+  "used_as": {
+   "Button.m_Colors.m_NormalColor": 6
+  }
+ },
+ {
+  "hex": "787878/25.3",
+  "count": 6,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 6
+  }
+ },
+ {
+  "hex": "738D45/86.27",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 5,
+   "LookatHealthUGui.barBGColorNormal": 1
+  }
+ },
+ {
+  "hex": "F2EEEA",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 3,
+   "RustButton._embeddedNormal.Fg": 3
+  }
+ },
+ {
+  "hex": "F58B4E",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "ECE3DB/43.14",
+  "count": 6,
+  "used_as": {
+   "RustFlexText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "46443F",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "969696/47.06",
+  "count": 6,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 6
+  }
+ },
+ {
+  "hex": "BAB1A8/25.1",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "AC5745/60",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 4,
+   "LootPanelBiofuelGenerator.redColors.border": 1,
+   "SquareBorder.Color": 1
+  }
+ },
+ {
+  "hex": "3A0B05",
+  "count": 6,
+  "used_as": {
+   "RustIcon.m_fontColor": 3,
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "1A1A1A/95.29",
+  "count": 6,
+  "used_as": {
+   "RustText.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "212220",
+  "count": 6,
+  "used_as": {
+   "RustIcon.m_fontColor": 6
+  }
+ },
+ {
+  "hex": "176DA8",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "A8177A",
+  "count": 6,
+  "used_as": {
+   "Image.m_Color": 6
+  }
+ },
+ {
+  "hex": "F7EBE1/71.76",
+  "count": 5,
+  "used_as": {
+   "RustText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "FFFFFF/45.49",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "6CC1FD",
+  "count": 5,
+  "used_as": {
+   "RustText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "F7EBE1/54.9",
+  "count": 5,
+  "used_as": {
+   "RustFlexText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "2B2924/43.53",
+  "count": 5,
+  "used_as": {
+   "RustText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "FFFFDE",
+  "count": 5,
+  "used_as": {
+   "RustText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "333333",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 3,
+   "RawImage.m_Color": 1,
+   "RustButton._embeddedHovered.Bg": 1
+  }
+ },
+ {
+  "hex": "A8A29E/0",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "C4C4C4/17.25",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "363431",
+  "count": 5,
+  "used_as": {
+   "DartsGameUILeaderboardRow.lightColour": 3,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/14.12",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "353535",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 3,
+   "UI_PremiumPerkModal.pageColour": 2
+  }
+ },
+ {
+  "hex": "5F7538",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "A5DD43/11.6",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "838383/7.84",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "1E2020",
+  "count": 5,
+  "used_as": {
+   "RustFlexText.m_fontColor": 3,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "BAB1A8/4.71",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "AA4734/34.9",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "012600/44.71",
+  "count": 5,
+  "used_as": {
+   "RustText.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "E4DAD1/60.39",
+  "count": 5,
+  "used_as": {
+   "RustIcon.m_fontColor": 5
+  }
+ },
+ {
+  "hex": "FFE000/70.59",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 4,
+   "QuickCraft.FavouriteOnColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/64.71",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "536534",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "F7EBE1/20.39",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "AF8D45/49.41",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "2E2E2E/98.82",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "2E2E2E/78.04",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "1C1A16",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "26241E/74.9",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "E57B51",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "FFFFFF/21.96",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "373737",
+  "count": 5,
+  "used_as": {
+   "Image.m_Color": 5
+  }
+ },
+ {
+  "hex": "6F6A65",
+  "count": 4,
+  "used_as": {
+   "RustIcon.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "F88176",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "BAB1A8/98.82",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "EFC357",
+  "count": 4,
+  "used_as": {
+   "LivestockAnimalStatusWidget.SpecialNameColor": 2,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "C8C8C8/20.39",
+  "count": 4,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 4
+  }
+ },
+ {
+  "hex": "FF96E8",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "B9B0A7",
+  "count": 4,
+  "used_as": {
+   "RustIcon.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "DA5A04",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "ECE3DB/20",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "FF8181",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "000000/15.69",
+  "count": 4,
+  "used_as": {
+   "TrueShadow.color": 2,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "AA4734/20",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "222222/94.9",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "252721",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "1A140B/70.98",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color1": 4
+  }
+ },
+ {
+  "hex": "372914",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color2": 4
+  }
+ },
+ {
+  "hex": "000000/30.59",
+  "count": 4,
+  "used_as": {
+   "TrueShadow.color": 4
+  }
+ },
+ {
+  "hex": "E4DAD1/50",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "FFA425/82.35",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "463A27",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color2": 4
+  }
+ },
+ {
+  "hex": "8C8C8C",
+  "count": 4,
+  "used_as": {
+   "UI_StoreTileAccent.neutral": 2,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "D09B43/0",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color1": 4
+  }
+ },
+ {
+  "hex": "D09B43/40",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color2": 4
+  }
+ },
+ {
+  "hex": "BAB1AB/29.8",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "000000/41.96",
+  "count": 4,
+  "used_as": {
+   "TrueShadow.color": 4
+  }
+ },
+ {
+  "hex": "FFD99A",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color2": 4
+  }
+ },
+ {
+  "hex": "4F4F4F",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "131313",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "0C0C0C/96.47",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "F0C880",
+  "count": 4,
+  "used_as": {
+   "RustButton._embeddedHovered.Fg": 2,
+   "RustButton._embeddedHovered.Icon": 2
+  }
+ },
+ {
+  "hex": "4FB0F4/71.6",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "A9DEFF/81.96",
+  "count": 4,
+  "used_as": {
+   "Text.m_Color": 4
+  }
+ },
+ {
+  "hex": "A5DD43/62.2",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "FB8B39/57.8",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "FFAF74",
+  "count": 4,
+  "used_as": {
+   "Text.m_Color": 4
+  }
+ },
+ {
+  "hex": "FFFF00",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "FFFC72/62.2",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "FFFFFF/94.12",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 3,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "AD3625",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "FFFFFF/24.71",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "2D6529/65.1",
+  "count": 4,
+  "used_as": {
+   "Text.m_Color": 4
+  }
+ },
+ {
+  "hex": "C6CBFF",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2,
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFFC72/11.6",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "5865F2",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "1B1A17/60",
+  "count": 4,
+  "used_as": {
+   "RustIcon.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "8A837D/80",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "4F4734",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "212121",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 2,
+   "RustInput._embeddedNormal.Bg": 1,
+   "RustInput._embeddedPressed.Bg": 1
+  }
+ },
+ {
+  "hex": "ECE3DB/50.2",
+  "count": 4,
+  "used_as": {
+   "RustIcon.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "282828",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "A2C0C0/16.47",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "00FF39",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "00B9FF",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "524227",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color2": 4
+  }
+ },
+ {
+  "hex": "40403D/60",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "CD412B/14.9",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color2": 4
+  }
+ },
+ {
+  "hex": "6A3232/55.29",
+  "count": 4,
+  "used_as": {
+   "UI_Popup_CrosshairImportExport.failedBackgroundColor": 4
+  }
+ },
+ {
+  "hex": "06FF00/37.65",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "000000/92.16",
+  "count": 4,
+  "used_as": {
+   "TrueShadow.color": 3,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2A2827",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "111111/43.92",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "8A837D/45.1",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "0E0E0D/79.22",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "0D0C0C/40",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "333333/90.2",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "65B6ED/66.67",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "1B1A17",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "000000/6",
+  "count": 4,
+  "used_as": {
+   "UIShadow.m_EffectColor": 4
+  }
+ },
+ {
+  "hex": "245274",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "000000/94.9",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "737373",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 2,
+   "RustButton._embeddedNormal.Bg": 2
+  }
+ },
+ {
+  "hex": "222121",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "29251E/0",
+  "count": 4,
+  "used_as": {
+   "UIGradient.m_Color1": 4
+  }
+ },
+ {
+  "hex": "FFF7E6",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "FFFFFF/27.84",
+  "count": 4,
+  "used_as": {
+   "RustIcon.m_fontColor": 3,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "F8D4D4/9.02",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "C1D995",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "738E41",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "26A6FF",
+  "count": 4,
+  "used_as": {
+   "Text.m_Color": 2,
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "636363/78.43",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "738D45/50.2",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "FFF4EB/34.9",
+  "count": 4,
+  "used_as": {
+   "RustIcon.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "8B6700/61.96",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "0D0C0C",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "737570",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "C3523C",
+  "count": 4,
+  "used_as": {
+   "RustIcon.m_fontColor": 2,
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "1F6BA0/70.59",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "5292C6",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "B23401/54.7",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "F7EBE1/40.39",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "383E2D",
+  "count": 4,
+  "used_as": {
+   "RustIcon.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "8E1100",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "F07C4E",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 3,
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "CACACA/80",
+  "count": 4,
+  "used_as": {
+   "InfoBar.GoodColor": 2,
+   "InfoBar.BadColor": 2
+  }
+ },
+ {
+  "hex": "080808/88.24",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "8FC631",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "B3BF9C",
+  "count": 4,
+  "used_as": {
+   "Text.m_Color": 3,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "DB887B",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 2,
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "3E3B36",
+  "count": 4,
+  "used_as": {
+   "RustButton._embeddedNormal.Bg": 2,
+   "RustButton._embeddedDisabled.Bg": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "154A6F",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "F7EBE1/54.7",
+  "count": 4,
+  "used_as": {
+   "RustText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "FF6B92",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "E51786/50.2",
+  "count": 4,
+  "used_as": {
+   "Image.m_Color": 4
+  }
+ },
+ {
+  "hex": "E4D5A6/60",
+  "count": 4,
+  "used_as": {
+   "RustFlexText.m_fontColor": 4
+  }
+ },
+ {
+  "hex": "FFDD94",
+  "count": 3,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2,
+   "UI_Console_Display.DescriptionColour": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/19.22",
+  "count": 3,
+  "used_as": {
+   "UIGradient.m_Color1": 3
+  }
+ },
+ {
+  "hex": "000000/48.24",
+  "count": 3,
+  "used_as": {
+   "TrueShadow.color": 3
+  }
+ },
+ {
+  "hex": "F8F8F8",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "13FF00/54.7",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "2B2924/98.82",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 2,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "C8BFB7",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "5092C4",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "C34F3C",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/3.14",
+  "count": 3,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/5.88",
+  "count": 3,
+  "used_as": {
+   "RustButton._embeddedPressed.Bg": 3
+  }
+ },
+ {
+  "hex": "4D4945/60.39",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "2D2C27",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FF6492",
+  "count": 3,
+  "used_as": {
+   "TopBunnies.endingColor": 3
+  }
+ },
+ {
+  "hex": "000000/73.73",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "3D5E72",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/62.75",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "C1BFC1/57.25",
+  "count": 3,
+  "used_as": {
+   "Button.m_Colors.m_NormalColor": 3
+  }
+ },
+ {
+  "hex": "595959/67.45",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "5092C3",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "232220",
+  "count": 3,
+  "used_as": {
+   "DartsGameUILeaderboardRow.darkColour": 3
+  }
+ },
+ {
+  "hex": "C51700",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "F5F5F5/7.84",
+  "count": 3,
+  "used_as": {
+   "Button.m_Colors.m_HighlightedColor": 3
+  }
+ },
+ {
+  "hex": "404040/75.29",
+  "count": 3,
+  "used_as": {
+   "RCBookmarkEntry.selectedColor": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/11.76",
+  "count": 3,
+  "used_as": {
+   "Button.m_Colors.m_NormalColor": 3
+  }
+ },
+ {
+  "hex": "73736B/14.66",
+  "count": 3,
+  "used_as": {
+   "TrueShadow.color": 3
+  }
+ },
+ {
+  "hex": "1D1A15",
+  "count": 3,
+  "used_as": {
+   "UIGradient.m_Color1": 3
+  }
+ },
+ {
+  "hex": "3A1F17",
+  "count": 3,
+  "used_as": {
+   "UIGradient.m_Color2": 3
+  }
+ },
+ {
+  "hex": "3D3D3D/68.63",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "E3E3E3",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/19.61",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "CD412B/78.43",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "E4DAD1/17.65",
+  "count": 3,
+  "used_as": {
+   "RustIcon.m_fontColor": 1,
+   "RustText.m_fontColor": 1,
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "605C51",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "242020/0",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "38342E",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "231D28",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/10",
+  "count": 3,
+  "used_as": {
+   "RustButton._embeddedPressed.Bg": 2,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "0C1A13/25.1",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "007200/14.9",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "85FF00",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "81A145",
+  "count": 3,
+  "used_as": {
+   "RustIcon.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "111111/94.9",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "66FF7F/80",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "6F8C38/12.16",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FAFAFA/51.76",
+  "count": 3,
+  "used_as": {
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "C20000",
+  "count": 3,
+  "used_as": {
+   "RawImage.m_Color": 3
+  }
+ },
+ {
+  "hex": "161414/80",
+  "count": 3,
+  "used_as": {
+   "RustIcon.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "464D3B/87",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "0F0F0E",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "979797",
+  "count": 3,
+  "used_as": {
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "000000/80",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "5D7239/60",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/50.98",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "5D7239/29.8",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "222222/50.2",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "111111/40",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "B5ACA3/90.98",
+  "count": 3,
+  "used_as": {
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "111111/98.04",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "685700/82.2",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/61.6",
+  "count": 3,
+  "used_as": {
+   "Button.m_Colors.m_PressedColor": 3
+  }
+ },
+ {
+  "hex": "000000/13.33",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FF0000/9.41",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "2B2924/98.04",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "B7B7B4/68.24",
+  "count": 3,
+  "used_as": {
+   "RustIcon.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "91C33A",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "3B3631",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "000000/90.98",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/19.61",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/14.9",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "26241E/73.73",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/16.6",
+  "count": 3,
+  "used_as": {
+   "RawImage.m_Color": 3
+  }
+ },
+ {
+  "hex": "538FB9",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 2,
+   "TechTreeLine.selectedColor": 1
+  }
+ },
+ {
+  "hex": "AB5330",
+  "count": 3,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 3
+  }
+ },
+ {
+  "hex": "BAB1A8/8",
+  "count": 3,
+  "used_as": {
+   "UI_HistoryGraph.gridColor": 3
+  }
+ },
+ {
+  "hex": "E4DAD1/35",
+  "count": 3,
+  "used_as": {
+   "UI_HistoryGraph.crosshairColor": 3
+  }
+ },
+ {
+  "hex": "141414/80",
+  "count": 3,
+  "used_as": {
+   "UI_HistoryGraph.ringColor": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/29.8",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FF96EA",
+  "count": 3,
+  "used_as": {
+   "Text.m_Color": 3
+  }
+ },
+ {
+  "hex": "2B2924/83.92",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "B9F058",
+  "count": 3,
+  "used_as": {
+   "Text.m_Color": 2,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "958E88/50.2",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "4A4846/94.12",
+  "count": 3,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 3
+  }
+ },
+ {
+  "hex": "393634",
+  "count": 3,
+  "used_as": {
+   "RustButton._embeddedHovered.Icon": 3
+  }
+ },
+ {
+  "hex": "FFFFFA",
+  "count": 3,
+  "used_as": {
+   "RustButton._embeddedPressed.Fg": 3
+  }
+ },
+ {
+  "hex": "8A8580",
+  "count": 3,
+  "used_as": {
+   "RustButton._embeddedDisabled.Fg": 3
+  }
+ },
+ {
+  "hex": "CC422C",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "909090",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "000000/85.88",
+  "count": 3,
+  "used_as": {
+   "Outline.m_EffectColor": 3
+  }
+ },
+ {
+  "hex": "3466FF",
+  "count": 3,
+  "used_as": {
+   "Text.m_Color": 3
+  }
+ },
+ {
+  "hex": "1D201F/39.22",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "0E0E0D/98.04",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "A3FF00",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/29.41",
+  "count": 3,
+  "used_as": {
+   "RustIcon.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "525252/0",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/79.61",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "D67A6C",
+  "count": 3,
+  "used_as": {
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "CFE7F8",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 2,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "2B2924/37.25",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/75.29",
+  "count": 3,
+  "used_as": {
+   "RustText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "595149",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFF3E8/51.76",
+  "count": 3,
+  "used_as": {
+   "RustIcon.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "F7EBE1/20.78",
+  "count": 3,
+  "used_as": {
+   "RustIcon.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "050505/81.18",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "FFFFFF/52.94",
+  "count": 3,
+  "used_as": {
+   "Image.m_Color": 3
+  }
+ },
+ {
+  "hex": "57534B",
+  "count": 3,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 1,
+   "RustButton._embeddedPressed.Bg": 1,
+   "RustButton._embeddedDisabled.Bg": 1
+  }
+ },
+ {
+  "hex": "FFC13F/46.67",
+  "count": 3,
+  "used_as": {
+   "RustFlexText.m_fontColor": 3
+  }
+ },
+ {
+  "hex": "DDDDDD",
+  "count": 3,
+  "used_as": {
+   "CoverImage.m_Color": 2,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1E415C/96.86",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "9C9C9C",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 1,
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "1AFF33",
+  "count": 2,
+  "used_as": {
+   "SatelliteThrusterButton.firedColor": 2
+  }
+ },
+ {
+  "hex": "333333/50",
+  "count": 2,
+  "used_as": {
+   "SatelliteThrusterButton.disabledColor": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/15.69",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "2B2924/65.1",
+  "count": 2,
+  "used_as": {
+   "Text.m_Color": 2
+  }
+ },
+ {
+  "hex": "25241F/78.43",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "4D2120",
+  "count": 2,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "2B2924/99",
+  "count": 2,
+  "used_as": {
+   "Text.m_Color": 2
+  }
+ },
+ {
+  "hex": "8EC62F/60",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "D9D1CB",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "5A2725",
+  "count": 2,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "000000/70.98",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FF4B00",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "C4C4C4/3.92",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "181818/61.57",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "5093C5/40",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "AB4937",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "37160F",
+  "count": 2,
+  "used_as": {
+   "UISatelliteListEntry.textColor": 2
+  }
+ },
+ {
+  "hex": "88AC3D",
+  "count": 2,
+  "used_as": {
+   "DartsGameUILeaderboardRow.currentWinnerColour": 2
+  }
+ },
+ {
+  "hex": "959595",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "111111/94.12",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "373737/83.14",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "161414",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/38.82",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "1D201F/98.04",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1E415C/98.04",
+  "count": 2,
+  "used_as": {
+   "UI_PoolTable_BallHolder.blueColour": 2
+  }
+ },
+ {
+  "hex": "8AB937/43.14",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1D0E04",
+  "count": 2,
+  "used_as": {
+   "RawImage.m_Color": 2
+  }
+ },
+ {
+  "hex": "151413",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "6D785A",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/98.82",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "6D1907",
+  "count": 2,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 2
+  }
+ },
+ {
+  "hex": "25241F/15.69",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "BBB1A8",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/70.2",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "FFFFE6",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "555555/0",
+  "count": 2,
+  "used_as": {
+   "SoftMask._channelWeights": 2
+  }
+ },
+ {
+  "hex": "0C0B08/93.73",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "FFF4E9",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "161515/68.63",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1C1B19",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "D09B43/6",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color1": 2
+  }
+ },
+ {
+  "hex": "D09B43/20",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "5D7239/10.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "111111/20",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "D2CAC0",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "AE0606/5.1",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/44.85",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "CA4942",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "6B4F1C/55.29",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "5D7239/20",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/74.9",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "CD412B/80",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1D1D1D/79.61",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "B4B4B4/90.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1B1B1B",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1D201F/41.96",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/7.84",
+  "count": 2,
+  "used_as": {
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "B9B9B9",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "413F3D/42.75",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color1": 2
+  }
+ },
+ {
+  "hex": "2F2D2B/47.45",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "DFEDFF",
+  "count": 2,
+  "used_as": {
+   "UIColorPickerButton.Color": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1D201F/11.6",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/9.8",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/50.3",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1F6BA0/93.73",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "94FF39",
+  "count": 2,
+  "used_as": {
+   "UIColorPickerButton.Color": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/14.9",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedPressed.Bg": 2
+  }
+ },
+ {
+  "hex": "281D27",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "111111/99.22",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F7F0EB",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/6",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 2
+  }
+ },
+ {
+  "hex": "FFE546",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "8E8888/68.24",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "ECE3DB/33.33",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "1E415C",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "CCB80C",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "100705/76.08",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "738D45/49.41",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "5965F2/50.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "24E5E1",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "FF4EDA",
+  "count": 2,
+  "used_as": {
+   "UIColorPickerButton.Color": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "385B76",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "2CCC1F/40.39",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "8B3022",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "77EBFF",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "121210/77.25",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "E4DCD1",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "CCCCCC",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1C1C1C",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/12.94",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedNormal.Icon": 1,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "3A1B16",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color1": 2
+  }
+ },
+ {
+  "hex": "5B251C",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "333333/87.84",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "5D7239/36.86",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "7D7561/63.92",
+  "count": 2,
+  "used_as": {
+   "TrueShadow.color": 2
+  }
+ },
+ {
+  "hex": "000000/65.88",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "484848",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "5D7239/0",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "BAB5AB",
+  "count": 2,
+  "used_as": {
+   "UICornerCut.m_Color": 2
+  }
+ },
+ {
+  "hex": "B2A79F",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "28251F/25",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 2
+  }
+ },
+ {
+  "hex": "5D7239/25",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedPressed.Bg": 2
+  }
+ },
+ {
+  "hex": "BAB6B2",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "262C1C",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "009800/80",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "1C3A2C/12.55",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "6D6864/64.9",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "000000/74.51",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/34.9",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "8A6A34",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "1C1C1C/85.1",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "C0B5B5/0",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/94.12",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/28.24",
+  "count": 2,
+  "used_as": {
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "070707",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "554427",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color1": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/14.51",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "AA4734/36.86",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "CD2E15",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "A3C0C0/10.59",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "8EC62F/83.53",
+  "count": 2,
+  "used_as": {
+   "RustSlider._embeddedNormal.Fg": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FF902C",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "100705/85.1",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "4756FF",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "C9C0B8/2.75",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "A6FFD6/12.55",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "BAB1A8/12.16",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "A4A6A7",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 1,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FF762C",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "E51786",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "1F6BA0/80",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "AA4734/44.71",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "000000/98",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/93.33",
+  "count": 2,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "E4DAD1/80",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "000000/64.31",
+  "count": 2,
+  "used_as": {
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "000000/47.45",
+  "count": 2,
+  "used_as": {
+   "TrueShadow.color": 2
+  }
+ },
+ {
+  "hex": "86817D/40",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "242220/93.73",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color1": 2
+  }
+ },
+ {
+  "hex": "201E1C",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "2B4451",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color1": 2
+  }
+ },
+ {
+  "hex": "BAB1A8/14.12",
+  "count": 2,
+  "used_as": {
+   "RustInput._embeddedHovered.Bg": 2
+  }
+ },
+ {
+  "hex": "BAB1A8/4.9",
+  "count": 2,
+  "used_as": {
+   "RustInput._embeddedDisabled.Bg": 2
+  }
+ },
+ {
+  "hex": "E4DAD1/53.33",
+  "count": 2,
+  "used_as": {
+   "RustInput._embeddedDisabled.Icon": 2
+  }
+ },
+ {
+  "hex": "B6AEA7/50.2",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "007200/21.96",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/87.06",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "20201D",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "D9CFC4/77.25",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedHovered.Icon": 2
+  }
+ },
+ {
+  "hex": "1C1C1B",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 2
+  }
+ },
+ {
+  "hex": "3C3C3C",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "BAB1A8/78.43",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "3A3836",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "0E0E0E/67.45",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "D09B43/60",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "38412A",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FF2719",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "4D4D4D/60.39",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "3C3C3A/50.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "371713",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "BABABA",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "ECE3DB/78.43",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "000000/90",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "C0C0C0/0",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "BAB0A8",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 2
+  }
+ },
+ {
+  "hex": "82AB40",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedPressed.Bg": 2
+  }
+ },
+ {
+  "hex": "403F3D/0",
+  "count": 2,
+  "used_as": {
+   "RustButton._embeddedDisabled.Bg": 2
+  }
+ },
+ {
+  "hex": "000000/30.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "2A261F",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "2C2624/98.04",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFC761",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "CAC9C9",
+  "count": 2,
+  "used_as": {
+   "Button.m_Colors.m_HighlightedColor": 2
+  }
+ },
+ {
+  "hex": "007200/7.84",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/23.53",
+  "count": 2,
+  "used_as": {
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "111111/45.49",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1D1D1D/79.22",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "E4DAD1/30.59",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "5E733A/50",
+  "count": 2,
+  "used_as": {
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "333A27",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color1": 2
+  }
+ },
+ {
+  "hex": "1D1D1C",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "080605",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "5C5B5B/60",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "2B2924/90.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "353535/38.43",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "111111/95.69",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "161616/78.04",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "403E3C",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color1": 2
+  }
+ },
+ {
+  "hex": "3B3937",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "171613",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "CC1200",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "89837D",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "E4DAD1/8.63",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "292725/81.57",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "100F0E",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/42.75",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "AB9F9F",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "E2D0C1",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "252621",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 1,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "BBB0A7/10.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "C0B6AD/20",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "111111/80",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "001D27",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FF5339",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "FF4B2F",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "7D3C32",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "2C2723/13.73",
+  "count": 2,
+  "used_as": {
+   "Shadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "1E1E1E",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "DE573E",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/13.33",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "AC5745/30",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "LootPanelBiofuelGenerator.redColors.fill": 1
+  }
+ },
+ {
+  "hex": "AC5745",
+  "count": 2,
+  "used_as": {
+   "InfoBar.BadColor": 1,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "AACCE3",
+  "count": 2,
+  "used_as": {
+   "Text.m_Color": 1,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "EA132D",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/12.55",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFF4E8/3.92",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "111111/86.27",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "26241E/45.49",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F8F1EB",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "FFF4F4/31.76",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "16160D",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 1,
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "0D0F12/90",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "65B6EC",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "353535/60.39",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "BAB1A8/82.35",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "E5DFDF/80",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "DD5A02",
+  "count": 2,
+  "used_as": {
+   "UIColorPickerButton.Color": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1D201F/78.82",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "32B23F/50.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "D6CCC3",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/32.94",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/58.82",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "1D201F/25.1",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "021D26/66.67",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "0D0D0D",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "504D48/80",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "141414/65.1",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFE8E8/3.53",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "A4A6A7/10.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "0D0C0C/95.69",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/10.2",
+  "count": 2,
+  "used_as": {
+   "TickRenderer.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/21.18",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1D1B17/90.2",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/44.71",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "16160D/0",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "403C33",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "E4DAD1/67.06",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "D9CEC4",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/9.8",
+  "count": 2,
+  "used_as": {
+   "UIClanMember.SelectedColor": 2
+  }
+ },
+ {
+  "hex": "010B11",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "B9B7B7/8.24",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "576936",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 1,
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "F1E6DB/50",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1,
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "000000/14.9",
+  "count": 2,
+  "used_as": {
+   "UI_ServerAdminPlayerEntry.evenColor": 2
+  }
+ },
+ {
+  "hex": "A4A6A7/5.1",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFE000",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "UIColorPickerButton.Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/79.1",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "104656",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "25241F/74.9",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "9A9390",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/52.2",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "000000/29.02",
+  "count": 2,
+  "used_as": {
+   "UIShadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/17.65",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "Button.m_Colors.m_NormalColor": 1
+  }
+ },
+ {
+  "hex": "E96550/85.88",
+  "count": 2,
+  "used_as": {
+   "LootPanelBiofuelGenerator.redColors.text": 1,
+   "LootPanelBiofuelGenerator.redColors.label": 1
+  }
+ },
+ {
+  "hex": "27241D/96.08",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/16.86",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "000000/94.51",
+  "count": 2,
+  "used_as": {
+   "Shadow.m_EffectColor": 2
+  }
+ },
+ {
+  "hex": "536631",
+  "count": 2,
+  "used_as": {
+   "UIGradient.m_Color2": 2
+  }
+ },
+ {
+  "hex": "AA4734/78.82",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "FFFFFF/7.84",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "TMP_InputField.m_SelectionColor": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/72.2",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 1,
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFA594",
+  "count": 2,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "BCBCBC",
+  "count": 2,
+  "used_as": {
+   "Text.m_Color": 1,
+   "RawImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "E3E7E5",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "738D45/78.43",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "603972",
+  "count": 2,
+  "used_as": {
+   "UIColorPickerButton.Color": 1,
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "5D7239/60.39",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1D201F/66.67",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "1E1E1E/86.27",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 1,
+   "VitalNoteOxygen.baseColour": 1
+  }
+ },
+ {
+  "hex": "79736E",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 1,
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/84.71",
+  "count": 2,
+  "used_as": {
+   "Button.m_Colors.m_PressedColor": 2
+  }
+ },
+ {
+  "hex": "F7EBE1/20.3",
+  "count": 2,
+  "used_as": {
+   "RustText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "33312B/0",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "B7B7B7",
+  "count": 2,
+  "used_as": {
+   "CoverImage.m_Color": 2
+  }
+ },
+ {
+  "hex": "004E3F/22.75",
+  "count": 2,
+  "used_as": {
+   "Image.m_Color": 2
+  }
+ },
+ {
+  "hex": "7D7A7A",
+  "count": 2,
+  "used_as": {
+   "CoverImage.m_Color": 2
+  }
+ },
+ {
+  "hex": "FF9BB5/46.67",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "9F9F9F",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "ADD1BE/60",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "ADD1BE/11.37",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "262626",
+  "count": 2,
+  "used_as": {
+   "CoverImage.m_Color": 2
+  }
+ },
+ {
+  "hex": "9DCF45/50.59",
+  "count": 2,
+  "used_as": {
+   "RustIcon.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "ADD1BE",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "7C8E5D",
+  "count": 2,
+  "used_as": {
+   "RustFlexText.m_fontColor": 2
+  }
+ },
+ {
+  "hex": "BCB5B5",
+  "count": 2,
+  "used_as": {
+   "CoverImage.m_Color": 2
+  }
+ },
+ {
+  "hex": "E9EAE3",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/61.18",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "773431",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "3F1313",
+  "count": 1,
+  "used_as": {
+   "DartsGameUIScoreRow.crossedOutColour": 1
+  }
+ },
+ {
+  "hex": "542523",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "471F1D",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "DA320E/74.9",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "BC524E",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/11.37",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "8D3D3A",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/24.71",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "6D2F2D",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "7D3634",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "4C211F",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/3.14",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFEB04",
+  "count": 1,
+  "used_as": {
+   "DartsGameUILeaderboardRow.currentWinnerColour": 1
+  }
+ },
+ {
+  "hex": "692D2B",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "592725",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "AD4B48",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FF0B00",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "504C46",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "CF3636",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/56.86",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "007200/9.8",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "AA4734/40",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "EE3E25",
+  "count": 1,
+  "used_as": {
+   "UI_PoolTable.opponentBallColour": 1
+  }
+ },
+ {
+  "hex": "111010",
+  "count": 1,
+  "used_as": {
+   "UI_PoolTable.eightBallColour": 1
+  }
+ },
+ {
+  "hex": "377895",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FDFDFD/0",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "76B0FF",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "5DB2FF",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "131A1B",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "B9B9B9/22.35",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/55.29",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "656565",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "C3C3C3",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "56302A",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2474C0",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "7EBE43",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "8BAE47/12.16",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "CCB80C/50.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/84.31",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1F6BA0/73.73",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "323B3D",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "173D57",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "093341",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "222526",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "4B4B4B",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1C3A2C/80",
+  "count": 1,
+  "used_as": {
+   "RawImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "5E762F",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1F1E1E/94.9",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/35.29",
+  "count": 1,
+  "used_as": {
+   "Outline.m_EffectColor": 1
+  }
+ },
+ {
+  "hex": "B20B01",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/49.02",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "3F4245",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "241F1F/20.78",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "370000",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "D5CBC3/68.24",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/69.41",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "9A5A34/90.2",
+  "count": 1,
+  "used_as": {
+   "CardGameUI.colourBadUI": 1
+  }
+ },
+ {
+  "hex": "0D0D16",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "2D6529/75.29",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "67625C",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FAFAFA/42.75",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "DED8D3/58.04",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/45.3",
+  "count": 1,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FAFAFA",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "000000/95.29",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "983826",
+  "count": 1,
+  "used_as": {
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "65B6ED/94.12",
+  "count": 1,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "1F6BA0/12.16",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "06FF00/39.22",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "11A811/80",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FF3D00",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "328DCD",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "9DCF45/40",
+  "count": 1,
+  "used_as": {
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FFFF00/50.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "131313/49.8",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "A2C0BF",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "D04530",
+  "count": 1,
+  "used_as": {
+   "BlackjackUI.bustTextColour": 1
+  }
+ },
+ {
+  "hex": "0D0C0C/96.47",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "73FF70",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "CD402A",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "DFD9D4/80",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "73D952",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/77.25",
+  "count": 1,
+  "used_as": {
+   "TextMeshPro.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "2583FF",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/7.06",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "A2C0C0",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/0.78",
+  "count": 1,
+  "used_as": {
+   "RawImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/2.2",
+  "count": 1,
+  "used_as": {
+   "RawImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "DACFC8/43.92",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "292724/84.31",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "424242/25.1",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "181616",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color1": 1
+  }
+ },
+ {
+  "hex": "191717/69.8",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color2": 1
+  }
+ },
+ {
+  "hex": "E6E4E2",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "455154/7.06",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/85.1",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "8EC62F/94.12",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "A6FFD6/50.2",
+  "count": 1,
+  "used_as": {
+   "RawImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "11A811/70.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "712E24/55.29",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "413F3D/23.53",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "A3C0BF",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "5C584C/14.7",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "020202/94.12",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "371209/94.51",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "365984",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "73D953",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "959292",
+  "count": 1,
+  "used_as": {
+   "CoverImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "E87563",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "7E9A4E/50.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1098DB",
+  "count": 1,
+  "used_as": {
+   "PieShape.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/64.71",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "3F3B3B",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "187B1A/39.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "187B1A",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "4C5A33",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "760303",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "B8AFA8/50.2",
+  "count": 1,
+  "used_as": {
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "020300",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "C2CAB3",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "303030",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "E29732",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "F3D3CF",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "CD412B/25.1",
+  "count": 1,
+  "used_as": {
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "191919",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "99C242",
+  "count": 1,
+  "used_as": {
+   "InfoBar.GoodColor": 1
+  }
+ },
+ {
+  "hex": "36A419/94.12",
+  "count": 1,
+  "used_as": {
+   "LookAtWeaponRack.ValidRotationColor": 1
+  }
+ },
+ {
+  "hex": "A82727/94.12",
+  "count": 1,
+  "used_as": {
+   "LookAtWeaponRack.InvalidRotationColor": 1
+  }
+ },
+ {
+  "hex": "E4DAD1/25.1",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "676767/20",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 1
+  }
+ },
+ {
+  "hex": "26241E/74.12",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FF3D1E",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "5D7239/17.65",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "141414",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "E0DAD5",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/1.57",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/5",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1A1814",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1A1916",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/43.4",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "121111",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color1": 1
+  }
+ },
+ {
+  "hex": "391E19",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color2": 1
+  }
+ },
+ {
+  "hex": "1B1D1A",
+  "count": 1,
+  "used_as": {
+   "TrueShadow.color": 1
+  }
+ },
+ {
+  "hex": "181616/98.04",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "E0D2D2/80",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "671698",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFF9F4",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "2B2B2B/52.55",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "92BC48",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/20.39",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "CD402A/40",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/78.43",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "A0968F/32.55",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "7D7872",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "CD412B/3.53",
+  "count": 1,
+  "used_as": {
+   "UI_TimestampedConsoleRow.BackgroundErrorColor": 1
+  }
+ },
+ {
+  "hex": "D1B742",
+  "count": 1,
+  "used_as": {
+   "UI_TimestampedConsoleRow.WarningColor": 1
+  }
+ },
+ {
+  "hex": "8C8780",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "3F432A",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "5D7238/45",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "294E67",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "42B1FF",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "C3C3C3/87.84",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "429BD9",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/73.73",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "222120/96.86",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1F1D1D/50.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "0A0A0D/70",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "823E32",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color1": 1
+  }
+ },
+ {
+  "hex": "632A20",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color2": 1
+  }
+ },
+ {
+  "hex": "252629/19.61",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "712000/90.3",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "DED8D3",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "D1FF7E/94.12",
+  "count": 1,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "22201C/89.41",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/5.3",
+  "count": 1,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "2B2924/74.1",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/74.7",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "3B3936/59.61",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "8B857E/6.27",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "738D45/40",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FF7E6A",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "6A6A6A/78.04",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "26241E/0",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "4D4C48/98.43",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "161616/77.25",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/11.37",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/39.22",
+  "count": 1,
+  "used_as": {
+   "RawImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "E4DAD1/70.59",
+  "count": 1,
+  "used_as": {
+   "QuickCraft.FavouriteOffColor": 1
+  }
+ },
+ {
+  "hex": "A21A27/95.29",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/34.7",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/22.8",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/56.6",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/83.4",
+  "count": 1,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "01FACD",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/50.9",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "838383/0",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/83.53",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2E8BC9",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "141312/97.25",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "151413/90.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "414141/89.8",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "D60000",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "99C242/30",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "C1BFC1/50.2",
+  "count": 1,
+  "used_as": {
+   "RawImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "838383/51.76",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "4F93C6/20.78",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "B9523E/27.84",
+  "count": 1,
+  "used_as": {
+   "LootPanelBiofuelGenerator.redColors.background": 1
+  }
+ },
+ {
+  "hex": "99C242/88.63",
+  "count": 1,
+  "used_as": {
+   "LootPanelBiofuelGenerator.greenColors.text": 1
+  }
+ },
+ {
+  "hex": "6C7E47/3.53",
+  "count": 1,
+  "used_as": {
+   "LootPanelBiofuelGenerator.greenColors.background": 1
+  }
+ },
+ {
+  "hex": "546236/76.08",
+  "count": 1,
+  "used_as": {
+   "LootPanelBiofuelGenerator.greenColors.fill": 1
+  }
+ },
+ {
+  "hex": "99C242/26.27",
+  "count": 1,
+  "used_as": {
+   "LootPanelBiofuelGenerator.greenColors.border": 1
+  }
+ },
+ {
+  "hex": "99C242/83.14",
+  "count": 1,
+  "used_as": {
+   "LootPanelBiofuelGenerator.greenColors.label": 1
+  }
+ },
+ {
+  "hex": "2E3C16/79.7",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/12.16",
+  "count": 1,
+  "used_as": {
+   "UI_ServerAdminPlayerEntry.evenColor": 1
+  }
+ },
+ {
+  "hex": "222222/40",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "27241D/98.43",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "EBBF40",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "0F0F0F/50.2",
+  "count": 1,
+  "used_as": {
+   "Shadow.m_EffectColor": 1
+  }
+ },
+ {
+  "hex": "80BBE5/94.12",
+  "count": 1,
+  "used_as": {
+   "RustFlexText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "596543",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "202020/98.04",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "70664B",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/27.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "ABA09D/0",
+  "count": 1,
+  "used_as": {
+   "PieShape.m_Color": 1
+  }
+ },
+ {
+  "hex": "395364",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "857F6F",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/83.53",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "E77C0E/62.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "141312",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FF0091",
+  "count": 1,
+  "used_as": {
+   "UILineRenderer.m_Color": 1
+  }
+ },
+ {
+  "hex": "151413/78.04",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "514E46",
+  "count": 1,
+  "used_as": {
+   "RustButton._embeddedHovered.Bg": 1
+  }
+ },
+ {
+  "hex": "74EC8B/0",
+  "count": 1,
+  "used_as": {
+   "PieShape.m_Color": 1
+  }
+ },
+ {
+  "hex": "BCBAB9",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "434343/20",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color1": 1
+  }
+ },
+ {
+  "hex": "1C1C1C/0",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color2": 1
+  }
+ },
+ {
+  "hex": "93429A",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "CF0000",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "EA00FF",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2211A8/0",
+  "count": 1,
+  "used_as": {
+   "PieShape.m_Color": 1
+  }
+ },
+ {
+  "hex": "1C6AA0/40",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "A0968F/50.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1D201F/4.71",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "464646/81.96",
+  "count": 1,
+  "used_as": {
+   "RawImage.m_Color": 1
+  }
+ },
+ {
+  "hex": "808080/54.7",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "222220",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "BF5300",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "BAB1A8/2.75",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "96B75B",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "B23401/86.6",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "C01A03/90.3",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "85A64C",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "181C11",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/39.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "5D7238/29.8",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "B23401/56.6",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "825534",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FF9445",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "FF6C00",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "838383/26.67",
+  "count": 1,
+  "used_as": {
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "1D1B17/98.04",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/69.8",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFF9F4/66.67",
+  "count": 1,
+  "used_as": {
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "E4DAD1/44.71",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "2A292B",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "B2D477",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "D72529/43.14",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "000000/79.22",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/49.8",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "E2B471",
+  "count": 1,
+  "used_as": {
+   "UI_Console_Display.SharedColour": 1
+  }
+ },
+ {
+  "hex": "A7B4B4",
+  "count": 1,
+  "used_as": {
+   "UI_Console_Display.RconColour": 1
+  }
+ },
+ {
+  "hex": "0A0A0A/0",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "252629/91.76",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/32.2",
+  "count": 1,
+  "used_as": {
+   "PieMenuUGui.colorIconDisabled": 1
+  }
+ },
+ {
+  "hex": "CEC4BC/71.6",
+  "count": 1,
+  "used_as": {
+   "PieMenuUGui.colorBackgroundDisabled": 1
+  }
+ },
+ {
+  "hex": "151413/94.12",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2B2924/79.7",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/61.57",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "787878",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/47.06",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_NormalColor": 1
+  }
+ },
+ {
+  "hex": "4F4F4F/58.82",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_HighlightedColor": 1
+  }
+ },
+ {
+  "hex": "CD412B/86.27",
+  "count": 1,
+  "used_as": {
+   "LookatHealthUGui.barBGColorUnstable": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/48.24",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_HighlightedColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/86.67",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_SelectedColor": 1
+  }
+ },
+ {
+  "hex": "88B23F",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "546732",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "8FBC3F",
+  "count": 1,
+  "used_as": {
+   "TextMeshProUGUI.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "D5EEFF",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "AEDBF9",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "526334",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "566A33",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFE100",
+  "count": 1,
+  "used_as": {
+   "Text.m_Color": 1
+  }
+ },
+ {
+  "hex": "1D201F/15.69",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/27.84",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/56.47",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_NormalColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/74.12",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_HighlightedColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/95.29",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_PressedColor": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/97.25",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_SelectedColor": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/64.31",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "A2FF00",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1D201F/42.75",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "CFCFCF",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "B6F34A",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "0B0A09/29.8",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "8A4637",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "F54907/0",
+  "count": 1,
+  "used_as": {
+   "PieShape.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFF8F2/2.75",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "4F4D47",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2C4D66/38.82",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "151413/69.8",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/31.37",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "5D7237",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "2D361D",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color1": 1
+  }
+ },
+ {
+  "hex": "21251A",
+  "count": 1,
+  "used_as": {
+   "UIGradient.m_Color2": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/72.94",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/51.76",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "407298/70.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFFFFF/30",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "0C0C0C",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "4D4C48/68.63",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "8E8E8E/10.59",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/5.9",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "F7EBE1/79.7",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "A21A00/95.29",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "FFE000/62.75",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "6F6F6F/20",
+  "count": 1,
+  "used_as": {
+   "Button.m_Colors.m_DisabledColor": 1
+  }
+ },
+ {
+  "hex": "CD6D4D",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "AA4834/16.86",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "D15642",
+  "count": 1,
+  "used_as": {
+   "RepairBenchPanel.notGotColor": 1
+  }
+ },
+ {
+  "hex": "B3EBE1",
+  "count": 1,
+  "used_as": {
+   "RepairBenchPanel.skinColour": 1
+  }
+ },
+ {
+  "hex": "F1E6DB/35",
+  "count": 1,
+  "used_as": {
+   "RustText.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "92BC48/94.12",
+  "count": 1,
+  "used_as": {
+   "RustIcon.m_fontColor": 1
+  }
+ },
+ {
+  "hex": "6A2216",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "3DBE30/39.2",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "1D1D1D/40",
+  "count": 1,
+  "used_as": {
+   "Image.m_Color": 1
+  }
+ },
+ {
+  "hex": "E47700",
+  "count": 1,
+  "used_as": {
+   "VehicleEditingPanel.notGotColor": 1
+  }
+ },
+ {
+  "hex": "8E0000",
+  "count": 1,
+  "used_as": {
+   "RawImage.m_Color": 1
+  }
+ }
+]

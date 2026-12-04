@@ -1,7 +1,7 @@
 # Rust UI colours: guide for AI agents
 
 Read this file before you pick colours or effects for a Rust game UI (Carbon or Oxide CUI, or a web page that should
-look like the game). Every value here was read from Rust's game files (build of 2026-11-25). Do not invent colours:
+look like the game). Every value here was read from Rust's game files (server build of 2026-11-25, client update of 2026-12-03). Do not invent colours:
 take them from this file, and if a role is missing, look it up in `all/` before you guess.
 
 ## Format of the values
@@ -11,7 +11,8 @@ take them from this file, and if a role is missing, look it up in `all/` before 
    and round to 3 places. `5D7239` becomes `0.365 0.447 0.224 1`. `2B2924/85` becomes `0.169 0.161 0.141 0.85`.
 3. CSS: `#RRGGBB` or `#RRGGBBAA`. `main/colors.css` has the main colours as CSS variables.
 4. Machine-readable data: `main/colors.json` (with `cui` and `css` ready), `all/colors.json`, `all/styles.json`,
-   `all/parts.json`, `all/palettes.json`, `effects/effects.json`.
+   `all/parts.json`, `all/palettes.json`, `all/screen_colors.json` (every colour on the game's screens),
+   `effects/effects.json`, `effects/shadows.json`, `text/text.json`, `sizes/sizes.json`.
 
 ## The look in one paragraph
 
@@ -64,7 +65,7 @@ little lighter, pressed makes it green or darker. Button styles have flat colour
 | Create sell order | `5D7239/80` / `9DBF5F` | `718C44/60` / `9DBF5F` | `5D7239/90` / `9DBF5F` | `5D7239/15` | `vendingadminmenu_createsellorderstyle` |
 | Clan action | `000000/25` / `BAB1A8` | `000000/50` / `BAB1A8` | `000000/19` | `000000/13` | `rustbutton.clan.action` |
 
-Format: background / text. All 195 styles are in `all/styles.json`.
+Format: background / text. All 203 styles are in `all/styles.json`.
 
 ### Tabs, toggles, checkboxes
 
@@ -185,6 +186,75 @@ new CuiButtonComponent { Color = "0.365 0.447 0.224 1", Command = "..." };
 new CuiTextComponent   { Color = "0.894 0.855 0.82 1", Text = "CONFIRM" };
 ```
 
+## Text
+
+Facts from 1,167 text styles on the game's screens (`text/README.md`, `text/text.json`).
+
+1. Font: Roboto Condensed Bold for almost everything (about 13,400 texts). Regular only for a few long texts.
+   In CUI use `robotocondensed-bold.ttf`.
+2. Most menu labels are shown in CAPITALS (TextMeshPro style flag 16). CUI has no such switch, so write the text in
+   capitals yourself.
+3. Sizes, most used first: 12, 14, 11, 18, 16, 15, 10. Titles 20 to 32. Body text 14. Small labels 10 to 12.
+4. Small capital labels get letter spacing: size 12 with spacing 2, size 10 with spacing 3 or 4. CUI cannot set letter
+   spacing; leave it out.
+
+| Role | Size | Colour | Example in the game |
+|---|---|---|---|
+| List text, server tags | 12 | `918A84` | server list region tags |
+| Normal label | 14 | `C9C0B8` | store item type |
+| Setting name | 18 | `C9C0B8` (spacing 2) | key bind names |
+| Bright label | 16 to 18 | `ECE3DB` | colour picker items, item names |
+| Button text | 16 | `E4DAD1` or `BAB1A8` | Teleport, Cancel |
+| Dialog body | 14 | `F7EBE1/58` | death screen, sleeping bags |
+| Dim note | 12 | `C9C0B8/47` | "2 days ago" |
+| Green label | 12 to 14 | `9DCF45` | Owned, friend names |
+| Red tag | 12 | `CD412B` | Hardcore |
+| Blue tag | 12 | `4F93C5` | queue size |
+| Premium tag | 12 | `FFF7D0` (spacing 2) | Access Pass |
+| Item amount in a slot | 14 bold, lower right | `FFFFFF/32` as stored | inventory amounts |
+
+Text shadow: menu text uses a faint drop shadow, black at 16% moved slightly down. In CUI add an `Outline`
+component with colour `0 0 0 0.16` and distance `0 -1`. HUD texts use `Outline` `000000/50` with distance `1 -1`.
+
+## Shadows, outlines and borders
+
+From the screens (`effects/shadows.md`, `effects/shadows.json`):
+
+| What | Values | Where |
+|---|---|---|
+| Small soft shadow under buttons and cards | `000000/30`, `/26` or `/20`, offset `0, -2`, blur 1 | menus, store, server admin |
+| Map name label shadow | `000000/75`, offset `8, -8` on size 80 text that is scaled down | names on the map |
+| Thin shadow under tags | `000000/78` or `000000/26`, offset `0, -2` | store tags |
+| Text outline (HUD) | `000000/50` or `000000`, offset `1, -1` | HUD numbers, event boards |
+| Soft real shadow | `000000/37`, blur 8, no offset | premium popup prices |
+| Card shadow | `000000/18`, blur 32, distance 37 down, spread 0.29 | store cards |
+| Row gradient | vertical `413F3D` at top to `2F2D2B` at bottom | settings rows, popups |
+| Light sheen | vertical `FFFFFF/7` to `FFFFFF/3` | store DLC tiles |
+| Tag border | 1 px `D19B43` (premium), `9C7D75`, `8A9C75` | server tags |
+| Field border | 2 px `2B2B2B` or `455155` | dropdowns, apartment terminal |
+| Item slot border | 2 px `BBB0A7`, or 2 px `DDD8D3/11` | animal storage, furnace slots |
+| Rounded corners | 4 to 8 px, rare | only in the newest menus (premium, account) |
+
+Rust's panels have square corners. Use rounded corners only when copying the new store or premium screens.
+
+## Sizes and spacing
+
+From the screens (`sizes/README.md`, `sizes/sizes.json`). Units are UI units of a 1280x720 screen, which is also
+CUI's reference size, so in CUI they can be used as pixel offsets.
+
+| What | Size |
+|---|---|
+| Inventory and loot slot | 62 x 62 in loot grids, 60 x 60 with 4 spacing in the backpack, 64 x 64 in some panels |
+| Small slot | 54, 52 or 40 |
+| Loot header height | 21 |
+| List row (friends) | 40 high |
+| Server tag | 18 high, padding 6 left and right, 6 gap |
+| Settings row | 992 x 60; its controls 300 x 48; key bind button 215 x 48 |
+| Small icon button | 22, 24, 28 or 30 square |
+| Tooltip | 8, 8 from the mouse |
+| Gaps between things | 4, 6 or 8 |
+| Padding inside boxes | 6, 8 or 16 |
+
 ## Rules
 
 Rules 1 to 6 describe how the game's own styles use the colours. Rule 7 is a CUI limit.
@@ -196,4 +266,7 @@ Rules 1 to 6 describe how the game's own styles use the colours. Rule 7 is a CUI
 5. In the new menus (`menuui2_*` styles), disabled things lower their opacity (for example `5D7239/37`).
 6. Panels over the game world get a blur material, and their colour is often 85% opaque (`2B2924/85`).
 7. A CUI element may hold only one graphic: never put an image and a text or input field on the same element.
-8. When a value you need is not in this file, search `all/colors.json` by name (the `examples` field) or hex.
+8. When a value you need is not in this file, search `all/colors.json` by name (the `examples` field) or hex, or
+   `all/screen_colors.json`.
+9. Text is Roboto Condensed Bold, mostly in capitals, 12 to 18 in size. Never use a default sans font.
+10. Keep slot sizes, gaps and paddings on the game's numbers (62 slots, gaps 4 to 8, paddings 6 to 16).

@@ -1,10 +1,12 @@
 # Rust's UI colours: the full collection
 
-Read on 2026-12-03 from a Rust dedicated server's game files (`Bundles/shared/content.bundle`, `items.preload.bundle`, `skinnables.preload.bundle`; Rust build of 2026-11-25) with UnityPy. Colours are hex, `/44` means 44% opacity. The game's UI screens themselves are not in the server files, only what is listed here. The main colours are in `../main/`; how to read the files again is in the main README.
+Read on 2026-12-03 from a Rust dedicated server's game files (`Bundles/shared/content.bundle`, `items.preload.bundle`, `skinnables.preload.bundle`; Rust build of 2026-11-25) with UnityPy. Colours are hex, `/44` means 44% opacity. Part 1 and part 6 come from the client files of 2026-12-03, which hold the screens themselves. The main colours are in `../main/`; how to read the files again is in the main README.
 
-## 1. Style presets (195)
+## 1. Style presets (203)
 
-Facepunch's button, tab and field styles. States: N normal, H hovered, P pressed, D disabled; bg = background, fg = text.
+Facepunch's button, tab and field styles (`Rust.UI.StyleAsset`), from the client files of the 2026-12-03 update. States: N normal, H hovered, P pressed, D disabled; bg = background, fg = text. A few styles also have a background gradient or a transition time; those are in `styles.json`.
+
+New in the 2026-12-03 update: menuui2_charactercreator_cancel, menuui2_charactercreator_lockin, menuui2_navbar_character_button, menuui2_navbar_optionsbtn_premium, menuui2_popup_cartbutton_yellow, menuui2_premium_managebutton, menuui2_premium_planbutton, menuui2_store_tabsubbutton_green. Changed: menuui2_navbar_optionsbtn_warning, rustbutton.servertag.premium.
 
 | Style | N bg | N fg | H bg | H fg | P bg | P fg | D bg | D fg | Icon |
 |---|---|---|---|---|---|---|---|---|---|
@@ -43,15 +45,19 @@ Facepunch's button, tab and field styles. States: N normal, H hovered, P pressed
 | menuui2_button_rustplus_unpaired | 40403D | BAB1A8 | 333333 | E4DAD1 | 5D7239 | ECE3DB | 413F3D/0 | E4DAD1/50 | 9E4845/90 |
 | menuui2_button_warning_grey | 222222 | BAB1A8 | 272623 | BAB1A8/79 | 272623 | BAB1A8 | AA4734 | FFFFFF/16 | BAB1A8/40 |
 | menuui2_button_warning_red | CD412B | E4DAD1 | F2533B/70 | ECE3DB/79 | AA4734 | ECE3DB | AA4734/35 | FFFFFF/16 | E4DAD1/40 |
+| menuui2_charactercreator_cancel | 3E3C3B | BAB1A8 | 4A4846 | E4DAD1 | 5D7239 | E1E8CC | 3E3C3B/50 | BAB1A8/38 | BAB1A8 |
+| menuui2_charactercreator_lockin | 5D7238 | F1E6DB | 6C8441 | F1E6DB | 5D7238 | F1E6DB | 5D7238/45 | F1E6DB/50 | F1E6DB |
 | menuui2_chat_collapse_button | 5F7538 | 5F7538 | 6E8741 | C9C0B8 | 5F7538 | C9C0B8 | 000000 | FFFFFF | C9C0B8 |
 | menuui2_chat_inputfield | 222222 | 8A837D/80 | 3C3C3C | 8A837D | 222222 | E4DAD1 | 222222/20 | 8A837D/30 | 8A837D/45 |
 | menuui2_hero_changelog | 222222/50 | C9C0B8 | 222222/80 | ECE3DB | 222222 | ECE3DB | 000000 | FFFFFF | C9C0B8/47 |
 | menuui2_hero_readmore | D09B43 | 1B1A17 | B28130 | 1B1A17 | 9F7329 | 1B1A17 | 000000 | FFFFFF | 1B1A17/60 |
 | menuui2_home_quickjoin_row | 222222/90 | A9A29C | 222222 | C9C0B8 | 111111 | C9C0B8 | 000000 | FFFFFF | C9C0B8 |
 | menuui2_loadingscreen_cancel | CD412B | ECE3DB | CD412B/70 | ECE3DB | CD412B | ECE3DB | 000000 | FFFFFF | ECE3DB/50 |
+| menuui2_navbar_character_button | 000000/0 | E4DAD1 | 2E2929/31 | E4DAD1 | 5D7239 | E4DAD1 | 000000 | FFFFFF | E4DAD1/30 |
 | menuui2_navbar_main_button | 000000/0 | E4DAD1 | 2E2929/31 | E4DAD1 | 5D7239 | E4DAD1 | 000000 | FFFFFF | E4DAD1/30 |
 | menuui2_navbar_optionsbtn_grey | 222222 | BAB1A8 | 333333 | E4DAD1 | 5D7239 | ECE3DB | 413F3D/0 | E4DAD1/50 | E4DAD1/30 |
-| menuui2_navbar_optionsbtn_warning | 222222 | BAB1A8 | AA4734 | E4DAD1 | 5D7239 | ECE3DB | 413F3D/0 | E4DAD1/50 | E4DAD1/30 |
+| menuui2_navbar_optionsbtn_premium | 222222 | BAB1A8 | 333333 | FFFFFF | 5D7239 | ECE3DB | 413F3D/0 | E4DAD1/50 | E4DAD1/30 |
+| menuui2_navbar_optionsbtn_warning | 222222 | BAB1A8 | AA4734 | BAB1A8 | 5D7239 | BAB1A8 | 413F3D/0 | E4DAD1/50 | 8B3022 |
 | menuui2_notification | 6F8C38/12 | E4DAD1 | 6F8C38/23 | E4DAD1 | 6F8C38/12 | E4DAD1 | 000000 | FFFFFF | 6F8C38 |
 | menuui2_notification_seen | 2D2D2D/45 | E4DAD1/80 | 2D2D2D | E4DAD1/90 | 2D2D2D | E4DAD1/80 | 000000 | FFFFFF | 6F8C38/78 |
 | menuui2_popup_buttoncart | 5D7239 | E4DAD1 | 67823A | E6DBD0 | 5D7239 | E4DAD1 | 413F3D/0 | E4DAD1/50 | E4DAD1/70 |
@@ -60,6 +66,9 @@ Facepunch's button, tab and field styles. States: N normal, H hovered, P pressed
 | menuui2_popup_cartbutton | 444444 | F1E6DB | 5E5E5E | F1E6DB | 444444 | F1E6DB | 413F3D/29 | E4DAD1/9 | BAB1A8 |
 | menuui2_popup_cartbutton_dark | 2B2B2B | F1E6DB | 363636 | F1E6DB | 2B2B2B | F1E6DB | 413F3D/29 | E4DAD1/9 | BAB1A8 |
 | menuui2_popup_cartbutton_incart | 5D7238 | F1E6DB | 6C8441 | F1E6DB | 5D7238 | F1E6DB | 413F3D/29 | E4DAD1/9 | D7CDC2 |
+| menuui2_popup_cartbutton_yellow | 222222 | D09B42 | 222222 | D09B42 | 222222 | D09B42 | 413F3D/29 | E4DAD1/9 | D09B42 |
+| menuui2_premium_managebutton | 413F3D | E4DAD1 | 52504E | E4DAD1 | 33312F | E4DAD1 | 413F3D/60 | E4DAD1/35 | E4DAD1 |
+| menuui2_premium_planbutton | D09B43 | 222222 | E1AC54 | 222222 | C28D35 | 222222 | 413F3D/60 | E4DAD1/35 | 222222 |
 | menuui2_searchbar | 222222 | 8A837D/80 | 222222 | 8A837D | 222222 | 8A837D/60 | 222222/20 | 8A837D/30 | 8A837D/45 |
 | menuui2_serverbrowser_button | 40403D | B6AEA7 | 5B524B/70 | C9C0B8 | 40403D/60 | C9C0B8 | 000000 | FFFFFF | 86817D/69 |
 | menuui2_serverbrowser_calltoaction | D09B42 | 16160D | D2A252/67 | 16160D | D09B42/60 | 16160D | 000000 | FFFFFF | 16160D |
@@ -113,6 +122,7 @@ Facepunch's button, tab and field styles. States: N normal, H hovered, P pressed
 | menuui2_store_tabbutton | 222222 | BAB1A8 | 333333 | E4DAD1 | 5D7239 | E4DAD1 | 222222/60 | E4DAD1/2 | BAB1A8/40 |
 | menuui2_store_tabstyle | 23211F/0 | BAB1A8 | 000000/17 | BAB1A8 | 40403D | E4DAD1 | 413F3D/0 | E4DAD1/50 | BAB1A8 |
 | menuui2_store_tabsubbutton | 2B2B2B | BAB1A8 | 333333 | E4DAD1 | 333333 | E4DAD1 | 413F3D/7 | E4DAD1/2 | BAB1A8/40 |
+| menuui2_store_tabsubbutton_green | 2B2B2B | BAB1A8 | 333333 | E4DAD1 | 5D7239 | E4DAD1 | 413F3D/7 | E4DAD1/2 | BAB1A8/40 |
 | rustbutton.accessorytoggle | 000000/21 | F7EBE1/78 | 000000/30 | F7EBE1/90 | 5D7239/60 | 8FC631 | 000000/21 | F7EBE1/78 | F7EBE1/78 |
 | rustbutton.alert | FFD272 | 843225 | CAA557 | 843225 | 605C51 | 843225 | CAA557/54 | FFFFFF | 843225 |
 | rustbutton.alt | 1E547B | 80BBE5 | 236493 | C9E2F3 | 2578B4 | FFFFFF | 000000 | FFFFFF | 0096FF |
@@ -149,7 +159,7 @@ Facepunch's button, tab and field styles. States: N normal, H hovered, P pressed
 | rustbutton.serverbrowser | F7EBE1/13 | F7EBE1 | F7EBE1/16 | F7EBE1 | 738D45/69 | F7EBE1 | F7EBE1/4 | F7EBE1 | F7EBE1 |
 | rustbutton.servertag | 111111 | F7EBE1/80 | 0D0C0C/15 | F7EBE1/80 | 0D0C0C/33 | F7EBE1 | 1F6BA0/40 | F7EBE1/80 | F7EBE1/80 |
 | rustbutton.servertag.black | 000000/0 | F7EBE1/80 | 0D0C0C/15 | F7EBE1/80 | 0D0C0C/33 | F7EBE1 | 000000 | F7EBE1/80 | F7EBE1/80 |
-| rustbutton.servertag.premium | F5EDED | 1E1E1E/80 | FFFFFF | 1E1E1E/80 | FFFFFF/62 | 1E1E1E/80 | FFFFFF/52 | 1E1E1E/80 | F7EBE1/80 |
+| rustbutton.servertag.premium | D19B43/13 | 1E1E1E/80 | D19B43/22 | 1E1E1E/80 | D19B43/10 | 1E1E1E/80 | D19B43/13 | 1E1E1E/80 | FFFFFF |
 | rustbutton.servertag.tutorial | 000000/0 | F7EBE1/80 | 0D0C0C/15 | F7EBE1/80 | 0D0C0C/33 | F7EBE1 | 25A01F/40 | F7EBE1/80 | F7EBE1/80 |
 | rustbutton.sleepingbagdelete | B23925 | F8D4CE | CD412B | F8D4CE | B23925 | F8D4CE | 000000 | FFFFFF | FF7E69 |
 | rustbutton.success | 738D45 | BBD988 | 87A159 | DBEEBC | 96B75B | FFFFFF | 525B42 | 738D45/36 | 9DCF45 |
@@ -905,3 +915,210 @@ All distinct colours from parts 1 and 2, with how often they appear.
 | 1D201F/93 | 1 | Panel |
 | 92A76C | 1 | SetButton |
 | 242424 | 1 | Label.Normal |
+
+## 6. Every colour on the game's screens
+
+Read from the client's screens (`assetscenes.bundle`, `store.bundle`, 2026-12-03): 1554 distinct colours, counted over every image, text, icon, button, outline, shadow and gradient. `used as` names the part and field (for example `Image.m_Color` is a panel or picture tint, `RustText.m_fontColor` a text colour). Colours of buttons that use a style preset are in part 1, not here. The top 200 are below; all are in `screen_colors.json`.
+
+| Colour | Used | Used as |
+|---|---|---|
+| FFFFFF | 34773 | RustFlexText.m_Color 9672, Image.m_Color 6875, RustIcon.m_Color 6000 |
+| FFFFFF/25.1 | 6254 | Image.m_Color 6208, Button.m_Colors.m_HighlightedColor 23, Button.m_Colors.m_SelectedColor 23 |
+| 000000 | 5708 | RustButton._embeddedNormal.BgStart 418, RustButton._embeddedNormal.BgEnd 418, RustButton._embeddedHovered.BgStart 418 |
+| F7EBE1 | 4661 | Image.m_Color 2959, Text.m_Color 684, RustText.m_fontColor 547 |
+| E4DAD1 | 3756 | Image.m_Color 2633, RustFlexText.m_fontColor 743, RustText.m_fontColor 296 |
+| F7FFFF | 3102 | Image.m_Color 3102 |
+| ECE3DB/47.06 | 3046 | Image.m_Color 2375, RustIcon.m_fontColor 665, RustButton._embeddedNormal.Icon 2 |
+| 2B2924 | 2888 | Image.m_Color 2882, RustText.m_fontColor 3, RawImage.m_Color 2 |
+| F5F5F5 | 2876 | Button.m_Colors.m_SelectedColor 570, Button.m_Colors.m_HighlightedColor 562, RTLTMP_InputField.m_Colors.m_HighlightedColor 382 |
+| 222222 | 2716 | Image.m_Color 2622, RustFlexText.m_fontColor 46, RustButton._embeddedNormal.Bg 17 |
+| FFFFFF/0 | 2690 | Image.m_Color 2134, Button.m_Colors.m_NormalColor 272, NonDrawingGraphic.m_Color 232 |
+| 738D45 | 2267 | Image.m_Color 1344, ItemIcon.conditionFillColor 895, RustIcon.m_fontColor 18 |
+| 774700/84.31 | 2230 | Image.m_Color 2230 |
+| 918A84 | 2185 | RustFlexText.m_fontColor 2185 |
+| C9C0B8 | 1678 | RustFlexText.m_fontColor 1435, RustText.m_fontColor 205, Image.m_Color 30 |
+| A800FF/78.43 | 1646 | Image.m_Color 1646 |
+| 000000/0 | 1600 | ItemIcon.unoccupiedColor 888, Image.m_Color 240, RustButton._embeddedDisabled.Bg 218 |
+| FFFFFF/32.2 | 1577 | Text.m_Color 1577 |
+| C8C8C8 | 1501 | Button.m_Colors.m_PressedColor 570, RTLTMP_InputField.m_Colors.m_PressedColor 382, Toggle.m_Colors.m_PressedColor 160 |
+| BAB1A8 | 1479 | RustFlexText.m_fontColor 985, RustIcon.m_fontColor 177, RustText.m_fontColor 166 |
+| BAB1A8/5.88 | 1341 | Image.m_Color 1339, RustButton._embeddedNormal.Bg 2 |
+| C8C8C8/50.2 | 1316 | Button.m_Colors.m_DisabledColor 445, RTLTMP_InputField.m_Colors.m_DisabledColor 382, Toggle.m_Colors.m_DisabledColor 160 |
+| 738D45/0 | 1158 | Image.m_Color 1158 |
+| 738D45/12.55 | 1018 | Image.m_Color 1018 |
+| 9D583C/90.9 | 1018 | Image.m_Color 1018 |
+| 9BCE40 | 1018 | Image.m_Color 1018 |
+| 636363/52.2 | 1014 | Image.m_Color 1014 |
+| F7EBE1/3.53 | 974 | Image.m_Color 972, RustIcon.m_fontColor 2 |
+| 1F6BA0/78.43 | 895 | ItemIcon.selectedBackgroundColor 895 |
+| 1F84A0 | 895 | ItemIcon.refrigeratedConditionFillColor 895 |
+| FFFFFF/32.16 | 892 | RawImage.m_Color 891, RepairBenchPanel.gotColor 1 |
+| 5D7239 | 841 | Image.m_Color 669, RustFlexText.m_fontColor 95, RustButton._embeddedPressed.Bg 31 |
+| ECE3DB | 832 | RustFlexText.m_fontColor 822, RustIcon.m_fontColor 10 |
+| 9DCF45 | 781 | RustIcon.m_fontColor 391, RustFlexText.m_fontColor 348, RustText.m_fontColor 37 |
+| C9C0B8/46.67 | 649 | RustFlexText.m_fontColor 436, RustIcon.m_fontColor 168, Image.m_Color 26 |
+| 000000/74.9 | 617 | Shadow.m_EffectColor 617 |
+| 2B2924/95.29 | 615 | Image.m_Color 609, RustText.m_fontColor 6 |
+| 000000/29.8 | 610 | Image.m_Color 323, UIShadow.m_EffectColor 287 |
+| FFFFFF/1.57 | 533 | Image.m_Color 533 |
+| 323232 | 504 | RTLTMP_InputField.m_CaretColor 385, Text.m_Color 45, TMP_InputField.m_CaretColor 36 |
+| FFFFFF/71.76 | 498 | Image.m_Color 495, RawImage.m_Color 3 |
+| 000000/50 | 487 | Outline.m_EffectColor 296, UIShadow.m_EffectColor 174, Shadow.m_EffectColor 17 |
+| 000000/26.27 | 478 | UIShadow.m_EffectColor 436, Shadow.m_EffectColor 42 |
+| 97D52E | 463 | Text.m_Color 463 |
+| 000000/20 | 453 | UIShadow.m_EffectColor 297, Image.m_Color 122, RustButton._embeddedNormal.Bg 31 |
+| FFFFFF/58.82 | 437 | Text.m_Color 375, RustFlexText.m_fontColor 60, Image.m_Color 2 |
+| FFFFFF/34.9 | 436 | RustIcon.m_fontColor 218, RustButton._embeddedNormal.Icon 218 |
+| BBB0A7 | 430 | SquareBorder.Color 375, RustText.m_fontColor 49, Image.m_Color 6 |
+| AAEE31/94.12 | 423 | Image.m_Color 387, MissionsHUDToDo.CompletedHighlightColor 12, AchievementTodo.HighlightColor 10 |
+| F7EBE1/57.65 | 419 | TextMeshProUGUI.m_fontColor 268, RustText.m_fontColor 148, Text.m_Color 3 |
+| 413F3D | 409 | UIGradient.m_Color1 257, Image.m_Color 148, RustButton._embeddedNormal.Bg 2 |
+| A8CEFF/75.29 | 381 | RTLTMP_InputField.m_SelectionColor 312, TMP_InputField.m_SelectionColor 34, TmProEmojiInputField.m_SelectionColor 20 |
+| D19B43 | 380 | BorderGraphic.m_Color 190, UIBorder.color 190 |
+| B5DD6F | 368 | RustText.m_fontColor 355, Image.m_Color 7, Text.m_Color 6 |
+| 706B66 | 356 | RustIcon.m_fontColor 354, Image.m_Color 2 |
+| FFFFFF/16.47 | 327 | Image.m_Color 327 |
+| FFFFFF/21.18 | 327 | Image.m_Color 327 |
+| F8D4CE | 323 | RustText.m_fontColor 317, RustFlexText.m_fontColor 6 |
+| B23925 | 321 | Image.m_Color 321 |
+| FF7E69 | 321 | RustIcon.m_fontColor 321 |
+| DA320E | 320 | Image.m_Color 207, RustText.m_fontColor 57, UICircleSimple.m_Color 12 |
+| B5DD6F/34.9 | 315 | RustText.m_fontColor 167, RustIcon.m_fontColor 148 |
+| 414B31 | 313 | Image.m_Color 313 |
+| 5D7238 | 311 | Image.m_Color 293, UIGradient.m_Color2 13, RustIcon.m_fontColor 3 |
+| FFFFFF/23.53 | 307 | Button.m_Colors.m_HighlightedColor 151, Button.m_Colors.m_SelectedColor 151, RustIcon.m_fontColor 4 |
+| 222222/69.8 | 307 | Image.m_Color 307 |
+| E4DAD1/11.37 | 295 | RustIcon.m_fontColor 295 |
+| 95BF4B | 293 | ItemTextValue.good 254, Image.m_Color 29, RustText.m_fontColor 7 |
+| 111111/29.8 | 293 | Image.m_Color 293 |
+| 8EC62F | 293 | Image.m_Color 129, RustFlexText.m_fontColor 55, RustIcon.m_fontColor 41 |
+| 1A1716 | 275 | RustText.m_fontColor 274, Image.m_Color 1 |
+| CD412B | 273 | Image.m_Color 123, RustFlexText.m_fontColor 110, RustIcon.m_fontColor 20 |
+| F7EBE1/35.29 | 268 | Image.m_Color 268 |
+| FF872F | 268 | ItemTextValue.bad 263, Text.m_Color 2, RustText.m_fontColor 2 |
+| 2F2D2B | 237 | UIGradient.m_Color2 237 |
+| BAB1A8/20 | 235 | RustIcon.m_fontColor 208, Image.m_Color 13, RustFlexText.m_fontColor 12 |
+| F7EBE1/3.92 | 231 | Image.m_Color 229, UIClanMember.HighlightColor 2 |
+| 222222/80 | 230 | Image.m_Color 230 |
+| 371209 | 222 | Image.m_Color 160, RustText.m_fontColor 41, Scrollbar.m_Colors.m_DisabledColor 12 |
+| AA4734 | 222 | Image.m_Color 91, RustIcon.m_fontColor 88, RustButton._embeddedHovered.Icon 18 |
+| FFFFFF/50.2 | 219 | RustButton._embeddedPressed.Icon 218, RustButton._embeddedHovered.Icon 1 |
+| 1D1D1D/61.57 | 200 | Image.m_Color 200 |
+| E4DAD1/5.1 | 200 | RustIcon.m_fontColor 200 |
+| 000000/37.65 | 200 | UIShadow.m_EffectColor 200 |
+| BBD988 | 197 | RustText.m_fontColor 180, RustFlexText.m_fontColor 17 |
+| FFF7D0 | 190 | RustFlexText.m_fontColor 190 |
+| 8A9C75 | 190 | BorderGraphic.m_Color 95, UIBorder.color 95 |
+| D19B43/13 | 190 | Image.m_Color 190 |
+| 9C7D75 | 190 | UIBorder.color 95, BorderGraphic.m_Color 95 |
+| E4DAD1/40 | 187 | RustIcon.m_fontColor 187 |
+| 000000/18.43 | 185 | TrueShadow.color 113, UIShadow.m_EffectColor 72 |
+| BAB1A8/40 | 183 | RustIcon.m_fontColor 179, RustButton._embeddedNormal.Icon 3, RustButton._embeddedPressed.Icon 1 |
+| 27241D/90.2 | 174 | Image.m_Color 163, CardGamePlayerWidget.inactiveBackground 10, CardGameUI.colourNeutralUI 1 |
+| D6D6D6 | 165 | Image.m_Color 162, RustFlexText.m_fontColor 3 |
+| F7EBE1/22.35 | 165 | RustText.m_fontColor 161, RustFlexText.m_fontColor 3, RustIcon.m_fontColor 1 |
+| AA4834 | 164 | Image.m_Color 163, RustText.m_fontColor 1 |
+| C9C0B8/15.69 | 164 | RustFlexText.m_fontColor 164 |
+| 4F93C5 | 164 | RustFlexText.m_fontColor 82, RustIcon.m_fontColor 82 |
+| FFFFFF/39.2 | 162 | Image.m_Color 162 |
+| E4DAD1/50.2 | 162 | RustIcon.m_fontColor 81, RustFlexText.m_fontColor 79, RustInput._embeddedDisabled.Fg 2 |
+| BAB1A8/50.2 | 161 | RustIcon.m_fontColor 74, Image.m_Color 71, RustButton._embeddedDisabled.Fg 6 |
+| B2B2B2/78.04 | 157 | Image.m_Color 157 |
+| 6E0000/83.53 | 154 | RawImage.m_Color 154 |
+| C91ED8/94.12 | 154 | Image.m_Color 154 |
+| C91ED8 | 154 | Text.m_Color 154 |
+| 2B2924/88.63 | 154 | Image.m_Color 154 |
+| 4DD82D | 153 | Image.m_Color 122, RustText.m_fontColor 31 |
+| 292929 | 152 | Image.m_Color 152 |
+| 000000/40 | 152 | Image.m_Color 139, TrueShadow.color 6, RustIcon.m_fontColor 5 |
+| FFFFFF/15.69 | 151 | Button.m_Colors.m_PressedColor 151 |
+| 5E5E5E/16.08 | 151 | Button.m_Colors.m_DisabledColor 151 |
+| E4DAD1/29.8 | 151 | RustFlexText.m_fontColor 46, RustButton._embeddedNormal.Fg 43, RustButton._embeddedPressed.Fg 43 |
+| 2B2924/37.65 | 150 | Image.m_Color 150 |
+| A2DB40 | 148 | SteamUserButton.colorTeamOnline 148 |
+| 9CC852/53.73 | 148 | SteamUserButton.colorTeamOffline 148 |
+| 52CFFD | 148 | SteamUserButton.colorFriendOnline 148 |
+| 418EAB | 148 | SteamUserButton.colorFriendOffline 148 |
+| F7EBE1/90.2 | 148 | SteamUserButton.colorOnline 148 |
+| 737373/44.31 | 148 | SteamUserButton.colorOffline 148 |
+| F7EBE1/18.04 | 148 | RustText.m_fontColor 148 |
+| DFD9D4 | 147 | RustText.m_fontColor 144, RustFlexText.m_fontColor 3 |
+| 86FF7C | 143 | Text.m_Color 143 |
+| BAE56F/94.12 | 142 | RustIcon.m_fontColor 71, RustText.m_fontColor 71 |
+| BBD988/0 | 140 | RustText.m_fontColor 140 |
+| C4C4C4/10.2 | 137 | Image.m_Color 137 |
+| BAB1A8/1.57 | 135 | Image.m_Color 46, RustButton._embeddedNormal.Bg 43, RustButton._embeddedPressed.Bg 43 |
+| 262626/45.49 | 132 | Image.m_Color 132 |
+| D09B43 | 131 | Image.m_Color 87, RustFlexText.m_fontColor 12, BorderGraphic.m_Color 8 |
+| F7EBE1/0 | 127 | Image.m_Color 127 |
+| F7EBE1/38.43 | 125 | Text.m_Color 107, TextMeshProUGUI.m_fontColor 6, ItemTextValue.bad 6 |
+| F7EBE1/50.2 | 123 | Image.m_Color 44, RustText.m_fontColor 40, Text.m_Color 35 |
+| 4C5B30 | 121 | Image.m_Color 121 |
+| 8DC330 | 121 | Image.m_Color 121 |
+| 9DCF45/50.2 | 121 | RustIcon.m_fontColor 121 |
+| FFFFFF/52.55 | 119 | Button.m_Colors.m_NormalColor 119 |
+| C8C8C8/0 | 117 | Button.m_Colors.m_DisabledColor 111, InputField.m_Colors.m_PressedColor 3, InputField.m_Colors.m_DisabledColor 3 |
+| 8EC62E | 116 | RustIcon.m_fontColor 113, Image.m_Color 3 |
+| B23401/85.88 | 114 | Image.m_Color 114 |
+| 2E2E2E/95.29 | 111 | Image.m_Color 111 |
+| F7EBE1/7.84 | 110 | Image.m_Color 110 |
+| 2B2B2B | 110 | BorderGraphic.m_Color 35, UIBorder.color 34, Image.m_Color 31 |
+| 000000/17.65 | 109 | UIShadow.m_EffectColor 109 |
+| C9C0B8/10.2 | 104 | Image.m_Color 104 |
+| 5D7239/14.12 | 104 | Image.m_Color 104 |
+| FFFCFA | 102 | Image.m_Color 90, RustText.m_fontColor 12 |
+| F7EBE1/80 | 102 | RustFlexText.m_fontColor 49, Image.m_Color 49, RustText.m_fontColor 4 |
+| BEBEBE | 100 | Text.m_Color 100 |
+| C1BFC1 | 98 | RustIcon.m_fontColor 52, RustText.m_fontColor 24, Image.m_Color 10 |
+| 333030 | 98 | Image.m_Color 97, RustInput._embeddedHovered.Bg 1 |
+| 434040 | 97 | Image.m_Color 97 |
+| BAB1A8/10.2 | 95 | Image.m_Color 93, RustButton._embeddedHovered.Bg 2 |
+| BFC3C0 | 95 | UIGradient.m_Color1 95 |
+| D7BEBA | 95 | UIGradient.m_Color2 95 |
+| BCC3BF | 95 | UIGradient.m_Color1 95 |
+| B5C3AD | 95 | UIGradient.m_Color2 95 |
+| F7EBE1/78.43 | 94 | RustText.m_fontColor 51, Text.m_Color 20, RustFlexText.m_fontColor 14 |
+| A1A09F | 94 | UIGene.PositiveTextColour 47, UIGene.NegativeTextColour 47 |
+| 3F3F3F/81.96 | 92 | Image.m_Color 92 |
+| BAB1A8/52.55 | 90 | Image.m_Color 30, RustFlexText.m_fontColor 30, RustIcon.m_fontColor 30 |
+| 000000/36.86 | 89 | TrueShadow.color 70, Image.m_Color 19 |
+| 000000/78.04 | 88 | Shadow.m_EffectColor 87, Image.m_Color 1 |
+| D19D46 | 87 | Image.m_Color 87 |
+| BAB1A8/71.76 | 85 | RustFlexText.m_fontColor 45, RustIcon.m_fontColor 40 |
+| 0E0E0E/94.51 | 85 | TextMeshPro.m_fontColor 85 |
+| 931313 | 85 | Image.m_Color 85 |
+| FFFFFF/80 | 85 | InfoBar.GoodColor 40, RustText.m_fontColor 31, Text.m_Color 13 |
+| F7EBE1/25.3 | 84 | Image.m_Color 84 |
+| 242A21 | 83 | Image.m_Color 74, RustText.m_fontColor 9 |
+| C9C0B8/19.61 | 83 | RustFlexText.m_fontColor 83 |
+| F7EBE1/45.88 | 83 | Text.m_Color 59, RustText.m_fontColor 24 |
+| 606F46 | 82 | Image.m_Color 82 |
+| 1C3F5A | 82 | Image.m_Color 82 |
+| EDE4DD | 82 | RustFlexText.m_fontColor 82 |
+| D45A47/80 | 82 | RustIcon.m_fontColor 82 |
+| 78736F | 82 | Text.m_Color 82 |
+| 989898 | 82 | CoverImage.m_Color 82 |
+| 000000/50.2 | 81 | Image.m_Color 63, UIShadow.m_EffectColor 9, UIGradient.m_Color2 9 |
+| 73A645 | 81 | Image.m_Color 81 |
+| 8A837E | 80 | RustIcon.m_fontColor 40, Image.m_Color 40 |
+| E4DAD1/69.8 | 79 | RustIcon.m_fontColor 75, RustInput._embeddedHovered.Icon 2, RustFlexText.m_fontColor 1 |
+| 60891B/78.43 | 77 | UIGene.PositiveColour 77 |
+| AA4734/78.43 | 77 | UIGene.NegativeColour 77 |
+| 5D7238/0 | 76 | Image.m_Color 76 |
+| ECE3DB/58.82 | 76 | RustFlexText.m_fontColor 76 |
+| F7EBE1/86.27 | 74 | RustText.m_fontColor 47, Text.m_Color 25, RustIcon.m_fontColor 2 |
+| 455155 | 72 | BorderGraphic.m_Color 36, UIBorder.color 36 |
+| 586541 | 71 | RustIcon.m_fontColor 71 |
+| AA4735 | 70 | Image.m_Color 70 |
+| C9C0B8/58.82 | 69 | RustFlexText.m_fontColor 69 |
+| 585859/75.29 | 68 | RTLTMP_InputField.m_SelectionColor 68 |
+| 85B631 | 66 | RustFlexText.m_fontColor 66 |
+| 000000/70.2 | 64 | Outline.m_EffectColor 64 |
+| 40403D | 63 | Image.m_Color 63 |
+| 4C4C4C | 62 | RustFlexText.m_fontColor 31, RustIcon.m_fontColor 31 |
+| 738D45/89.41 | 62 | Image.m_Color 62 |
+| 111111 | 61 | Image.m_Color 58, UIGradient.m_Color2 2, RustIcon.m_fontColor 1 |
+| BAB1A8/1.96 | 61 | Image.m_Color 59, RustInput._embeddedNormal.Bg 2 |
+| F1583D | 60 | RustFlexText.m_fontColor 60 |
+| F1E6DB | 58 | RustFlexText.m_fontColor 58 |
+| BAB1A8/5.1 | 57 | RustButton._embeddedHovered.Bg 43, Image.m_Color 14 |
