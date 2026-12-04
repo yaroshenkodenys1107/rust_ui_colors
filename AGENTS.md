@@ -271,5 +271,7 @@ Rules 1 to 6 describe how the game's own styles use the colours. Rule 7 is a CUI
    `all/screen_colors.json`.
 9. Text is Roboto Condensed Bold, mostly in capitals, 12 to 18 in size. Never use a default sans font.
 10. Keep slot sizes, gaps and paddings on the game's numbers (62 slots, gaps 4 to 8, paddings 6 to 16).
-11. Put the grain sprite `assets/content/ui/ui.background.tile.psd` under every flat coloured panel, button, input and bar, with
-    `ImageType = Image.Type.Tiled` as the game does (stretched, the grain changes size with the element: too coarse on big panels, lost on small ones). Leave it out on text, icons and pictures.
+11. Put the grain sprite `assets/content/ui/ui.background.tile.psd` under dark or see-through panels, cells, inputs and buttons, with
+    `ImageType = Image.Type.Tiled` as the game does (stretched, the grain changes size with the element: too coarse on big panels, lost on small ones). Leave it out on text, icons, pictures and big bright solid surfaces:
+    there it shows as specks. In the game 5,910 of 8,861 grain elements are see-through (under 30%) or dark, where it
+    only makes the surface matte.
