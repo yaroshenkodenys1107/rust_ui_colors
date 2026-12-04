@@ -1362,5 +1362,366 @@
    "alpha_min": 1.0,
    "alpha_max": 1.0
   }
+ ],
+ "sprites": [
+  {
+   "name": "UI.Background.Tile",
+   "rect": [
+    0.0,
+    0.0,
+    512.0,
+    512.0
+   ],
+   "border": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tex_size": [
+    512,
+    512
+   ],
+   "wrap": 0,
+   "filter": 2,
+   "mean": [
+    0.9733,
+    0.9734,
+    0.9733,
+    1.0
+   ],
+   "lum_std": 0.0327,
+   "lum_min": 0.7778,
+   "lum_max": 1.0,
+   "alpha_min": 1.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "UI.Background.TileClothing",
+   "rect": [
+    0.0,
+    0.0,
+    512.0,
+    512.0
+   ],
+   "border": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tex_size": [
+    512,
+    512
+   ],
+   "wrap": 1,
+   "filter": 2,
+   "mean": [
+    0.5582,
+    0.5582,
+    0.5582,
+    0.4019
+   ],
+   "lum_std": 0.4966,
+   "lum_min": 0.0,
+   "lum_max": 1.0,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "UI.Background.TileTex",
+   "rect": [
+    0.0,
+    0.0,
+    512.0,
+    512.0
+   ],
+   "border": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tex_size": [
+    512,
+    512
+   ],
+   "wrap": 1,
+   "filter": 2,
+   "mean": [
+    0.9733,
+    0.9734,
+    0.9733,
+    1.0
+   ],
+   "lum_std": 0.0327,
+   "lum_min": 0.7778,
+   "lum_max": 1.0,
+   "alpha_min": 1.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "UI.Background.Transparent.Linear",
+   "rect": [
+    0.0,
+    0.0,
+    1024.0,
+    1024.0
+   ],
+   "border": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tex_size": [
+    1024,
+    1024
+   ],
+   "wrap": 1,
+   "filter": 2,
+   "mean": [
+    0.7809,
+    0.7809,
+    0.7809,
+    0.5315
+   ],
+   "lum_std": 0.1198,
+   "lum_min": 0.4784,
+   "lum_max": 1.0,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "UI.Background.Transparent.LinearLTR",
+   "rect": [
+    0.0,
+    0.0,
+    1024.0,
+    1024.0
+   ],
+   "border": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tex_size": [
+    1024,
+    1024
+   ],
+   "wrap": 1,
+   "filter": 1,
+   "mean": [
+    0.7806,
+    0.7806,
+    0.7806,
+    0.4395
+   ],
+   "lum_std": 0.1198,
+   "lum_min": 0.4784,
+   "lum_max": 1.0,
+   "alpha_min": 0.0,
+   "alpha_max": 0.9529
+  },
+  {
+   "name": "UI.Background.Transparent.Radial",
+   "rect": [
+    0.0,
+    0.0,
+    1024.0,
+    1024.0
+   ],
+   "border": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tex_size": [
+    1024,
+    1024
+   ],
+   "wrap": 1,
+   "filter": 2,
+   "mean": [
+    0.7805,
+    0.7805,
+    0.7806,
+    0.61
+   ],
+   "lum_std": 0.1199,
+   "lum_min": 0.4784,
+   "lum_max": 1.0,
+   "alpha_min": 0.0157,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "UI.Background.Rounded",
+   "rect": [
+    0.0,
+    0.0,
+    128.0,
+    128.0
+   ],
+   "border": [
+    40.0,
+    40.0,
+    40.0,
+    40.0
+   ],
+   "tex_size": [
+    128,
+    128
+   ],
+   "wrap": 1,
+   "filter": 1,
+   "mean": [
+    1.0,
+    1.0,
+    1.0,
+    0.9163
+   ],
+   "lum_std": 0.0,
+   "lum_min": 1.0,
+   "lum_max": 1.0,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "UI.Background.Rounded.Top",
+   "rect": [
+    0.0,
+    0.0,
+    128.0,
+    64.0
+   ],
+   "border": [
+    40.0,
+    0.0,
+    40.0,
+    40.0
+   ],
+   "tex_size": [
+    128,
+    64
+   ],
+   "wrap": 1,
+   "filter": 1,
+   "mean": [
+    1.0,
+    1.0,
+    1.0,
+    0.9163
+   ],
+   "lum_std": 0.0,
+   "lum_min": 1.0,
+   "lum_max": 1.0,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "UI.Background.Rounded.Pixelated",
+   "rect": [
+    0.0,
+    0.0,
+    16.0,
+    16.0
+   ],
+   "border": [
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "tex_size": [
+    16,
+    16
+   ],
+   "wrap": 1,
+   "filter": 0,
+   "mean": [
+    1.0,
+    1.0,
+    1.0,
+    0.6897
+   ],
+   "lum_std": 0.0,
+   "lum_min": 1.0,
+   "lum_max": 1.0,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  },
+  {
+   "name": "roundedbutton",
+   "rect": [
+    0.0,
+    0.0,
+    256.0,
+    65.0
+   ],
+   "border": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tex_size": [
+    256,
+    65
+   ],
+   "wrap": 1,
+   "filter": 1,
+   "mean": [
+    1.0,
+    1.0,
+    1.0,
+    0.9456
+   ],
+   "lum_std": 0.0,
+   "lum_min": 1.0,
+   "lum_max": 1.0,
+   "alpha_min": 0.0,
+   "alpha_max": 1.0
+  }
+ ],
+ "loot_cells": [
+  {
+   "element": "backgroundImage (one cell)",
+   "sprite": "assets/content/ui/ui.background.tile.psd",
+   "color": "F7EBE1",
+   "alpha": 0.0353,
+   "image_type": "Sliced"
+  },
+  {
+   "element": "backgroundUnderlay (clothing slot mark)",
+   "sprite": "assets/content/ui/ui.background.tileclothing.png",
+   "color": "BAB1A8",
+   "alpha": 0.0588
+  },
+  {
+   "element": "LootGrid (behind the cells)",
+   "sprite": "assets/content/ui/ui.background.tile.psd",
+   "color": "1D201F",
+   "alpha": 0.5608
+  },
+  {
+   "element": "Loot.Header",
+   "sprite": "assets/content/ui/ui.background.tile.psd",
+   "color": "F7EBE1",
+   "alpha": 0.0392
+  },
+  {
+   "element": "TitleBackground",
+   "sprite": null,
+   "color": "BAB1A8",
+   "alpha": 0.0431
+  },
+  {
+   "element": "LabelBackground",
+   "sprite": null,
+   "color": "000000",
+   "alpha": 0.6314
+  }
  ]
 }

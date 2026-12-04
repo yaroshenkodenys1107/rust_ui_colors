@@ -30,7 +30,9 @@ little lighter, pressed makes it green or darker. Button styles have flat colour
 | Panel, darker | `1D201F/93`, `1D201F/59` | dialog backgrounds |
 | Input box | `222222` (hover `2B2B2B` or `333333`) | console, store search, chat |
 | Input on a light-ink dialog | `F7EBE1/30` | rename and assign dialogs |
-| Loot header, item container | `F7EBE1/4` | `Loot.Header`, `ImageContainer` |
+| Loot header, item container | `F7EBE1/4` with the grain sprite | `Loot.Header`, `ImageContainer` |
+| Loot grid behind the cells | `1D201F/56` with the grain sprite | `LootGrid` |
+| One inventory or loot cell | `F7EBE1/4` (3.5%) with the grain sprite | `backgroundImage` of a slot |
 | Row on a list | `000000/44`, hover `111111/50` | settings tabs, vending amount buttons |
 | Dark tint over the world | `000000/15` | under dialogs |
 | Grey card button | `2B2B2B` or `444444` (hover `363636` or `5E5E5E`) | store popup |
@@ -131,19 +133,29 @@ All 23 blur materials, with spread and colour kept, are in `effects/README.md`.
 
 ### Sprites that give texture
 
-What each sprite gives is known from plugins and from the names. The pixels are not read yet.
+The sprite is the picture the colour is painted on (Unity multiplies them). Read from the game, see `effects/README.md`.
 
 | Sprite | What it gives |
 |---|---|
-| `assets/content/ui/ui.background.tile.psd` | grain (the default sprite of a CUI image) |
-| `assets/content/ui/ui.background.tiletex.psd` | a stronger textured tile |
-| `assets/content/ui/ui.background.transparent.linear.psd` | a fade from one side |
-| `assets/content/ui/ui.background.transparent.linearltr.tga` | a fade from left to right |
-| `assets/content/ui/ui.background.transparent.radial.psd` | a fade from the middle |
-| `assets/content/ui/ui.rounded.tga` | rounded corners (9-slice) |
+| `assets/content/ui/ui.background.tile.psd` | **fine grain**: grey noise 0.78 to 1.0, average 0.973. Also the default sprite of a CUI image |
+| `assets/content/ui/ui.background.tiletex.psd` | the same grain picture |
+| `assets/content/ui/ui.background.transparent.linear.psd` | a fade, with grain |
+| `assets/content/ui/ui.background.transparent.linearltr.tga` | a fade from left to right, with grain |
+| `assets/content/ui/ui.background.transparent.radial.psd` | a fade from the middle, with grain |
+| `assets/content/ui/ui.background.rounded.png` | rounded corners (9-slice, border 40), no grain |
+| `assets/content/ui/ui.background.tileclothing.png` | a T-shirt mark, for clothing slots |
 
-The pixels of these sprites have not been read yet. They are in the client's `assetscenes.bundle`, so their exact
-grain and the loot slot layering will be added later. Until then, do not claim exact grain values.
+The grain is faint. It shows on dark colours and on bright colours at low opacity. On white it is almost invisible.
+
+### Inventory and loot cells
+
+| Part | Sprite | Colour |
+|---|---|---|
+| Grid behind the cells | grain (`ui.background.tile.psd`) | `1D201F/56` |
+| One cell | grain (`ui.background.tile.psd`) | `F7EBE1/4` (exactly 3.5%) |
+| Loot header | grain | `F7EBE1/4` |
+| Clothing slot mark | `ui.background.tileclothing.png` | `BAB1A8/6` |
+| Label behind a text | none | `000000/63` |
 
 ### Other materials
 

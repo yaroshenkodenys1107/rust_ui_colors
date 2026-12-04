@@ -16,7 +16,7 @@ Open `index.html` in a browser to see every colour as a swatch. A click copies t
 | `AGENTS.md` | A guide for AI agents: every colour by role (surfaces, text, buttons, tabs, inputs, status), the effects and how to use them in CUI. |
 | `main/` | The 22 colours the menus use most: text, green and red buttons, inputs, checkboxes. As a table (`README.md`), data (`colors.json`) and CSS variables (`colors.css`). |
 | `all/` | Everything: 195 button styles in 4 states (`styles.json`), 112 UI parts (`parts.json`), 16 colour-blind palettes (`palettes.json`) and all 544 distinct colours, most used first (`colors.json`). `README.md` has it all as tables. |
-| `effects/` | What goes on top of the colours: 23 blur materials with their strength and tint, masks, glow, foil and screen overlays, and the numbers of the UI textures. |
+| `effects/` | What goes with the colours: 23 blur materials with their strength and tint, the grain and fade sprites measured, how the inventory and loot cells are built, masks, glow, foil and screen overlays. |
 | `logo/` | The Rust logo used on this page. |
 | `tools/` | The Python scripts that read the game files, to repeat this after a game update. |
 
@@ -41,8 +41,8 @@ docker run --rm --memory 14g -v "$PWD":/w python:3.12-slim sh -c \
 
 ## Not done yet
 
-The grain and gradient sprites (`ui.background.tile.psd` and friends) and the inventory and loot screens are in the
-client's `Bundles/shared/assetscenes.bundle`. Their colours, effects and sizes come next.
+The sizes and layout of the screens (where each element sits and how big it is). The data is in the client's
+`Bundles/shared/assetscenes.bundle`.
 
 ## Legal
 

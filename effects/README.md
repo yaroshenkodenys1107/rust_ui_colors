@@ -9,7 +9,7 @@ A Rust panel is rarely a flat colour. It is usually 3 layers:
 
 1. **Blur:** a material that blurs the game world behind the panel and tints it (the tables below).
 2. **Colour:** the panel colour from `../main/` or `../all/`, often half transparent, so the blur shows through.
-3. **Texture:** a sprite that adds grain or a soft gradient on top of the colour, for example `assets/content/ui/ui.background.tile.psd` (grain) or `assets/content/ui/ui.background.transparent.linear.psd` (fade). The pixels of these sprites live in the client's screen files and are not read yet (see the end).
+3. **Texture:** the sprite the colour is painted on. `assets/content/ui/ui.background.tile.psd` gives fine grain, `assets/content/ui/ui.background.transparent.linear.psd` a fade. Both are described at the end.
 
 In a Carbon or Oxide plugin you pick them like this:
 
@@ -117,6 +117,52 @@ Note: `uibackgroundblur.mat` (Size 11.78) is the strongest common blur, `uibackg
 | square_gradient | 256x256 |  | [0.0131, 0.0131, 0.0131, 0.6508] | 0.1093 | 0.0 to 1.0 |
 | skinviewer_bg_blurred | 512x288 |  | [0.1202, 0.0917, 0.077, 1.0] | 0.062 | 1.0 to 1.0 |
 
-## Not read yet: the grain and gradient sprites
+## The grain and the texture sprites
 
-The sprites plugins use for texture (`ui.background.tile.psd`, `ui.background.tiletex.psd`, `ui.background.transparent.linear.psd`, `ui.background.transparent.linearltr.tga`, `ui.background.transparent.radial.psd`, `ui.rounded.tga`) and the inventory and loot screens are in the client's screen file `Bundles/shared/assetscenes.bundle`, not in `content.bundle`. They are the next step.
+Read on 2026-12-04 from the Rust client's `Bundles/shared/textures.4.bundle` (sprites) and
+`Bundles/shared/assetscenes.bundle` (the screens that use them), game update of 2026-12-03.
+
+**Yes, there is grain.** `ui.background.tile.psd` is a 512 x 512 picture of fine grey noise. Every pixel is a grey
+between 78% and 100% white (average 97.3%), fully opaque. Unity multiplies it by the element's colour, so the
+element gets tiny darker specks. Because the noise is so light, the grain is only visible on dark or bright
+colours, and very faint at low opacity. On a pure white element it looks like plain white.
+
+| Sprite | Size | 9-slice border | What it is |
+|---|---|---|---|
+| `assets/content/ui/ui.background.tile.psd` | 512 x 512 | none | fine grey noise, grey 0.78 to 1.0, average 0.973: **the grain** |
+| `assets/content/ui/ui.background.tiletex.psd` | 512 x 512 | none | the same noise picture as the tile |
+| `assets/content/ui/ui.background.tileclothing.png` | 512 x 512 | none | a white T-shirt shape on transparent: the mark in clothing slots |
+| `assets/content/ui/ui.background.transparent.linear.psd` | 1024 x 1024 | none | a fade, alpha 0 to 1, with the same noise (grey 0.48 to 1.0) |
+| `assets/content/ui/ui.background.transparent.linearltr.tga` | 1024 x 1024 | none | a fade from left to right, alpha 0 to 0.95, with noise |
+| `assets/content/ui/ui.background.transparent.radial.psd` | 1024 x 1024 | none | a fade from the middle, with noise |
+| `assets/content/ui/ui.background.rounded.png` | 128 x 128 | 40 on each side | white, rounded corners, no noise |
+| `assets/content/ui/ui.background.rounded.top.png` | 128 x 64 | 40, 0, 40, 40 | white, only the top corners rounded |
+| `assets/content/ui/ui.background.rounded.pixelated.png` | 16 x 16 | 6 on each side | white, small pixel-style corners |
+| `assets/content/ui/roundedbutton.png` | 256 x 65 | none | white rounded button shape |
+
+## How the inventory and loot cells are built
+
+These are the elements of the game's own inventory and loot screens. Format: element name, sprite, colour.
+
+| Element | Sprite | Colour | Count in the screens |
+|---|---|---|---|
+| Slot background (`backgroundImage`) | `ui.background.tile.psd` (grain), sliced | `F7EBE1/4` (exactly 3.5%) | 976 |
+| Clothing slot mark (`backgroundUnderlay`) | `ui.background.tileclothing.png` (T-shirt) | `BAB1A8/6` (5.9%) | 771 |
+| Loot grid behind the slots (`LootGrid`, `LootGrid_Input`, `_Output`, `_Fuel`) | `ui.background.tile.psd` (grain) | `1D201F/56` | 70 |
+| Loot header (`Loot.Header`) | `ui.background.tile.psd` (grain) | `F7EBE1/4` | 38 |
+| Title background (`TitleBackground`) | none | `BAB1A8/4` | 14 |
+| Label background | none | `000000/63` or `000000/32` | 48 |
+| Plain background (`Background`) | none | `222222` | 2185 |
+
+So a loot cell is: a dark grainy grid (`1D201F` at 56%) and on it each cell as a very faint warm white grain
+(`F7EBE1` at 3.5%). The grain comes from the sprite, not from a material. The blur behind comes from the panel the
+loot screen sits on.
+
+In CUI:
+
+```csharp
+// The grid behind the cells
+new CuiImageComponent { Color = "0.114 0.125 0.122 0.56", Sprite = "assets/content/ui/ui.background.tile.psd" };
+// One cell
+new CuiImageComponent { Color = "0.969 0.922 0.882 0.035", Sprite = "assets/content/ui/ui.background.tile.psd" };
+```
