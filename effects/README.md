@@ -1,6 +1,6 @@
 # Effects
 
-What Rust puts on top of its colours: blur behind panels, masks, glows, foil and screen overlays.
+What Rust puts on top of its colours: blur behind panels, grain, tint, glow, fades, shadows and outlines.
 Read on 2026-12-03 from the Rust client's `Bundles/shared/content.bundle` with UnityPy. All numbers are in `effects.json`.
 
 ## How a Rust panel is built
@@ -55,48 +55,17 @@ Note: `uibackgroundblur.mat` (Size 11.78) is the strongest common blur, `uibackg
 
 ## Other UI materials
 
+Only the materials that change how a colour looks (tint, grey, glow, fog, vignette) are listed here. Masks, map, compass, foil, scope and screen overlays are kept privately.
+
 | Material | Shader | What it does | Numbers | Colours | Textures |
 |---|---|---|---|---|---|
-| `assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/skinviewer_backdrop.mat` | Custom/Skin Viewer Backdrop | store backdrop |  | Color FFFFFF | skinviewer_bg_blurred |
-| `assets/content/ui/gameui/attackheli/hires/ah_crt_hdr.mat` | UI/AdditiveNoZTest | light that adds up (heli and launcher screens) | AllowSoftParticles 1.0, AllowVertexDisplacement 1.0, CameraInvFade 1.0, ColorMultiplier 0.31, DisplacementAmount 0.0, FadeToCamera 0.0, FrameBlendingMode 0.0, InvFade 1.0, MotionDistortionStrength 5.0, RevFresnelOpacity 0.0, RevFresnelOpacityDoubleSided 0.0, RevFresnelOpacityPower 4.0 | Color [5.992, 5.992, 5.992], DisplacementOffsetScroll 000000, EmisColor FF0000, FrameSheetTiles [8.0, 8.0, 0.0], TintColor FF0000 |  |
-| `assets/content/ui/gameui/manpad/manpad_crt_hdr.mat` | UI/AdditiveNoZTest | light that adds up (heli and launcher screens) | AllowSoftParticles 1.0, AllowVertexDisplacement 1.0, CameraInvFade 1.0, ColorMultiplier 0.31, DisplacementAmount 0.0, FadeToCamera 0.0, FrameBlendingMode 0.0, InvFade 1.0, MotionDistortionStrength 5.0, RevFresnelOpacity 0.0, RevFresnelOpacityDoubleSided 0.0, RevFresnelOpacityPower 4.0 | Color [2.996, 2.996, 2.996], DisplacementOffsetScroll 000000, EmisColor FF0000, FrameSheetTiles [8.0, 8.0, 0.0], TintColor FF0000 |  |
-| `assets/content/ui/ui.alphaclear.mat` | UI/AlphaClear | clears the alpha |  | Color FFFFFF |  |
-| `assets/content/ui/ui.alphaclearnoztest.mat` | UI/AlphaClearNoZTest | clears the alpha |  | Color FFFFFF |  |
-| `assets/bundled/prefabs/ui/menu2/_pages/home/social/_assets/ui.friendavatarmask.mat` | UI/AlphaMask | cuts the picture with a mask (round avatars) | Softness 0.01, Threshold 0.01 | Color FFFFFF | UI.FriendAvatarGradient |
-| `assets/content/ui/nms_overlay.mat` | UI/AlphaMask | cuts the picture with a mask (round avatars) | ColorMultiplier 1.0, Softness 0.01, Strength 0.2, Threshold 0.5 | Color FFFFFF, TintColor FF0000 |  |
-| `assets/content/ui/ui.circlemask.mat` | UI/AlphaMask | cuts the picture with a mask (round avatars) | Softness 0.01, Threshold 0.01 | Color FFFFFF | UI.CircleGradient |
 | `assets/icons/iconmaterial.mat` | UI/Colourize | item icons |  | Color FFFFFF |  |
-| `assets/content/ui/gameui/attackheli/hires/compassstripattackheli.mat` | UI/CompassStrip | the compass bar | CompassScroll 0.5 | Color [1.875, 0.821, 2.119] | alpha_mask |
-| `assets/content/ui/gameui/compass/compassstrip.mat` | UI/CompassStrip | the compass bar | CompassScroll 0.3365 | Color BCBCBC | alpha_mask |
-| `assets/bundled/prefabs/ui/menu2/_particles/hearts.mat` | UI/Default | Unity's default |  | Color BF5353 |  |
-| `assets/content/ui/nms_font_black.mat` | UI/Default Font | plain text |  | Color 000000 |  |
-| `assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_packs/glowing wallpaper/_assets/ui_flashlightreveal.mat` | UI/Flashlight Reveal | a torch circle that follows the mouse | Aspect 1.0, Intensity 1.0, Radius 0.24, Softness 0.102 | Color FFFFFF, MousePos 808000, RectBounds 0000FF |  |
 | `assets/icons/fogofwar.mat` | UI/Fog Of War | map fog |  | Color 2B2924 |  |
-| `assets/bundled/prefabs/ui/menu2/_shaders/premiumicon.mat` | UI/FoilShader | shiny foil (premium badge) | Frequency 2.0, Strength 6.0 | Centre 808000, Color FFFFFF, Rotation 000000 | premium_facepunch_icon |
-| `assets/bundled/prefabs/ui/menu2/_shaders/premiumtext.mat` | UI/FoilShader | shiny foil (premium badge) | Frequency 1.5, Strength 2.3 | Centre 808000, Color FFFFFF, Rotation 000000 | premium_background |
 | `assets/content/ui/gameui/retrocomputer/screen_additive_green.mat` | UI/HDR Font | glowing text (namefontmaterial.mat) |  | Color [0.217, 2.388, 0.228] |  |
 | `assets/content/ui/namefontmaterial.mat` | UI/HDR Font | glowing text (namefontmaterial.mat) |  | Color [1.037, 1.037, 1.037] |  |
 | `assets/content/ui/nms_font_red.mat` | UI/HDR Font | glowing text (namefontmaterial.mat) |  | Color [2.996, 0.0, 0.0] |  |
-| `assets/content/ui/ui.maskclear.mat` | UI/MaskClear | clears a mask |  | Color FFFFFF |  |
-| `assets/content/ui/ui.noztest.mat` | UI/NoZTest | draws on top of everything |  | Color FFFFFF |  |
-| `assets/content/ui/playerpreviewremovesegments.mat` | UI/PlayerPreviewRemoveSegments | player preview |  | Color FFFFFF | UI.Icon.Rust |
-| `assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_limitedskinglow_featured.mat` | UI/SkinViewer/GlowBackground | pulsing glow behind store skins | PulseAmount 0.307, PulseSpeed 0.63, Radius 0.436, Saturation 1.366, ShimmerSpeed 0.02, ShimmerStrength 1.0, Smoothness 0.529 | ShimmerDirection -FF0000 |  |
-| `assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_skinviewerbackground.mat` | UI/SkinViewer/GlowBackground | pulsing glow behind store skins | PulseAmount 0.2, PulseSpeed 1.0, Radius 0.392, Saturation 1.0, ShimmerSpeed 0.03, ShimmerStrength 0.35, Smoothness 0.444 | ShimmerDirection FF0000 |  |
-| `assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_limitedskinglow.mat` | UI/SkinViewer/VerticalGradientGlow | gradient glow (limited skins) | PulseAmount 0.0, PulseSpeed 0.0, Radius 0.476, Saturation 1.12, ShimmerSpeed 0.01, ShimmerStrength 0.0, Smoothness 1.09 | Color FFFFFF, GradientDir -FF0000, ShimmerDirection FF0000, Vector FFFF00 |  |
-| `assets/content/ui/gameui/map/maplayers.mat` | UI/Threshold Color | map layers | DebugThreshold 3.0, Gamma 1.75, Sharpness 1.0, Smoothness 0.25, Threshold 0.5 | Color FFFFFF, Color0 000000, Color1 CCCCCC |  |
-| `assets/content/ui/binocular_overlay.mat` | UI/Unlit/Transparent | a flat picture, no light |  | Color FFFFFF | overlay_binocular |
-| `assets/content/ui/gameui/crosshairs/markermaterial.mat` | UI/Unlit/Transparent | a flat picture, no light |  | Color FFFFFF |  |
-| `assets/content/ui/helmet_slit_overlay.mat` | UI/Unlit/Transparent | a flat picture, no light |  | Color FFFFFF | overlay_helmet_slit |
-| `assets/content/ui/nvg_overlay.mat` | UI/Unlit/Transparent | a flat picture, no light |  | Color FFFFFF | overlay_nvg |
-| `assets/content/ui/overlay_obscurevision.mat` | UI/Unlit/Transparent | a flat picture, no light | AlphaBlur 1.0, ColorAmount 1.0, Focus -100.0, Shininess 0.653, Size 1.0, Strength 0.2 | Color 575757 | overlay_obscurevision |
-| `assets/content/ui/overlay_prisonerhood.mat` | UI/Unlit/Transparent | a flat picture, no light | AlphaBlur 1.0, ColorAmount 1.0, Focus -100.0, Shininess 0.653, Size 1.0, Strength 0.2 | Color 575757 | overlay_PrisonerHood |
 | `assets/icons/greyout.mat` | UI/Unlit/Transparent | a flat picture, no light | Strength 0.2 | Color FFFFFF | greyout |
-| `assets/content/ui/goggle_overlay.mat` | UI/Unlit/Transparent-TimeScaled | overlays like scopes and goggles | UseUnderwaterCLip 1.0, UseUnderwaterClip 1.0 | Color FFFFFF, TilingOffset FFFF00 | overlay_scuba_dirt |
-| `assets/content/ui/scope_1.mat` | UI/Unlit/Transparent-TimeScaled | overlays like scopes and goggles | UseUnderwaterClip 0.0 | Color FFFFFF, TilingOffset FFFF00 | overlay_scope_1_dirty |
-| `assets/content/ui/scope_2.mat` | UI/Unlit/Transparent-TimeScaled | overlays like scopes and goggles | UseUnderwaterClip 0.0 | Color FFFFFF, TilingOffset FFFF00 | overlay_scope_2_dirty |
 | `assets/bundled/prefabs/ui/apartmentterminal/_assets/ui_vignette.mat` | UI/Vignette | dark edges | VignetteFadeAlpha 0.0, VignetteInner 1.391, VignetteIntensity 0.01, VignetteOuter 0.0 | Color FFFFFF, VignetteColor 4D5B5B |  |
-| `assets/content/ui/gameui/retrocomputer/screen_fill.mat` | Unlit/screenImageShader | retro screen fill | ColorMultiplier 1.5 | Color FF0000, TintColor 6FFF56 |  |
-| `assets/content/ui/nms_wipe_red.mat` | Unlit/screenImageShader | retro screen fill | ColorMultiplier 1.0 | Color FF0000, TintColor FF0000 |  |
 
 ## UI textures found (numbers only)
 

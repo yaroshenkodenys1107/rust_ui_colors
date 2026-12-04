@@ -1,0 +1,564 @@
+{
+ "source": "Read on 2026-12-04 from the Rust CLIENT game files (game update of 2026-12-03): the screens in `assetscenes.bundle` and `ui/store.bundle`, the materials in `content.bundle`.",
+ "rule": "only materials that change how a colour looks (blur, tint, grey, glow, fade); the rest are kept privately",
+ "materials": [
+  {
+   "material": "assets/icons/iconmaterial.mat",
+   "shader": "UI/Colourize",
+   "what": "The default material of icons: the picture is tinted by the element colour. Used on most item and UI icons.",
+   "used": 16983,
+   "examples": [
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/SleepingBagClusters/UI.Map.SleepingBagCluster (2)/ScaleRoot/OpenRoot/UI.Deathscreen.Respawn.Sleepingbag.Cluster (2)/DeleteButton",
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/SleepingBagClusters/UI.Map.SleepingBagCluster (2)/ScaleRoot/OpenRoot/UI.Deathscreen.Respawn.Sleepingbag.Cluster (2)/DeleteButton",
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/SleepingBagClusters/UI.Map.SleepingBagCluster (3)/ScaleRoot/OpenRoot/UI.Deathscreen.Respawn.Sleepingbag.Cluster (1)/DeleteButton"
+   ],
+   "numbers": {},
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-genericpopup.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 490,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/dlc/_dlc/warhammer/menuui2_store_dlc_warhammer.prefab/ParentGroup/Body/Left/Box_Body/Texts/Body/Tags/Dates/Release Date",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_packs/exhibit decor pack/menuui2_store_pageoverlay_exhibitdecorpack.prefab/ParentGroup/Body/Left/Box_Body/Texts/Body/Tags/ItemsContained",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/general/packs/_packs/bar games pack/menuui2_store_pageoverlay_bargamespack.prefab/ParentGroup/Body/Left/Box_Body/Texts/Body/Tags/Dates/Release Date"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 1.6
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 431,
+   "examples": [
+    "assets/prefabs/satellitecrash/ui/ui.satellitemapui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LocalPings/UI.Map.TeamInterestPoint/EditPopup/BottomLayout/LabelRow/Background",
+    "assets/content/vehicles/mlrs/ui.mlrsmainui.prefab/Display/Inner/MainWindow/Active/Map/Mask/GameUI.Hud.Map.View/Map-Main/Content/DynamicMarkerContainer/LocalPings/UI.Map.TeamInterestPoint/EditPopup/BottomLayout/LabelRow/Background",
+    "assets/prefabs/tools/map/ui/ui.map.interestpoint.prefab/EditPopup/BottomLayout/ColourRow/Background"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 11.78
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-ingamemenu.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 50,
+   "examples": [
+    "UI.Dialog.AssignToFriend/DialogBackground/Panel",
+    "UI.Dialog.SleepingBag.Rename/DialogBackground/Panel",
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.sleepingbag.rename.prefab/DialogBackground/Panel"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 3.99
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-cart.mat",
+   "shader": "UI/Background Blur Spread",
+   "what": "Background blur with an extra `_Spread` (wider, softer blur).",
+   "used": 15,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin_row.prefab",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin.prefab/Body/MenuUI2_Home_QuickJoin_Row",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/menuui2_home_quickjoin.prefab/Body/MenuUI2_Home_QuickJoin_Row (2)"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 2.82,
+    "_Spread": 2.0
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-newdialog.mat",
+   "shader": "UI/Background Blur Spread",
+   "what": "Background blur with an extra `_Spread` (wider, softer blur).",
+   "used": 10,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_premiumfaq.prefab/Bg",
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_charactercustomisation.prefab/Bg",
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_modal_verifiedservers.prefab/Bg"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 1.9,
+    "_Spread": 2.0
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/bundled/prefabs/ui/menu2/_pages/store/_assets/shaders/ui_skinviewerbgblur.mat",
+   "shader": "UI/BlurredSprite",
+   "what": "Blurs the element's own picture (`_BlurPixels`).",
+   "used": 8,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Background/BgParent/BgImage",
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult_premium.prefab/ParentGroup/Background/BgParent/BgImage",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premiumcrateopening.prefab/PremiumBackdrop/Background/BgParent/BgImage"
+   ],
+   "numbers": {
+    "_AlphaBlur": 0.0,
+    "_BlurPixels": 9.0,
+    "_Saturation": 1.0,
+    "_Spread": 1.0,
+    "_SpriteAlpha": 0.0
+   },
+   "colors": {},
+   "textures": {}
+  },
+  {
+   "material": "assets/bundled/prefabs/ui/menu2/_shaders/uidithered.mat",
+   "shader": "UI/Dithered",
+   "what": "Dither pattern.",
+   "used": 8,
+   "examples": [
+    "MenuUI2_Store_Premium_SkinItem_Plain/AnimatedContainer/Container/GlowGradient",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Footer/Viewport_Rewards/Rewards/Skins/MenuUI2_Store_Premium_SkinItem_Plain/AnimatedContainer/Container/GlowGradient",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_store_premium_skinitem_plain.prefab/AnimatedContainer/Container/GlowGradient"
+   ],
+   "numbers": {
+    "_DitherStrength": 1.0
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-menuchat.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_components/menuui2_footer.prefab/Left/MenuUI2_Chat/ChatWindow/Chat/Chat Area",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_chatandparty.prefab/MenuUI2_Chat/ChatWindow/Chat/Chat Area",
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_chat.prefab/ChatWindow/Chat/Chat Area"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 10.2
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-devtools.mat",
+   "shader": "UI/Background Blur Spread",
+   "what": "Background blur with an extra `_Spread` (wider, softer blur).",
+   "used": 4,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/copypastes/engineui2_copypaste_filebutton.prefab/Thumbnail/TakeScreenshot",
+    "EngineUI2_CopyPaste_FileButton/Thumbnail/TakeScreenshot",
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools.prefab/Body/Content"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 1.9,
+    "_Spread": 2.0
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-premiumlight.mat",
+   "shader": "UI/Background Blur Spread",
+   "what": "Background blur with an extra `_Spread` (wider, softer blur).",
+   "used": 4,
+   "examples": [
+    "MenuUI2_Modal_PremiumManage/Bg",
+    "MenuUI2_Modal_PremiumPerk/Bg",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premiumperk.prefab/Bg"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 2.82,
+    "_Spread": 2.0
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-premiumsub.mat",
+   "shader": "UI/Background Blur Spread",
+   "what": "Background blur with an extra `_Spread` (wider, softer blur).",
+   "used": 4,
+   "examples": [
+    "MenuUI2_Modal_PremiumSubscribe/Bg",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premiumsubscribe.prefab/Bg",
+    "assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_modal_premium.prefab/Locked/Backdrop"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 5.19,
+    "_Spread": 3.25
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-connectmodal.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/menuui2_bootstrap.prefab/PageContainer/InteractionModal/Information",
+    "assets/bundled/prefabs/ui/menu2/_modals/interactiontoast.prefab/Information",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Footer/Container/InteractionToast/Information"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 0.95,
+    "_Size": 5.0
+   },
+   "colors": {
+    "_Color": "111111"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-optimised.mat",
+   "shader": "UI/OptimisedBlur",
+   "what": "A cheaper background blur; `_Color` darkens it.",
+   "used": 3,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/store/checkout/menuui2_store_checkoutresult.prefab/ParentGroup/SkinInfoTexts/TitleContainer",
+    "MenuUI2_Store_CheckoutResult/ParentGroup/SkinInfoTexts/TitleContainer",
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_rustplus.prefab"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 7.4
+   },
+   "colors": {
+    "_Color": "434343"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-otherpages.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/serveradmin/engineui2_serveradmin.prefab/FullscreenUGC/Bg",
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/FadedBackground/PageBackground"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 8.0
+   },
+   "colors": {
+    "_Color": "1D1D1D"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-devtools old.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/engine2/developertools/engineui2_developertools.prefab/Body/Navigation",
+    "RootScaled/EngineUI2_DeveloperTools/Body/Navigation"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 1.9,
+    "_Spread": 4.0
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/gameui/retrocomputer/screen_additive_green.mat",
+   "shader": "UI/HDR Font",
+   "what": "Very bright (HDR) colour for glowing screen text.",
+   "used": 2,
+   "examples": [
+    "UIRoot/WorldUI/UI Box",
+    "UIRoot/WorldUI/Outline"
+   ],
+   "numbers": {},
+   "colors": {
+    "_Color": "HDR 0.22 2.39 0.23"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-rustplus.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/session/menuui2_session.prefab/MenuUI2_RustPlus",
+    "assets/bundled/prefabs/ui/menu2/_pages/play/menuui2_play.prefab/Body/Browser/TableContainer/MenuUI2_LoadingThingy"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 0.92,
+    "_Size": 1.79
+   },
+   "colors": {
+    "_Color": "35312B"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/scenes/release/skinviewer/uiedgefade.mat",
+   "shader": "UI/Edge Fade",
+   "what": "Fades the edges.",
+   "used": 2,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/_modals/menuui2_steaminventory_modal_newitem.prefab/Body/ModalContainer/Body/IconContainer/ItemStore.Skin/Icon3D.New",
+    "assets/bundled/prefabs/ui/menu2/_pages/steam inventory/menuui2_steaminventory.prefab/Overlays/MenuUI2_SteamInventory_Modal_NewItem/Body/ModalContainer/Body/IconContainer/ItemStore.Skin/Icon3D.New"
+   ],
+   "numbers": {
+    "_EdgeFadeWidth": 0.05,
+    "_EmissionFresnel": 0.0,
+    "_EmissionFresnelInvert": 0.0,
+    "_EmissionFresnelPower": 1.0,
+    "_EnergyConservingSpecularColor": 1.0,
+    "_Ior": 1.5,
+    "_MaterialType": 0.0,
+    "_Refraction": 0.0,
+    "_SubsurfaceProfile": 0.0,
+    "_SubsurfaceScale": 1.0,
+    "_Thickness": 1.0,
+    "_TransmissionMode": 1.0,
+    "_TransmissionScale": 1.0
+   },
+   "colors": {
+    "_Color": "FFFFFF",
+    "_RendererColor": "FFFFFF",
+    "_SpecColor": "333333",
+    "_TransmissionColor": "000000",
+    "_TransmittanceColor": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur-mainmenu.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/dialogs/ui.dialog.videoplayer.prefab"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 0.805,
+    "_Size": 0.0
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/bundled/prefabs/ui/apartmentterminal/_assets/ui_vignette.mat",
+   "shader": "UI/Vignette",
+   "what": "Dark edges around the screen.",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/apartmentterminal/ui_apartmentterminal.prefab/Vignet"
+   ],
+   "numbers": {
+    "_Disable_Proc_Instancing": 0.0,
+    "_EmissionBlinkFrequency": 0.0,
+    "_EmissionBlinkMax": 1.0,
+    "_EmissionBlinkMin": 0.0,
+    "_EmissionBlinkPower": 1.0,
+    "_EmissionFresnel": 0.0,
+    "_EmissionFresnelInvert": 0.0,
+    "_EmissionFresnelPower": 1.0,
+    "_EmissionMode": 0.0,
+    "_EnergyConservingSpecularColor": 1.0,
+    "_Foliage_Instancing": 0.0,
+    "_IndependentEmission_TilingOffset": 0.0,
+    "_Ior": 1.5,
+    "_MaterialType": 0.0,
+    "_NonUniformlyScaledVertexNormals": 1.0,
+    "_OcclusionUVSet": 0.0,
+    "_Refraction": 0.0,
+    "_RefractionScreenEdgeFade": 1.0,
+    "_ReliefScale": 0.15,
+    "_SubsurfaceProfile": 0.0,
+    "_SubsurfaceScale": 1.0,
+    "_Thickness": 1.0,
+    "_TransmissionMode": 1.0,
+    "_TransmissionScale": 1.0,
+    "_VignetteFadeAlpha": 0.0,
+    "_VignetteInner": 1.391,
+    "_VignetteIntensity": 0.01,
+    "_VignetteOuter": 0.0
+   },
+   "colors": {
+    "_Color": "FFFFFF",
+    "_SpecColor": "333333",
+    "_TransmissionColor": "000000",
+    "_TransmittanceColor": "FFFFFF",
+    "_VignetteColor": "4D5B5B"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/optimisedblur/blur_menu_modal.mat",
+   "shader": "UI/OptimisedBlur",
+   "what": "A cheaper background blur; `_Color` darkens it.",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_pages/home/social/menuui2_chatold.prefab/Chat Area"
+   ],
+   "numbers": {
+    "_Alpha": 1.0,
+    "_AlphaBlur": 0.574,
+    "_ColorAmount": 1.0,
+    "_Downsample": 1.0,
+    "_EmissionFresnel": 0.0,
+    "_EmissionFresnelInvert": 0.0,
+    "_EmissionFresnelPower": 1.0,
+    "_EnergyConservingSpecularColor": 1.0,
+    "_Ior": 1.5,
+    "_MaterialType": 0.0,
+    "_OcclusionUVSet": 0.0,
+    "_Refraction": 0.0,
+    "_ReliefScale": 0.15,
+    "_Size": 2.4,
+    "_SubsurfaceProfile": 0.0,
+    "_SubsurfaceScale": 1.0,
+    "_Thickness": 1.0,
+    "_TransmissionMode": 1.0,
+    "_TransmissionScale": 1.0
+   },
+   "colors": {
+    "_Color": "4D4A4A",
+    "_SpecColor": "333333",
+    "_TransmissionColor": "000000",
+    "_TransmittanceColor": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/icons/fogofwar.mat",
+   "shader": "UI/Fog Of War",
+   "what": "The map's unexplored fog, tinted with the panel colour 2B2924.",
+   "used": 1,
+   "examples": [
+    "assets/content/ui/gameui/fogofwar/fogofwartile.prefab"
+   ],
+   "numbers": {},
+   "colors": {
+    "_Color": "2B2924"
+   },
+   "textures": {
+    "_MainTex": "black.png"
+   }
+  },
+  {
+   "material": "assets/content/ui/uibackgroundblur_default.mat",
+   "shader": "UI/Background Blur",
+   "what": "Blurs the game behind the element. `_Size` is the blur strength, `_ColorAmount` how much colour stays (1 = all), `_Color` a tint.",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/menuui2.prefab/Body/Header_Bg"
+   ],
+   "numbers": {
+    "_AlphaBlur": 1.0,
+    "_ColorAmount": 1.0,
+    "_Size": 4.0
+   },
+   "colors": {
+    "_Color": "FFFFFF"
+   },
+   "textures": {}
+  },
+  {
+   "material": "assets/content/ui/optimisedblur/blur_menu_modal_backing.mat",
+   "shader": "UI/OptimisedBlur",
+   "what": "A cheaper background blur; `_Color` darkens it.",
+   "used": 1,
+   "examples": [
+    "assets/bundled/prefabs/ui/menu2/_modals/menuui2_rustplus.prefab/PageContainer"
+   ],
+   "numbers": {
+    "_Alpha": 1.0,
+    "_AlphaBlur": 0.574,
+    "_ColorAmount": 1.0,
+    "_Downsample": 1.0,
+    "_EmissionFresnel": 0.0,
+    "_EmissionFresnelInvert": 0.0,
+    "_EmissionFresnelPower": 1.0,
+    "_EnergyConservingSpecularColor": 1.0,
+    "_Ior": 1.5,
+    "_MaterialType": 0.0,
+    "_OcclusionUVSet": 0.0,
+    "_Refraction": 0.0,
+    "_ReliefScale": 0.15,
+    "_Size": 3.84,
+    "_SubsurfaceProfile": 0.0,
+    "_SubsurfaceScale": 1.0,
+    "_Thickness": 1.0,
+    "_TransmissionMode": 1.0,
+    "_TransmissionScale": 1.0
+   },
+   "colors": {
+    "_Color": "111111",
+    "_SpecColor": "333333",
+    "_TransmissionColor": "000000",
+    "_TransmittanceColor": "FFFFFF"
+   },
+   "textures": {}
+  }
+ ]
+}

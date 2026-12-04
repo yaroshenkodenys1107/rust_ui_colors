@@ -165,7 +165,6 @@ The grain is faint. It shows on dark colours and on bright colours at low opacit
 | `assets/content/ui/namefontmaterial.mat` | glowing text (HDR, colour 1.037) |
 | `assets/icons/iconmaterial.mat` | item icons |
 | `assets/icons/greyout.mat` | greys out a locked or missing thing (strength 0.2) |
-| `assets/content/ui/ui.circlemask.mat` | cuts a picture to a circle |
 
 ### A panel in CUI, the Rust way
 
