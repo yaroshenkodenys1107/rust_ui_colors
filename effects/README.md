@@ -120,6 +120,11 @@ The texture is filtered smoothly (trilinear), so above 720p the grain is a littl
 multiplier of 3, 5 or 10 (finer grain). CUI uses the same 1280 x 720 reference, so a tiled CUI image with this sprite
 gets the game's grain size by itself.
 
+Tiled or stretched: the game uses both. Tiled (real grain size) on item cells (`backgroundImage` 58 x 58), the loot
+header (380 x 23.24) and popup backgrounds. Stretched (`Simple`) on buttons (Apply 340 x 33, Yes and No 40 x 30),
+inputs and the loot grid (380 x 372): the 512 x 512 picture is squeezed into the element and the texture filter
+averages it, so those surfaces look almost flat. Counts: tiled 4,011, stretched 2,717, filled bars 2,133.
+
 ### Where the grain is used on the screens
 
 From the client screens (2026-12-03): the grain sprite is under 8861 elements in 220 colour combinations, not only loot cells. Almost every flat coloured surface of the in-game UI is painted on it: buttons, inputs, dropdowns, bars, cells, headers and popups. The newer main menus (`menuui2_*`) mostly use no sprite. Image type: simple = stretched, tiled = repeated at full size, filled = a bar that fills. All rows are in `effects.json` (`grain_uses`).
@@ -179,7 +184,7 @@ In CUI:
 
 ```csharp
 // The grid behind the cells
-new CuiImageComponent { Color = "0.114 0.125 0.122 0.56", Sprite = "assets/content/ui/ui.background.tile.psd", ImageType = UnityEngine.UI.Image.Type.Tiled };
+new CuiImageComponent { Color = "0.114 0.125 0.122 0.56", Sprite = "assets/content/ui/ui.background.tile.psd" };   // the game stretches the grain here (Simple)
 // One cell
 new CuiImageComponent { Color = "0.969 0.922 0.882 0.035", Sprite = "assets/content/ui/ui.background.tile.psd", ImageType = UnityEngine.UI.Image.Type.Tiled };
 ```

@@ -1036,7 +1036,11 @@
    "sprite": "assets/content/ui/ui.background.tile.psd",
    "color": "F7EBE1",
    "alpha": 0.0353,
-   "image_type": "Tiled"
+   "image_type": "Tiled",
+   "size": [
+    58,
+    58
+   ]
   },
   {
    "element": "backgroundUnderlay (clothing slot mark)",
@@ -1048,13 +1052,23 @@
    "element": "LootGrid (behind the cells)",
    "sprite": "assets/content/ui/ui.background.tile.psd",
    "color": "1D201F",
-   "alpha": 0.5608
+   "alpha": 0.5608,
+   "image_type": "Simple",
+   "size": [
+    380,
+    372
+   ]
   },
   {
    "element": "Loot.Header",
    "sprite": "assets/content/ui/ui.background.tile.psd",
    "color": "F7EBE1",
-   "alpha": 0.0392
+   "alpha": 0.0392,
+   "image_type": "Tiled",
+   "size": [
+    380,
+    23.24
+   ]
   },
   {
    "element": "TitleBackground",

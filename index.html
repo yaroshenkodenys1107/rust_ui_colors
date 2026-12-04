@@ -38,6 +38,11 @@ body.g .paint::before,.always .paint::before{background-image:var(--grain);backg
 .world{position:relative;overflow:hidden;background:linear-gradient(135deg,#3a4128,#4d4532 40%,#262c30 70%,#4a3f30);padding:14px}
 .world::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 25% 35%,#6d6248 0 14%,transparent 15%),radial-gradient(circle at 75% 70%,#1c241b 0 20%,transparent 21%);filter:blur(6px)}
 .world>*{position:relative}
+.u{position:absolute}
+.paint.st::before{background-image:var(--img)!important;background-size:100% 100%!important}
+.unitbox{position:relative}
+#grainDemo{grid-template-columns:repeat(auto-fill,minmax(min(100%,660px),1fr))}
+#grainDemo .world{overflow:auto}
 .lootp{display:flex;flex-direction:column;gap:2px}
 .lhead{height:24px;display:flex;align-items:center;padding:0 8px;font-weight:700;font-size:13px;text-transform:uppercase;color:#E4DAD1}
 .lgrid{display:grid;grid-template-columns:repeat(4,42px);gap:4px;padding:6px;justify-content:start}
@@ -158,15 +163,27 @@ for(let i=0;i<512*512;i++){const r=rnd()*t;let lo=0,hi=cum.length-1;while(lo<hi)
 x.putImageData(im,0,0);document.documentElement.style.setProperty('--grain',`url(${cv.toDataURL()})`);
 const mx=Math.max(...G.hist);document.getElementById('hist').innerHTML=G.hist.map(v=>`<i style="height:${Math.max(1,Math.log10(v+1)/Math.log10(mx+1)*100)}%"></i>`).join('');
 document.getElementById('gn').textContent=G.total.toLocaleString('en');
-const cell=h=>`<div class="cell paint" style="${pv(h)}"></div>`;
-const loot=`<div class="world"><div class="lootp"><div class="lhead paint" style="${pv('F7EBE1/3.92')}">Loot</div><div class="lgrid paint" style="${pv('1D201F/56')}">${Array(8).fill(cell('F7EBE1/3.53')).join('')}</div></div></div>`;
-const bt=(h,fg,l)=>`<span class="paint" style="${pv(h)};color:${rgba(fg)}">${l}</span>`;
-const btns=`<div class="world"><div class="btns">${bt('2B2924','C9C0B8','Normal')}${bt('738D45','F7F0EB','Confirm')}${bt('B23925','F8D4CE','Delete')}${bt('414B31','B5DD6F','Input')}</div></div>`;
+// Real game sizes in UI units (lootpanel.generic.prefab and the demo/sleeping-bag confirm rows), drawn at k CSS px per unit.
+const U=v=>`calc(${v}*var(--k,1px))`;
+const box=(x,y,w,h,h2,cls,extra)=>`<div class="u paint ${cls||''}" data-w="${w}" data-h="${h}" style="left:${U(x)};top:${U(y)};width:${U(w)};height:${U(h)};${pv(h2)};${extra||''}"></div>`;
+let cells='';for(let r=0;r<2;r++)for(let c=0;c<6;c++)cells+=box(4+c*62+2,55.24+r*62+2,58,58,'F7EBE1/3.53');
+const loot=`<div class="world" style="padding:${U(14)}"><div class="unitbox" style="width:${U(380)};height:${U(28+55.24-28+124)};overflow:hidden;margin-top:${U(-28)}">
+${box(0,28,380,23.24,'F7EBE1/3.92')}<div class="u" style="left:${U(10)};top:${U(28+4)};height:${U(15.24)};display:flex;align-items:center;font:700 ${U(13)} var(--f);color:${rgba('F7EBE1/78.4')}">Loot</div>
+${box(0,55.24,380,372,'1D201F/56.1','st')}${cells}</div></div>`;
+const btn=(x,y,w,h,bg,fg,t)=>box(x,y,w,h,bg,'st','display:flex;align-items:center;justify-content:center;font:700 '+U(11)+' var(--f);text-transform:uppercase;color:'+rgba(fg))+`<div class="u" style="left:${U(x)};top:${U(y)};width:${U(w)};height:${U(h)};display:flex;align-items:center;justify-content:center;font:700 ${U(11)} var(--f);text-transform:uppercase;color:${rgba(fg)}">${t}</div>`;
+const btns=`<div class="world" style="padding:${U(14)}"><div class="unitbox" style="width:${U(340)};height:${U(33+8+30+8+30)}">
+${btn(0,0,340,33,'738D45','BBD988','Apply')}${btn(0,41,40,30,'B23925','F8D4CE','Yes')}${btn(44,41,40,30,'2B2924','C9C0B8','No')}${btn(0,79,200,30,'414B31','B5DD6F','Input')}</div></div>`;
 const zoom=h=>`<div class="world" style="padding:0"><div class="zoom paint" style="${pv(h)}"></div></div>`;
-document.getElementById('grainDemo').innerHTML=[[loot,'A loot box: grid 1D201F/56, cells F7EBE1/3.53, header F7EBE1/3.92, all on the grain'],[btns,'Buttons and an input on the grain'],[zoom('2B2924'),'Panel 2B2924, zoomed 4 times (of the chosen size)'],[zoom('F7EBE1/3.53'),'A loot cell F7EBE1/3.53 over the world, zoomed 4 times: at 3.5% the grain is almost invisible, as in the game']].map(([h,c])=>`<div>${h}<div class="cap">${c}</div></div>`).join('');
+document.getElementById('grainDemo').innerHTML=[[loot,'The generic loot box at real size (2 of its 6 rows): 380 units wide, header 23.24 (grain tiled), 4 gap, grid 1D201F/56 (grain stretched), cells 62 with a 58 x 58 background F7EBE1/3.53 (grain tiled), title size 13'],[btns,'Real button sizes: Apply 340 x 33 (738D45), Yes and No 40 x 30 (B23925, 2B2924), input 30 high (414B31, width follows its row), text 11. Their grain is stretched, so the game squeezes and averages it: almost flat'],[zoom('2B2924'),'Panel 2B2924, zoomed 4 times (of the chosen size)'],[zoom('F7EBE1/3.53'),'A loot cell F7EBE1/3.53 over the world, zoomed 4 times: at 3.5% the grain is almost invisible, as in the game']].map(([h,c])=>`<div>${h}<div class="cap">${c}</div></div>`).join('');
 document.getElementById('guse').innerHTML='<tr><th>Colour</th><th>Drawn</th><th>Used</th><th>What it is</th></tr>'+G.uses.map(u=>`<tr><td><button class="sw" style="flex-direction:row;align-items:center;gap:6px" data-c="${esc(u.color)}"><span class="paint" style="width:18px;height:18px;${pv(u.color)}"></span><code>${esc(u.color)}</code></button></td><td>${esc(u.image_type)}</td><td>${u.used}</td><td>${esc(u.role)}</td></tr>`).join('');
 const gt=document.getElementById('gt');const setG=on=>{document.body.classList.toggle('g',on);gt.setAttribute('aria-pressed',String(on));gt.textContent=on?'Grain on swatches: on':'Grain on swatches: off'};
-const res=document.getElementById('res');const setS=()=>{document.documentElement.style.setProperty('--gs',(512*(+res.value)/720/(window.devicePixelRatio||1))+'px')};res.addEventListener('change',setS);window.addEventListener('resize',setS);setS();
+const res=document.getElementById('res');
+const NOISE=cv;const cache={};
+function squeezed(w,h){const key=w+'x'+h;if(cache[key])return cache[key];let src=NOISE,sw=512,sh=512;
+ while(sw/2>=w||sh/2>=h){const nw=Math.max(w,Math.round(sw/2)),nh=Math.max(h,Math.round(sh/2));const c=document.createElement('canvas');c.width=nw;c.height=nh;const g=c.getContext('2d');g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(src,0,0,nw,nh);src=c;sw=nw;sh=nh}
+ const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(src,0,0,w,h);return cache[key]=`url(${c.toDataURL()})`}
+const setS=()=>{const dpr=window.devicePixelRatio||1,k=(+res.value)/720/dpr;document.documentElement.style.setProperty('--gs',(512*k)+'px');document.documentElement.style.setProperty('--k',k+'px');
+ document.querySelectorAll('.paint.st').forEach(e=>{const w=Math.max(1,Math.round(e.dataset.w*k*dpr)),h=Math.max(1,Math.round(e.dataset.h*k*dpr));e.style.setProperty('--img',squeezed(w,h))})};res.addEventListener('change',setS);window.addEventListener('resize',setS);setS();
 gt.addEventListener('click',()=>setG(!document.body.classList.contains('g')));setG(false)})();
 </script>
 </body>
