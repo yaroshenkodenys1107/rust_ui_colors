@@ -148,7 +148,7 @@ The sprite is the picture the colour is painted on (Unity multiplies them). Read
 
 The grain is faint. It shows on dark colours and on bright colours at low opacity. On white it is almost invisible.
 
-The game puts the grain under almost every flat coloured surface of the in-game UI, not only loot cells: buttons (`2B2924`, green `738D45`, red `B23925`), inputs and dropdowns (`414B31`), condition bars (`738D45`), the health and food panels (`F7EBE1/3`), map popups (`131313/50` to `/82`) and the grey dialog backdrop (`838383/25`). 8,861 elements in all, see `effects/README.md`.
+The game puts the grain under almost every flat coloured surface of the in-game UI, not only loot cells: buttons (`2B2924`, green `738D45`, red `B23925`), inputs and dropdowns (`414B31`), condition bars (`738D45`), the health and food panels (`F7EBE1/3`), map popups (`131313/50` to `/82`) and the grey dialog backdrop (`838383/25`). 8,861 elements in all, see `effects/README.md`. One grain pixel is one UI unit (screen height / 720 real pixels, 1.5 at 1080p); tiled CUI images get this size by themselves.
 
 ### Inventory and loot cells
 

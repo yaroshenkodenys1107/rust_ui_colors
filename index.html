@@ -30,7 +30,7 @@ section{display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--l
 /* Colour painted on the grain the way Unity draws an Image: sprite x colour, alpha = colour alpha */
 .paint{position:relative;isolation:isolate}
 .paint::before{content:"";position:absolute;inset:0;z-index:-1;background-color:var(--c);opacity:var(--a)}
-body.g .paint::before{background-image:var(--grain);background-size:512px 512px;background-blend-mode:multiply}
+body.g .paint::before{background-image:var(--grain);background-size:var(--gs,512px) var(--gs,512px);background-blend-mode:multiply}
 .gt{all:unset;cursor:pointer;height:32px;padding:0 14px;font-weight:700;font-size:13px;text-transform:uppercase;background:#2B2924;color:var(--dim)}
 .gt[aria-pressed=true]{background:#5D7239;color:#fff}
 .gt:focus-visible{outline:2px solid #9DBF5F;outline-offset:2px}
@@ -45,7 +45,8 @@ body.g .paint::before{background-image:var(--grain);background-size:512px 512px;
 .btns{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
 .btns span{height:34px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-transform:uppercase}
 .zoom{height:160px}
-body.g .zoom.paint::before{background-size:2048px 2048px;image-rendering:pixelated}
+body.g .zoom.paint::before{background-size:calc(var(--gs,512px)*4) calc(var(--gs,512px)*4)}
+.res{height:32px;background:#222;color:var(--ink);border:1px solid #3a3735;font:14px var(--f);padding:0 6px}
 .hist{display:flex;align-items:flex-end;gap:1px;height:70px;background:#222;padding:4px}
 .hist i{flex:1;background:#BAB1A8}
 .meta{padding:6px 8px 8px;display:flex;flex-direction:column;gap:1px}
@@ -80,7 +81,7 @@ td.p{font-family:var(--m);font-size:12px;white-space:normal;overflow-wrap:anywhe
 </head>
 <body>
 <div class="wrap">
-  <header><img src="logo/rust-logo-full.svg" alt="Rust"><span class="hint">Click a colour to copy its CUI value</span><button class="gt" id="gt" aria-pressed="true" title="Show colours on Rust's grain sprite, as the game draws them">Grain on</button></header>
+  <header><img src="logo/rust-logo-full.svg" alt="Rust"><span class="hint">Click a colour to copy its CUI value</span><select class="res" id="res" aria-label="Game screen height the grain is sized for"><option value="720">Grain size: 720p</option><option value="1080" selected>Grain size: 1080p</option><option value="1440">Grain size: 1440p</option><option value="2160">Grain size: 4K</option></select><button class="gt" id="gt" aria-pressed="true" title="Show colours on Rust's grain sprite, as the game draws them">Grain on</button></header>
   <div>
     <h1>Rust UI colors</h1>
     <p>Every colour Rust's own menus use, read from the game files (server build of 2026-11-25, client update of 2026-12-03): 22 main colours, 203 button styles, 112 UI parts, 16 colour-blind palettes, 544 distinct colours and 23 blur materials. Colours are shown on the game's grain, as most in-game panels, buttons and cells are; switch it off at the top.</p>
@@ -90,7 +91,7 @@ td.p{font-family:var(--m);font-size:12px;white-space:normal;overflow-wrap:anywhe
   <section><h2>Main colours</h2><p>The ones the menus use most. Files: <code>main/</code>.</p><div class="grid" id="main"></div></section>
 
   <section><h2>Grain</h2>
-    <p>Rust paints most in-game surfaces on <code>assets/content/ui/ui.background.tile.psd</code>: a 512 x 512 picture of fine grey pixel noise, grey 0.78 to 1.0, average 0.974. Unity multiplies the colour with it, so every pixel gets a tiny darker speck. It is under <b id="gn"></b> elements of the game's screens: buttons, inputs, bars, inventory and loot cells, headers and popups. The game draws it tiled (repeated at real size, never stretched).</p>
+    <p>Rust paints most in-game surfaces on <code>assets/content/ui/ui.background.tile.psd</code>: a 512 x 512 picture of fine grey pixel noise, grey 0.78 to 1.0, average 0.974. Unity multiplies the colour with it, so every pixel gets a tiny darker speck. It is under <b id="gn"></b> elements of the game's screens: buttons, inputs, bars, inventory and loot cells, headers and popups. The game draws it tiled, never stretched. Its size on screen: the sprite has 100 pixels per unit like the canvas, and the in-game canvases scale from 1280 x 720 by screen height, so one grain pixel is screen height / 720 real pixels (1.5 at 1080p, 2 at 1440p) with smooth filtering. Pick your game resolution at the top; the page also corrects for your display scaling. About 260 elements use a pixels-per-unit multiplier of 3 to 10, which makes their grain finer.</p>
     <p>The grain here is rebuilt from the measured histogram of the game's picture (the picture itself is Facepunch art and is not published). Its pixels are unrelated to their neighbours (correlation 0.00), so random pixels with the same histogram look the same.</p>
     <div class="pair" id="grainDemo"></div>
     <div class="pair"><div><div class="hist" id="hist" aria-label="Histogram of the grain picture"></div><div class="cap">Histogram of the game's grain (log scale): 58 grey steps from 198 to 255 (of 255). Most pixels are pure white; the rest are the specks.</div></div></div>
@@ -161,9 +162,10 @@ const loot=`<div class="world"><div class="lootp"><div class="lhead paint" style
 const bt=(h,fg,l)=>`<span class="paint" style="${pv(h)};color:${rgba(fg)}">${l}</span>`;
 const btns=`<div class="world"><div class="btns">${bt('2B2924','C9C0B8','Normal')}${bt('738D45','F7F0EB','Confirm')}${bt('B23925','F8D4CE','Delete')}${bt('414B31','B5DD6F','Input')}</div></div>`;
 const zoom=h=>`<div class="world" style="padding:0"><div class="zoom paint" style="${pv(h)}"></div></div>`;
-document.getElementById('grainDemo').innerHTML=[[loot,'A loot box: grid 1D201F/56, cells F7EBE1/3.53, header F7EBE1/3.92, all on the grain'],[btns,'Buttons and an input on the grain'],[zoom('2B2924'),'Panel 2B2924, zoomed 4 times'],[zoom('F7EBE1/3.53'),'A loot cell F7EBE1/3.53 over the world, zoomed 4 times: at 3.5% the grain is almost invisible, as in the game']].map(([h,c])=>`<div>${h}<div class="cap">${c}</div></div>`).join('');
+document.getElementById('grainDemo').innerHTML=[[loot,'A loot box: grid 1D201F/56, cells F7EBE1/3.53, header F7EBE1/3.92, all on the grain'],[btns,'Buttons and an input on the grain'],[zoom('2B2924'),'Panel 2B2924, zoomed 4 times (of the chosen size)'],[zoom('F7EBE1/3.53'),'A loot cell F7EBE1/3.53 over the world, zoomed 4 times: at 3.5% the grain is almost invisible, as in the game']].map(([h,c])=>`<div>${h}<div class="cap">${c}</div></div>`).join('');
 document.getElementById('guse').innerHTML='<tr><th>Colour</th><th>Drawn</th><th>Used</th><th>What it is</th></tr>'+G.uses.map(u=>`<tr><td><button class="sw" style="flex-direction:row;align-items:center;gap:6px" data-c="${esc(u.color)}"><span class="paint" style="width:18px;height:18px;${pv(u.color)}"></span><code>${esc(u.color)}</code></button></td><td>${esc(u.image_type)}</td><td>${u.used}</td><td>${esc(u.role)}</td></tr>`).join('');
 const gt=document.getElementById('gt');const setG=on=>{document.body.classList.toggle('g',on);gt.setAttribute('aria-pressed',String(on));gt.textContent=on?'Grain on':'Grain off'};
+const res=document.getElementById('res');const setS=()=>{document.documentElement.style.setProperty('--gs',(512*(+res.value)/720/(window.devicePixelRatio||1))+'px')};res.addEventListener('change',setS);window.addEventListener('resize',setS);setS();
 gt.addEventListener('click',()=>setG(!document.body.classList.contains('g')));setG(true)})();
 </script>
 </body>

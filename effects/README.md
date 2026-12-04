@@ -110,6 +110,16 @@ colours, and very faint at low opacity. On a pure white element it looks like pl
 | `assets/content/ui/ui.background.rounded.pixelated.png` | 16 x 16 | 6 on each side | white, small pixel-style corners |
 | `assets/content/ui/roundedbutton.png` | 256 x 65 | none | white rounded button shape |
 
+### How big the grain is on screen
+
+Read from the game files: the sprite `UI.Background.Tile` has 100 pixels per unit, the same as every UI canvas
+(`ReferencePixelsPerUnit` 100), and 8,562 of the 8,861 grain images use a pixels-per-unit multiplier of 1. So one grain
+pixel is one UI unit. The inventory and HUD canvases (`GameUI.Inventory`, `GameUI.Hud`) scale from 1280 x 720 by
+screen height, so one grain pixel is screen height / 720 real pixels: 1 at 720p, 1.5 at 1080p, 2 at 1440p, 3 at 4K.
+The texture is filtered smoothly (trilinear), so above 720p the grain is a little soft. About 260 elements use a
+multiplier of 3, 5 or 10 (finer grain). CUI uses the same 1280 x 720 reference, so a tiled CUI image with this sprite
+gets the game's grain size by itself.
+
 ### Where the grain is used on the screens
 
 From the client screens (2026-12-03): the grain sprite is under 8861 elements in 220 colour combinations, not only loot cells. Almost every flat coloured surface of the in-game UI is painted on it: buttons, inputs, dropdowns, bars, cells, headers and popups. The newer main menus (`menuui2_*`) mostly use no sprite. Image type: simple = stretched, tiled = repeated at full size, filled = a bar that fills. All rows are in `effects.json` (`grain_uses`).
