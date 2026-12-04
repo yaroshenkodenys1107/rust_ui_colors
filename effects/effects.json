@@ -1036,7 +1036,7 @@
    "sprite": "assets/content/ui/ui.background.tile.psd",
    "color": "F7EBE1",
    "alpha": 0.0353,
-   "image_type": "Sliced"
+   "image_type": "Tiled"
   },
   {
    "element": "backgroundUnderlay (clothing slot mark)",

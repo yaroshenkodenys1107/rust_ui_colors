@@ -17,7 +17,8 @@ In a Carbon or Oxide plugin you pick them like this:
 new CuiImageComponent {
     Color = "0.169 0.161 0.141 0.8",                          // colour, 80% opacity
     Material = "assets/content/ui/uibackgroundblur.mat",      // blur behind
-    Sprite = "assets/content/ui/ui.background.tile.psd"       // grain on top
+    Sprite = "assets/content/ui/ui.background.tile.psd",      // grain on top
+    ImageType = UnityEngine.UI.Image.Type.Tiled               // as the game does: grain kept at its real fine size
 }
 ```
 
@@ -152,7 +153,7 @@ These are the elements of the game's own inventory and loot screens. Format: ele
 
 | Element | Sprite | Colour | Count in the screens |
 |---|---|---|---|
-| Slot background (`backgroundImage`) | `ui.background.tile.psd` (grain), sliced | `F7EBE1/4` (exactly 3.5%) | 976 |
+| Slot background (`backgroundImage`) | `ui.background.tile.psd` (grain), tiled | `F7EBE1/4` (exactly 3.5%) | 976 |
 | Clothing slot mark (`backgroundUnderlay`) | `ui.background.tileclothing.png` (T-shirt) | `BAB1A8/6` (5.9%) | 771 |
 | Loot grid behind the slots (`LootGrid`, `LootGrid_Input`, `_Output`, `_Fuel`) | `ui.background.tile.psd` (grain) | `1D201F/56` | 70 |
 | Loot header (`Loot.Header`) | `ui.background.tile.psd` (grain) | `F7EBE1/4` | 38 |
@@ -168,7 +169,7 @@ In CUI:
 
 ```csharp
 // The grid behind the cells
-new CuiImageComponent { Color = "0.114 0.125 0.122 0.56", Sprite = "assets/content/ui/ui.background.tile.psd" };
+new CuiImageComponent { Color = "0.114 0.125 0.122 0.56", Sprite = "assets/content/ui/ui.background.tile.psd", ImageType = UnityEngine.UI.Image.Type.Tiled };
 // One cell
-new CuiImageComponent { Color = "0.969 0.922 0.882 0.035", Sprite = "assets/content/ui/ui.background.tile.psd" };
+new CuiImageComponent { Color = "0.969 0.922 0.882 0.035", Sprite = "assets/content/ui/ui.background.tile.psd", ImageType = UnityEngine.UI.Image.Type.Tiled };
 ```
